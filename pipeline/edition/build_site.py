@@ -9,17 +9,39 @@ CH = [(1, "Lakṣaṇapariccheda", 0, 1308), (2, "Āvaraṇapariccheda", 1308, 2
       (4, "Pratipakṣabhāvanāpariccheda", 3186, 3904), (5, "Yānānuttaryapariccheda", 3904, len(ED))]
 YGP = {s["segmentnr"]: s.get("folio") for s in json.load(open("~/data/mavt-ch4/old_yg.json"))}
 LAB = {"lacuna": "lacuna", "reading": "reading", "stanley": "Stanley", "dropped": "no lacuna"}
+CROPS = json.load(open(f"{H}/edition/crops.json"))
+TOK = re.compile(r"(⟨[^⟩]*⟩|⟦[^⟧]*⟧|⦃[^⦄]*⦄|\[\^\d+\])")
+KIND = {"⟨": "l", "⟦": "r", "⦃": "s"}
+def runs(segs):
+    """text -> runs [text, kind, n]; a marked run gets the number of the next note mark (a lacuna split over segments shares it)"""
+    out, pend = [], []
+    for s in segs:
+        R = []
+        for t in TOK.split(s["text"]):
+            if not t: continue
+            m = re.fullmatch(r"\[\^(\d+)\]", t)
+            if m:
+                n = int(m.group(1))
+                if pend:
+                    for r in pend: r[2] = n
+                    pend = []
+                else: R.append(["", "m", n])
+            elif t[0] in KIND: r = [t[1:-1], KIND[t[0]], None]; R.append(r); pend.append(r)
+            else: R.append([t, "", None])
+        out.append(R)
+    return out
 meta = {"chapters": []}
 for ch, name, a, b in CH:
     segs, notes, cnt = [], {}, collections.Counter()
-    for s in ED[a:b]:
+    RU = runs(ED[a:b])
+    for s, ru in zip(ED[a:b], RU):
         ns = [int(n) for n in re.findall(r"\[\^(\d+)\]", s["text"])]
         for n in ns:
-            ap = APP[n]; notes[n] = {"type": ap["type"], "id": ap["id"], "note": ap["note"], "yg": ap.get("yamaguchi_text", "")}
+            ap = APP[n]; notes[n] = dict(ap["d"], n=n, seg=ap["seg"], p=YGP.get(ap["seg"]), crops=CROPS.get(str(n), []))
             cnt[ap["type"]] += 1; cnt["stanley_all"] += ap["note"].count("Stanley 1988 n.")
-        segs.append({"id": s["segmentnr"], "p": YGP.get(s["segmentnr"]), "t": s["text"], "y": s["yamaguchi"], "ms": s["ms"], "bo": BO.get(s["segmentnr"], [])})
+        segs.append({"id": s["segmentnr"], "p": YGP.get(s["segmentnr"]), "r": ru, "y": s["yamaguchi"], "pl": s["plain"], "ms": s["ms"], "bo": BO.get(s["segmentnr"], [])})
     json.dump({"ch": ch, "name": name, "segs": segs, "notes": notes}, open(f"{S}/data/ch{ch}.json", "w"), ensure_ascii=False, separators=(",", ":"))
-    meta["chapters"].append({"ch": ch, "name": name, "segs": len(segs), "counts": dict(cnt)})
+    meta["chapters"].append({"ch": ch, "name": name, "segs": len(segs), "counts": dict(cnt), "n0": min(notes, default=0), "n1": max(notes, default=0)})
 json.dump(meta, open(f"{S}/data/meta.json", "w"), ensure_ascii=False, indent=1)
 # plain e-text
 with open(f"{S}/etext/mavt-edition.txt", "w") as fo:

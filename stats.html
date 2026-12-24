@@ -138,21 +138,45 @@ details.princ summary{color:var(--ink)}
 .unrev{font:13px/1.45 "Noto Sans",sans-serif;color:#7a4a00;border-left:2px solid #c98a2b;padding:4px 0 4px 10px;margin:6px 0 12px}
 .lede .rp{font-weight:600}
 
-.seg{padding:5px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0 18px}
-.seg.nb{grid-template-columns:minmax(0,1fr)}
-.seg .sid{font:600 11px "Noto Sans";color:var(--mute);display:block}
-.seg .tx{font-family:"Noto Serif",Georgia,serif;font-size:18px;line-height:1.75;overflow-wrap:anywhere}
-.seg .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif;font-size:15px;line-height:1.6;color:#333;overflow-wrap:anywhere}
-.seg .yg{grid-column:1/-1;font:15px/1.5 "Noto Serif",serif;color:var(--mute);margin-top:2px}
-.seg.nm .tx{color:#555}
 .sup{color:var(--em)}
+.text .l,.text .r,.text .s{cursor:pointer;border-radius:2px}
+.text .l{color:var(--em)}
+.text .r{color:var(--em);border-bottom:1px solid var(--em)}
+.text .s{color:var(--pri);border-bottom:1px solid var(--pri)}
+.text .l:hover,.text .r:hover,.text .s:hover,.text .on{background:var(--sel)}
+.text sup.n{font:600 10.5px "Noto Sans";color:var(--mute);cursor:pointer;padding:0 1px;vertical-align:super;line-height:0}
+.text sup.n.m{color:var(--acc)}
+.text .nm{color:#777}
+.text .sg{scroll-margin-top:90px}
+.text .sg:target{background:var(--sel)}
 .rd{color:var(--em);border-bottom:1px solid var(--em)}
 .st{color:var(--pri);border-bottom:1px solid var(--pri)}
-sup.fn a{font:600 11px "Noto Sans";color:var(--acc);text-decoration:none;padding:0 1px;cursor:pointer}
-sup.fn a.on{background:var(--sel)}
-.panel .nt{font-size:14.5px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
-.panel .tag{display:inline-block;font:600 12px "Noto Sans";color:#fff;background:var(--acc);border-radius:10px;padding:1px 8px;margin-bottom:6px}
-.pmark{font:600 12px "Noto Sans";color:var(--mute);margin:14px 0 2px}
+.row .tx{font-family:"Noto Serif",Georgia,serif;font-size:18px;line-height:1.75;overflow-wrap:anywhere}
+.row .sid{display:block;font:600 11px "Noto Sans";color:var(--mute)}
+.row .ygp{grid-column:1/-1;font:15px/1.5 "Noto Serif",serif;color:var(--mute)}
+.app .ent{display:inline}
+.app .ent+.ent:before{content:"  ‖  ";color:var(--line);white-space:pre}
+.app .lem.s{color:var(--pri)}
+.panel .sec{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.panel .sec>h4{font:600 12px "Noto Sans";letter-spacing:.04em;text-transform:uppercase;color:var(--acc);margin:0 0 6px}
+.panel .q{font-family:"Noto Serif",serif;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.panel .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif}
+.panel .ref{font:12.5px "Noto Sans";color:var(--mute);margin-top:2px}
+.panel .ref a{color:var(--acc)}
+.panel ul.par{list-style:none;margin:0;padding:0}
+.panel ul.par li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.45}
+.panel ul.par li:last-child{border-bottom:none}
+.panel ul.par a{font:600 12px "Noto Sans";color:var(--acc);display:block;overflow-wrap:anywhere}
+.panel .stn{padding:6px 0 6px 10px;border-left:2px solid var(--pri);margin:6px 0;font-size:14px}
+.panel .stn .q{font-size:14.5px}
+.panel p{margin:4px 0;font-size:14.5px;line-height:1.55}
+.panel .lab{font:600 12.5px "Noto Sans";color:var(--mute)}
+.panel .hd a{color:var(--acc);font-weight:500}
+.crop img{display:block;width:100%;border:1px solid var(--line);border-radius:4px}
+.crop.zoom{overflow-x:auto}.crop.zoom img{width:auto;max-width:none}
+@media(min-width:1001px){main{grid-template-columns:minmax(0,1fr) 470px}}
+.legend{font:13px "Noto Sans";color:var(--mute);margin:6px 0 0}
+.legend span{margin-right:14px}
 </style></head><body>
 <div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"></div>
 <header class="top"><h1>What this edition contributes, in numbers</h1>

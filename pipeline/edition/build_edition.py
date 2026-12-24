@@ -134,10 +134,10 @@ for c0, c1, new, e in reps:
     if not x or x.get("decision") in (None, "keep", "unclear"): new_reps.append((c0, c1, new, e)); continue
     e["italic"] = x
     if x["decision"] == "not_lost" or not x.get("pieces"):
-        rep["italic pass: lacuna dropped (text on the leaf)"] += 1; e2 = dict(e, type="dropped"); new_reps.append((c0, c0, "", e2)); continue
+        rep["italic pass: lacuna dropped (text on the leaf)"] += 1; e2 = dict(e, type="dropped", span=(c0, c1)); new_reps.append((c0, c0, "", e2)); continue
     locs = [locate_piece(pc.get("replace", ""), c0, c1) for pc in x["pieces"]]
     if any(l is None for l in locs): rep["italic pass: piece not found, kept old cut"] += 1; new_reps.append((c0, c1, new, e)); continue
-    rep[f"italic pass: {x['decision']}"] += 1
+    rep[f"italic pass: {x['decision']}"] += 1; e["span"] = (min(l[0] for l in locs), max(l[1] for l in locs))
     for k, (pc, (a, b)) in enumerate(zip(x["pieces"], locs)):
         new_reps.append((a, b, pc.get("reconstruction", ""), e if k == 0 else dict(e, piece=k)))
 reps = new_reps
@@ -194,7 +194,7 @@ for c0, c1, new, e in kept:
         n += 1; body = old.rstrip("\n"); tail = "\n" * (len(old) - len(body))
         if e["type"] == "stanley" and body.strip(): body = "\n".join(f"⦃{p}⦄" if p.strip() else p for p in body.split("\n"))
         out.append(body + f"[^{n}]" + tail); cur = c1
-        e["n"] = n; e["yamaguchi_text"] = yprint(c0, c1); e["seg"] = YG[seg_of[min(c0, len(seg_of) - 1)]]["segmentnr"]; notes.append(e); continue
+        e["n"] = n; e["yamaguchi_text"] = yprint(c0, c1); e["seg"] = YG[seg_of[min(c0, len(seg_of) - 1)]]["segmentnr"]; e.setdefault("span", (c0, c1)); notes.append(e); continue
     if nl: rep["segment boundaries inside a replaced stretch"] += nl
     parts = split_like(new.strip(), old) if nl else [new.strip()]
     if e["type"] == "lacuna": parts = [f"⟨{p}⟩" if p.strip() else "" for p in parts]
@@ -204,7 +204,7 @@ for c0, c1, new, e in kept:
         n += 1; parts[-1] += f"[^{n}]"
     out.append("\n".join(parts)); cur = c1
     if not_last: continue
-    e["n"] = n; e["yamaguchi_text"] = yprint(c0, c1); e["seg"] = YG[seg_of[min(c0, len(seg_of) - 1)]]["segmentnr"]; notes.append(e)
+    e["n"] = n; e["yamaguchi_text"] = yprint(c0, c1); e["seg"] = YG[seg_of[min(c0, len(seg_of) - 1)]]["segmentnr"]; e.setdefault("span", (c0, c1)); e["text_here"] = new.strip(); notes.append(e)
 out.append(G[cur:]); T = "".join(out)
 rep["lacunae applied"] = sum(e["type"] == "lacuna" for e in notes); rep["readings applied"] = sum(e["type"] == "reading" for e in notes)
 # --- coverage: which segments the manuscript covers (line or lacuna stretches)
@@ -256,7 +256,9 @@ def appnote_lac(e):
     if x.get("tibetan"): s.append(f"Tib. {x['tibetan']}.")
     if x.get("rationale"): s.append(f"Note: {x['rationale']}")
     return " ".join(s)
-app = [{"n": e["n"], "type": e["type"], "id": e["id"], "seg": e["seg"], "src": e["src"], "yamaguchi_text": e["yamaguchi_text"], "note": appnote(e)} for e in notes]
+exec(open(f"{H}/scripts/struct_note.py").read())
+app = [{"n": e["n"], "type": e["type"], "id": e["id"], "seg": e["seg"], "src": e["src"], "yamaguchi_text": e["yamaguchi_text"], "note": appnote(e),
+        "k": [bisect.bisect_left(LC, e["span"][0]), bisect.bisect_left(LC, e["span"][1])], "d": struct(e)} for e in notes]
 json.dump(ed, open(f"{OUT}/mavt_edition.json.tmp", "w"), ensure_ascii=False, indent=1); os.replace(f"{OUT}/mavt_edition.json.tmp", f"{OUT}/mavt_edition.json")
 json.dump(app, open(f"{OUT}/apparatus.json.tmp", "w"), ensure_ascii=False, indent=1); os.replace(f"{OUT}/apparatus.json.tmp", f"{OUT}/apparatus.json")
 with open(f"{OUT}/mavt_edition.txt.tmp", "w") as fo:
