@@ -1,0 +1,294 @@
+{
+ "batch": "b20",
+ "items": [
+  {
+   "id": "I061",
+   "italic_ok": false,
+   "italic_print": "vṛttivijñānasya rūpādipratibhāsaṃ bāhyāyatanaṃ | ya ālayavijñānasya sādhāraṇārthaprati",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e050_2_l2",
+   "aksaras": 33,
+   "basis": "Print p.146 l.5-7: upright 'tannimittasya pra', italic from 'vṛttivi-' (Argon began only at vijñānasya) through 'sādhāraṇārthaprati', upright 'bhāso'. Leaf: e050_2 l1 ends 'tannimittasya pra' at the right edge, l2 begins (after the damaged left end, x~470) '[bhā]so yaś ca sattvapratibhāsaḥ so 'pi grāhya-'. Line 2 is missing from full/lines.json, so the pipeline has no lacuna for this ~33-akṣara loss at the start of l2."
+  },
+  {
+   "id": "I062",
+   "italic_ok": true,
+   "italic_print": "āśritya cakṣurvijñānādaya utpadyanta iti sūtravacanena viruddham | rūpādipratibhā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e050_2_l3",
+   "aksaras": 32,
+   "basis": "Print p.146 l.10-11: upright 'nanv evaṃ dvayam', italic 'āśritya ... rūpādipratibhā', upright 'so vijñānād'. Leaf: e050_2 l2 ends '...iti | nanv evaṃ dvayam', l3 begins 'mā vijñānād bhinnaḥ | na ca tad eva' (Yamaguchi fn 2: Ms. ......māvijñānād, so his upright 'so' is his correction of the leaf's 'mā'). Lost ~32 akṣaras at the start of l3, not in our lacuna list (l3 not in lines.json)."
+  },
+  {
+   "id": "I063",
+   "italic_ok": true,
+   "italic_print": "sād bhinnā rūpādayo 'bhyupagantavyā iti | naiṣo 'py upālambhaḥ | yasmād rūpā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e050_2_l4",
+   "aksaras": 26,
+   "basis": "Print p.146 l.14-16: upright 'vijñānanirbhā', italic 'sād bhinnā ... yasmād rūpā', upright 'dinirbhāsavijñānaṃ'. Leaf: e050_2 l3 ends '...tasmād avaśyaṃ vijñānanirbhā', l4 begins '[di]nirbhāsavijñānaṃ sabhāga-'. A ~26-akṣara loss at the start of l4 that our pipeline has no lacuna for."
+  },
+  {
+   "id": "I064",
+   "italic_ok": false,
+   "italic_print": "tmakatvena vāsanādhattaṃ vijñānapratyaya ukta iti na sū",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e050_2_l5",
+   "aksaras": 22,
+   "basis": "Print p.146 l.18-19: upright 'vijñāna[ṃ rūpādi]nirbhāsā', italic 'tmakatvena ... ukta iti na sū', upright 'travirodhaḥ' (Argon ran the italics on through sūtravirodhaḥ). Leaf: e050_2 l4 ends 'evaṃ vijñānanirbhā(sā)' (Yamaguchi fn 4: Ms. vijñānanirbhāsa), l5 begins 'travirodhaḥ | evaṃ rūpādi-'. This is the real place of our lacuna F0626 (lines.json misplaces e050_2 l4/l5 at stream 146553-146827); fixed there as piece 1."
+  },
+  {
+   "id": "I065",
+   "italic_ok": true,
+   "italic_print": "pratyayo vyavasthāpyate janyajanakavadabhāve 'pi tadbhāvābhāvābhyāṃ vijñānabhā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e050_2_l6",
+   "aksaras": 30,
+   "basis": "Print p.146 l.22-24: upright 'sahaja ālambana', italic 'pratyayo ... vijñānabhā', upright 'vābhāvāv adhikṛtya'. Leaf: e050_2 l5 ends 'vijñānena sahaja ālamba(na)', l6 begins '[bhā]vābhāvāv adhikṛtya | evam ihāpi'. A ~30-akṣara loss at the start of l6 with no lacuna in our list."
+  },
+  {
+   "id": "F0627",
+   "italic_ok": true,
+   "italic_print": "vyavasthāpyate | rūpanirbhāsavijñānayor abhinnatvād dṛṣṭāntena mukhyato 'sādṛ",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "vyavasthāpyate | rūpanirbhāsavijñānayor abhinnatvād dṛṣṭāntena mukhyato sādṛ",
+     "reconstruction": "vyavasthāpyate | rūpanirbhāsavijñānayor abhinnatvād dṛṣṭāntadārṣṭāntikayor asādṛ"
+    }
+   ],
+   "ms_reading": "l7 begins 'śyā | na' (Yamaguchi fn 1: Ms. ......syā | na); his upright 'śyam iti' is his correction",
+   "basis": "Print p.147 l.2-4: upright 'pratyayapratyayitvaṃ', italic 'vyavasthāpyate | ... mukhyato 'sādṛ', upright 'śyam iti | na bhedopacārāt'. Leaf: e050_2 l6 ends 'pratyayapratyayitva(ṃ)', l7 begins 'śyā | na bhedopacārāt'. Our span ate upright 'ṃ' and 'śyam iti | na b'. Our 'asāmyam iti cen na' cannot join the leaf's '-śyā | na', so the cut keeps our dṛṣṭāntadārṣṭāntika- and ends in asādṛ-, giving '...asādṛśyam iti | na'.",
+   "print_text": "vyavasthāpyate | rūpanirbhāsavijñānayor abhinnatvād dṛṣṭāntena mukhyato 'sādṛ"
+  },
+  {
+   "id": "F0628",
+   "italic_ok": false,
+   "italic_print": "sthāpyata ālambyālambakabhāvatvena tathānyatrāpi nāsti viro",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "sthāpyata ālambyālambakabhāvatvena tathānyatrāpi nāsti viro",
+     "reconstruction": "sthāpyata ālambyālambakabhāvena tathānyatrāpi nāsti viro"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.147 l.7-8: upright 'vyava', italic 'sthāpyata ... nāsti viro', upright '(46,a)dhaḥ | api' (Argon also italicised 'vyava'). Leaf: e050_2 l7 ends 'bhinnam iva vya(va)', e051_2 l1 begins with faint '...dhaḥ | api cālambyā-' before the OCR start. Our span also ate upright 'dhaḥ | a'."
+  },
+  {
+   "id": "F0626",
+   "italic_ok": false,
+   "italic_print": "tītānāgatasvapnādivi… (real place of this lacuna:) tmakatvena vāsanādhattaṃ vijñānapratyaya ukta iti na sū",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "tmakatvena vāsanādhattaṃ vijñānapratyaya ukta iti na sū",
+     "reconstruction": "tmakatvena vāsanādhattaṃ vijñānapratyaya ukta iti na sū"
+    },
+    {
+     "replace": "tānāgatasvapnādivijñānasya nirākāratvaṃ vartate | tadarthābhāvād vāsattvaṃ | na vi",
+     "reconstruction": "tānāgatasvapnādivijñānasya nirākāratvaṃ vartate | tadarthābhāvād vāsattvaṃ | na vi"
+    }
+   ],
+   "ms_reading": "e051_2 l4 begins '(pha)laiḥ' (Yamaguchi fn 6: Ms. ......phalaiḥ), his upright 'kalaiḥ' is a correction",
+   "basis": "Our span is misplaced: lines.json puts e050_2 l4/l5 at stream 146553-146827, but the leaf has l4 ending 'evaṃ vijñānanirbhā' and l5 beginning 'travirodhaḥ | evaṃ rūpādi-', i.e. p.146 l.18-19 (Yamaguchi italic 'tmakatvena ... na sū', = I064, about 1,400 letters earlier in the stream). That is piece 1, with Yamaguchi's italic letters, since the reconstruction for that place (sātmakavāsanādhāyakaṃ vijñānapratyayatvenoktam iti na sū) was reverted by the cite audit. The current span instead covers p.147 l.20-22 'evam ati[tānāgata ... na vi]kalaiḥ', of which only the italic stretch is lost: it is the gap between e051_2 l3 (ends 'evam ati') and l4 (begins '[pha]laiḥ pratyayaiḥ kāryam'). 'kalaiḥ pratyayaiḥ ... ālambanapratyayo' is on the leaf (l4), so it must not be replaced. Piece 2 is that gap, with our wording plus Yamaguchi's 'tānāgatasvapnādiv'. Piece 1 is outside the ±200 window of this item, so the build has to find it by the I064 position (stream 145266-145326)."
+  },
+  {
+   "id": "F0632",
+   "italic_ok": true,
+   "italic_print": "naṃ taimirikādīnāṃ bāhyārthālambananirapekṣakaṃ evābhyupagantavyam",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "naṃ taimirikādīnāṃ bāhyārthālambananirapekṣakaṃ evābhyupagantavyam ||",
+     "reconstruction": "naṃ taimirikādīnāṃ bāhyārthālambananirapekṣam evābhyupagantavyam ||"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.148 l.3-4: upright 'sarvam eva vijñā', italic 'naṃ taimirikādīnāṃ ... evābhyupagantavyam', then '||' and Yamaguchi's own bracketed heading '[d) Pratītyasamutpādārthaḥ]'. Leaf: e051_2 l4 ends 'sarvam eva vi(jñā)', l5 begins 'āyatanārthāntaraṃ'. Our span ate upright 'vijñā'. The heading is editorial (not on the leaf) and not italic, so it now falls outside the cut; drop or keep it as a heading in the build, but not inside our ⟨ ⟩."
+  },
+  {
+   "id": "F0633",
+   "italic_ok": false,
+   "italic_print": "rthapratyayotpannārthaḥ | yathoktaṃ sūtre 'py etad asmin satīdaṃ bhavati | asyo",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "rthapratyayotpannārthaḥ | yathoktaṃ sūtre 'py etad asmin satīdaṃ bhavati | asyo",
+     "reconstruction": "rthapratyayotpannārthaḥ | yathoktaṃ sūtre 'py etad asmin satīdaṃ bhavati | asyo"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.148 l.9-10: upright 'nirihānityasama', italic 'rthapratyayotpannārthaḥ ... bhavati | asyo', upright 'tpādād idam' (Argon also took the 't'). Leaf: e051_2 l5 ends 'nirīhānityasama', l6 begins 'tpādād idam utpadyate'. Our span stopped after 'as', leaving italic 'yo' outside; extended by Yamaguchi's 'yo'."
+  },
+  {
+   "id": "F0636",
+   "italic_ok": false,
+   "italic_print": "nād hetusamāropaḥ | hetvapavādo 'haitukakalpanād iti saṃskārādīnām ahetuko",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "nād hetusamāropaḥ | hetvapavādo nirhetukatvakalpanād iti saṃskārādīnām ahetuko",
+     "reconstruction": "nād hetusamāropaḥ | hetvapavādo nirhetukatvakalpanād iti saṃskārādīnām ahetuko"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.148 l.21 + p.149 l.1-2: upright 'hetutvakalpa', italic 'nād hetusamāropaḥ | hetvapavādo 'haitukakalpanād iti saṃskārādīnām [Tib. 97,a] ahetuko' as one stretch, upright 'tpādābhyupagamād' (Argon split it and took the 't'). Leaf: e052_1 l1 ends 'evam ahetau hetutvakalpa', l2 begins 'tpādābhyupagamād avidyādīnāṃ'. Our span ended at 'ahetu'; extended by 'ko'.",
+   "print_text": "nād hetusamāropaḥ | hetvapavādo 'haitukakalpanād iti saṃskārādīnām ahetuko"
+  },
+  {
+   "id": "I066",
+   "italic_ok": false,
+   "italic_print": "",
+   "status": "argon_error",
+   "ms_place": "MAVT_e052_1_l2",
+   "aksaras": 0,
+   "basis": "The Argon italic here is 'phala' of 'phalasamāropaḥ' (p.149 l.4); the print has it upright (pencil underline only), with fn 2 'phala est omis dans le manuscrit'. On the leaf e052_1 l2 has a letter group before 'samāropaḥ sātmakānāṃ' (OCR 'jvala'), text on the leaf, no loss. The rest of the shown italics belong to F0636/F0637."
+  },
+  {
+   "id": "F0637",
+   "italic_ok": false,
+   "italic_print": "dipratyayapravṛttitvaṃ na tv asatīti saṃskārādiphaleṣv ātma",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "dipratyayapravṛttitvaṃ na tv asatīti saṃskārādiphaleṣv ātmasamārope phala",
+     "reconstruction": "dipratyayapravṛttitvaṃ na tv asatīti saṃskārādiphaleṣv ātmasamārope phala"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.149 l.6-7: upright 'avidyā', italic 'dipratyayapravṛttitvaṃ ... phaleṣv ātma', upright 'samāropa ity eke' (Argon ran the italics into 'samā'). Leaf: e052_1 l2 ends 'saṃskārādīnām avidyā', l3 begins 'samāropa ity eke'. The e-text has Stanley's 'ātmasamārope phalasamāropa'; the leaf's 'samāropa ity eke' is its last 'samāropa', so the lost part in the e-text is '...ātmasamārope phala' and our span lacked the final 'a'.",
+   "print_text": "dipratyayapravṛttitvaṃ na tv asatīti saṃskārādiphaleṣv ātma"
+  },
+  {
+   "id": "F0639",
+   "italic_ok": true,
+   "italic_print": "bhūtaṃ saṃskārādyutpattāv avidyādayaḥ kurvantīti kalpyeta | evaṃ kriyāsamāropaḥ | kriyāpavādo niḥsāmarthyakalpanād iti | avidyā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "bhūtaṃ saṃskārādyutpattāv avidyādayaḥ kurvantīti kalpyeta | evaṃ kriyāsamāropaḥ | kriyāpavādo niḥsāmarthyakalpanād iti | avidyā",
+     "reconstruction": "bhūtaṃ saṃskārādyutpattāv avidyādayaḥ kurvantīti kalpyeta | evaṃ kriyāsamāropaḥ | kriyāpavādo niḥsāmarthyakalpanād iti | avidyā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.149 l.14-16: upright 'yadi vasturūpam arthāntara', italic 'bhūtaṃ ... iti | avidyā', upright 'dīnāṃ sattāmātreṇa'. Leaf: e052_1 l4 ends 'yadi vasturūpam arthāntara' (r14 too), l5 begins 'dīnāṃ sattāmātreṇa'. Our span ate upright 'āntara'."
+  },
+  {
+   "id": "F0640",
+   "italic_ok": false,
+   "italic_print": "yāṇāṃ samāropāpavādasyābhāvād asamāropānapavādo veditavyaḥ | evam idaṃ pra",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "yāṇāṃ samāropāpavādasyābhāvād asamāropānapavādo veditavyaḥ | evaṃ idaṃ pra",
+     "reconstruction": "yāṇāṃ samāropāpavādasyābhāvād asamāropānapavādo veditavyaḥ | evam idaṃ pra"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.149 l.20-21: upright 'tasya hetuphalakri', italic 'yāṇāṃ ... evam idaṃ pra', upright 'tītyasamutpāda-' (Argon stopped before 'pra'). Leaf: e052_1 l5 ends 'tasya hetuphalakri/kra' (fn 8 Ms. phalakra......), l6 begins '[tī]tyasamutpādakauśalyam'. Our span ate upright 'kri' and stopped after 'pr'.",
+   "print_text": "yāṇāṃ samāropāpavādasyābhāvād asamāropānapavādo veditavyaḥ | evam idaṃ pra"
+  },
+  {
+   "id": "F0641",
+   "italic_ok": true,
+   "italic_print": "kartā | anyaḥ saṃskāravyatirekeṇa vijñānasya kartā nāsti | sarvatrāpi yathāyogaṃ vaktavyam | nirihebhyo 'ni",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "kartā | anyaḥ saṃskāravyatirekeṇa vijñānasya kartā nāsti | sarvatrāpi yathāyogaṃ vaktavyam | nirihebhyo 'ni",
+     "reconstruction": "kartā | anyaḥ saṃskāravyatirekeṇa vijñānasya kartā nāsti | sarvatrāpi yathāyogaṃ vaktavyam | nirīhebhyo 'ni"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.150 l.2-4: upright 'karmaṇāṃ', italic 'kartā | ... nirihebhyo 'ni', upright 'tyebhyaḥ samarthabhyaś'. Leaf: e052_1 l6 ends 'śubhāśubhānāṃ karm(aṇāṃ)', l7 begins '(tye)bhyaḥ samarthebhyaś'. Our span ate upright 'āṃ' and 'tyebhyaḥ'."
+  },
+  {
+   "id": "F0642",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "No italics: 'sthānāsthānaṃ (18,a) saptavidhapāratantryārthena veditavyam iti' upright (p.150 l.10-11). The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. e052_1 l7 ends 'sthānāsthāna(ṃ)' at the end of fol. 17b, and e022_2 l1 begins at x~200 with faint 'saptavidhapāratantryārthena veditavyam iti | tatra', so nothing is lost."
+  },
+  {
+   "id": "F0643",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "vaḥ | asthānaṃ punar asaṃbhavaḥ | tat",
+     "reconstruction": "vaḥ | asthānaṃ punar asaṃbhavaḥ | tat"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "No italics, but Yamaguchi fn 5 (p.150): 'Ms. sambha---------kāuçalyam; lacune d'onze syllabes', which he filled upright. The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. So the only loss in this span is those 11 syllables at the torn corner of l1. 'nair devānāṃ samitiṃ vrajet ... saṃbha' and 'kauśalyaṃ ... paratantrasya bhāvaḥ' are on the leaf (dark, beyond the OCR window) and stay as Yamaguchi read them, so our rewording 'antikaṃ' is dropped."
+  },
+  {
+   "id": "F0644",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "No italics and no lacuna footnote: 'aniṣṭā durgatayaḥ ... kāyavāṅmanaḥkarmasaṃgṛhītena sa' upright (p.150 l.20-22, [ṃ] his addition, fn 6 only on the Tibetan). The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. l2 runs on past the OCR window, l3 begins at x~200; Yamaguchi read all of it. The torn corner may graze the end of l2, but he noted no gap, so his text stands and our rewording ('gamanasya pāratantryapradarśanārtham') is not needed."
+  },
+  {
+   "id": "F0645",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "āṃ balava",
+     "reconstruction": "āṃ tu balava"
+    }
+   ],
+   "ms_reading": "leaf 'karmaṇa......ttvāt' (Yamaguchi fn 3)",
+   "basis": "No italics, but Yamaguchi fn 3 (p.151): 'Ms. karmaṇa......ttvāt', so only the letters between 'karmaṇ' and 'ttvād' are lost; he filled 'āṃ balava' upright. The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. The rest of the span ('uḥkhatvān na kasya cit ... karmavaśād eva ga') is on the leaf and he read it, so our rewordings outside the gap are dropped; inside the gap our 'tu' is kept."
+  },
+  {
+   "id": "F0646",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "No italics and no footnote: 'nuṣyāś ca | sucaritaṃ ... maitrī' upright (p.151 l.7-9). The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. l4 and l5 run on beyond the OCR window (x 2644 / start at x~200), so the text is on the leaf."
+  },
+  {
+   "id": "F0647",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "No italics: 'gatigamanābhāvāt | sucaritapratibaddhataiva ... kāmacchando' upright (p.151 l.11-14), fn 4 only a reading (Ms. °śuddhikleśa). The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. The text is on the leaf (l5 end, l6 start); our 'sucaritāyattataiva' rewording is not needed."
+  },
+  {
+   "id": "F0648",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "danu",
+     "reconstruction": "danu"
+    }
+   ],
+   "ms_reading": "leaf 'ta......rūpe' (Yamaguchi fn 6)",
+   "basis": "No italics, but Yamaguchi fn 6 (p.151): 'Ms. ta......rūpe', so only 'danu' of 'tadanurūpe' is lost (filled upright). The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. The rest ('ñ ca pañca bhavati | abhedena ... pravrajyābhiratiṃ ta' and 'rūpe kāyavākkarmaṇi sabrahmacā') is on the leaf and stays as Yamaguchi read it, so our rewordings (aviśeṣeṇa/viśeṣeṇa, bhavanti) are dropped."
+  },
+  {
+   "id": "F0649",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "No italics: 'śyānākāle ... smṛtyupasthāna' upright (p.151 l.20-23), fn 7/8 only readings, with the folio mark (18,b) before 'yāvad iti'. The leaf e022_2 (Yamaguchi's fol. 18a) is nearly complete: the line cutter only read x 750-2700, but the dark CLAHE image shows text from x~200 to ~4450 on all lines; only the upper right corner (l1-2, about x 3600-4200) is torn. l7 runs on to the end of fol. 18a ('...abhāvayitveti'), and e023_1 (fol. 18b) l1 begins at x~200 with 'yāvad iti paryantopadeśāt | smṛtyupasthāna-' (the OCR's unplaced first piece). Nothing is lost."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "chunk": "t_e065_1",
+ "lacunae": [
+  {
+   "id": "L106",
+   "reconstruction": "tasya prayogamūlabhūtatvāt tasminn utpanne prayogāvatāra iti tadutpāda",
+   "aksaras": 26,
+   "vs_yamaguchi": "same",
+   "confidence": "possible",
+   "tibetan": "de ni sbyor ba'i rtsa bar gyur pa'i phyir de byung na sbyor bar zhugs pa yin pas na / de bskyed pa la (sbyor bar zhugs pa'i gnas zhes bya'o) (BO_T06_D4032:281b-5, 281b-6)",
+   "attestations": [],
+   "quotation": "explains MAVBh avatārāvasthā utpāditabodhicittasya (SA_T06_vmvkbh_u:930)",
+   "size": "image says ~18; Yamaguchi/mine 26: about 8 too long",
+   "rationale": "Every member of Yamaguchi's supplement has its Tibetan counterpart: rtsa bar gyur pa'i phyir = mūlabhūtatvāt, de byung na = tasminn utpanne, sbyor bar zhugs pa yin pas na = prayogāvatāra iti, de bskyed pa = tadutpādaḥ. No attested rendering or shorter wording covers all three clauses, so I keep his text and flag the size conflict: either the Tibetan expands a shorter original, or the image estimate for this broken top corner is low. I found no evidence to say which clause is the extra one. The END warning is only spacing: Yamaguchi prints 'tadu(59,b)tpāda' with a folio mark inside the word. My tadutpāda has the same letters and joins the preserved -ḥ as tadutpādaḥ."
+  },
+  {
+   "id": "L107",
+   "reconstruction": "laprāpakopāyatvāt prayogaḥ | kathaṃ hetvavatārāvasthā bodhipakṣa",
+   "aksaras": 23,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "thog ma'i 'bras bu thob par byed pa'i thabs yin pas de la sbyor ba zhes bya'o / / ji ltar rgyun [read rgyu dang] du zhugs pa'i gnas la byang chub kyi phyogs bsgom pa'i gnas zhes bshad ce na (BO_T06_D4032:281b-10, 281b-11)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:282a-14",
+     "shows": "de la rgyu dang zhugs pa'i gnas ni byang chub sems dpa' dang gzhan dag thun mong par rig par bya'o = SA_T06_sthmavtyg:3884 'tatra hetvavatārāvasthā ...', so rgyun du zhugs pa in 281b-11 is a corruption of rgyu dang zhugs pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:3884",
+     "shows": "tatra hetvavatārāvasthā bodhisattvasya anyānāṃ ca sādhāraṇatvena veditavyā"
+    },
+    {
+     "seg": "BO_T06_D4035:84b-51<>SA_T06_-ybh-klesa:112",
+     "shows": "log par sgrub pa'i thabs yin pas na sbyor ba rnams so = mithyāpratipattyupāyatvād yogāḥ (thabs yin pas = -upāyatvāt, with a bare predicate)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~16; Yamaguchi 26; mine 23, still long",
+   "rationale": "Yamaguchi's text is about 10 akṣaras longer than the space. I keep his doctrine (the question of why the hetu and avatāra states count as states of bodhipakṣa cultivation, answered by the preserved taddhetutvāt). I tighten the first clause: thabs yin pas takes the ablative upāyatvāt, and I give the bare predicate prayogaḥ in place of iti sa prayoga ucyate. The opening join piece la-prāpaka is kept, compounded with upāya. The START warning comes from the compounding (laprāpaka + upāyatvāt). The join itself is unchanged: prathamapha-laprāpaka.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_T06_D4032:282a-14",
+     "shows": "rgyu dang zhugs pa'i gnas = hetvavatārāvasthā in this same ṭīkā, so rgyun du zhugs pa in 281b-11 is a corruption of rgyu dang zhugs pa"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "rgyu dang zhugs pa = hetvavatāra is confirmed within the ṭīkā. 'thabs yin pas ... sbyor ba' = '-upāyatvād yogāḥ' with a bare predicate is attested in the Yogācārabhūmi, which supports the shorter 'prāpakopāyatvāt prayogaḥ' that the space requires.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4032:282a-14",
+      "outcome": "wording_corrected",
+      "note": "The Tibetan has only 'rgyu dang zhugs pa'i gnas'. The equation with hetvavatārāvasthā comes from Yamaguchi's aligned SA_T06_sthmavtyg:3884, now cited with it. Also added the Yogācārabhūmi pair for '-upāyatvāt' + bare predicate."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L108",
+   "reconstruction": "gānantaraṃ phalāvasthā | sakaraṇīyāva",
+   "aksaras": 14,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de bas na sbyor ba'i 'og tu 'bras bu'i gnas so (BO_T06_D4032:281b-15); the Tibetan has nothing for the sakaraṇīya pratīka and its explanation (it skips from 'bras bu'i gnas straight to bya ba med pa'i gnas, 281b-16)",
+   "attestations": [],
+   "quotation": "MAVBh sakaraṇīyāvasthā śaikṣasya (SA_T06_vmvkbh_u:932), cited as the pratīka sakaraṇīyāvastheti",
+   "size": "image says ~19; mine 14: about 5 short",
+   "rationale": "ataḥ prayogānantaraṃ phalāvasthā renders de bas na sbyor ba'i 'og tu 'bras bu'i gnas so exactly. The pratīka sakaraṇīyāva- must end the lacuna (MS -stheti, see readings). The space may have held a few more akṣaras, but the Tibetan omits this whole sakaraṇīya passage, so there is nothing to recover them from."
+  },
+  {
+   "id": "L109",
+   "reconstruction": "rāgatvāt | tasya phalānāṃ parisamāptatvāt phalāntaraprāptikaraṇīyāsad",
+   "aksaras": 26,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "khams gsum gyi 'dod chags dang bral ba'i phyir mi slob pa ste / de'i 'bras bu rnams yongs su rdzogs pas na / 'bras bu gzhan thob par bya ba med pa'i phyir (BO_T06_D4032:281b-17, 18, 19)",
+   "attestations": [
+    {
+     "seg": "SA_K01_vinv01_u:803",
+     "shows": "traidhātukavītarāgaḥ is an adjective of the arhat, so the ablative of reason is -vītarāgatvāt (cf. SA_T06_Asaṅga_Bodhisattvabhūmi:8742 kāma-vītarāgatvāt)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~20; mine 26 (Yamaguchi 25); the content is fixed by the Tibetan and by the preserved parallel sentence, so I accept the excess",
+   "rationale": "The first word is changed on purpose: vītarāgāt (the ablative of an adjective standing alone) is awkward, while 'dod chags dang bral ba'i phyir and Sanskrit usage (kāma-vītarāgatvāt) point to traidhātukavītarāgatvāt. The rest mirrors the preserved sakaraṇīya sentence (tasya phalānām aparisamāptatvāt phalāntaraprāptiṃ prati karaṇīyasadbhāvāt) and the Tibetan, so I keep it, though it is somewhat long for the space."
+  },
+  {
+   "id": "L110",
+   "reconstruction": "bhijñādiguṇaviśeṣaniṣpannāvasthā viśeṣāvasthety ucyate | u",
+   "aksaras": 22,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "gzhan las khyad zhugs par mngon par shes pa la sogs pa yon tan gyi khyad par bsgrub pa'i gnas la khyad par gyi gnas zhes bya'o (BO_T06_D4032:281b-21)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~22; mine 22",
+   "rationale": "It fits the space and the Tibetan, and repeats the bhāṣya term abhijñādiguṇaviśeṣa. The pattern -avasthety ucyate is Sthiramati's own: it is preserved in prayogāvatārāvasthety ucyate and saivānuttarety ucyate. bsgrub pa normally renders sādhana or niṣpādana rather than niṣpanna (MITRA dictionary), but that alone is not enough to change his word."
+  },
+  {
+   "id": "L111",
+   "reconstruction": "ttarabhūtatvād uttarāvasthā | anuttarāvasthā buddhasya | kim",
+   "aksaras": 21,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "de las gzhan pa'i theg pa'i bla mar gyur pas na / gnas de la bla ma'i gnas zhes bya'o / / bla na med pa'i gnas ni sangs rgyas te / ci'i (phyir) (BO_T06_D4032:282a-2, 282a-3, 282a-4, 282a-5)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:282a-2",
+     "shows": "'de las gzhan pa'i theg pa'i bla mar gyur pas na' = tadanyayānottarabhūtatvāt (ablative of reason)"
+    },
+    {
+     "seg": "BO_T06_D4032:282a-3",
+     "shows": "'gnas de la bla ma'i gnas zhes bya'o' = (tadavasthā) uttarāvasthety ucyate: the Tibetan has the naming formula that the shortened text drops"
+    },
+    {
+     "seg": "BO_T06_D4032:282a-4",
+     "shows": "'bla na med pa'i gnas ni sangs rgyas te' = anuttarāvasthā buddhasya"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:936",
+     "shows": "bhāṣya 'anuttarāvasthā buddhasya tata ūrdham avasthābhāvād'"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4038",
+     "shows": "preserved pattern 'vyāptyavasthā uttarāvasthā bodhisattvānāṃ daśabhūmivyāpanād vyāptyavasthety ucyate'"
+    }
+   ],
+   "quotation": "MAVBh anuttarāvasthā buddhasya tata ūrdham avasthābhāvāt (SA_T06_vmvkbh_u:936)",
+   "size": "image says ~17; Yamaguchi 27; mine 21",
+   "rationale": "Yamaguchi's text is about 10 akṣaras too long. The first word is changed on purpose: bla mar gyur pas na is an ablative of reason, and -ottarabhūtatvāt expresses it (his -ottarabhūtāt, the ablative of the adjective, is awkward). I drop his tadavasthā ... ity ucyate to fit the space. The bhāṣya pratīka anuttarāvasthā buddhasya and the join kim (kāraṇam) are kept. If the space allowed, uttarāvasthety ucyate (Sthiramati's preserved pattern) would be the fuller form.",
+   "attestations_pre_cite": [],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "'-ottarabhūtatvāt' fits the Tibetan ablative of reason, and the bhāṣya pratīka and the join are sound. Caveat: the Tibetan (282a-3) has 'gnas de la ... zhes bya'o', which Yamaguchi's 'tadavasthā ... ity ucyate' renders. Dropping it rests only on the measured space (about 10 akṣaras too long). If the space measurement is uncertain, 'uttarāvasthety ucyate' is the better-supported fuller form.",
+    "changes": []
+   }
+  },
+  {
+   "id": "L112",
+   "reconstruction": "d uktaṃ parisamāptāpi niravaśeṣāvasthā bodhisa",
+   "aksaras": 18,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de snyed du bshad pas gnas ma lus par yongs su rdzogs kyang byang chub sems dpa' (BO_T06_D4032:282a-9)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~16; mine 18",
+   "rationale": "de snyed du bshad = iyad uktam, ma lus par = niravaśeṣā, yongs su rdzogs kyang = parisamāptāpi. It fits the space and joins iya- and -ttvānām. There is no evidence for a change."
+  },
+  {
+   "id": "L113",
+   "reconstruction": "tatra hetvavatārāvasthe bodhisattvānyasādhāraṇe",
+   "aksaras": 18,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "possible",
+   "tibetan": "de la rgyu dang zhugs pa'i gnas ni byang chub sems dpa' dang gzhan dag thun mong par (rig par bya'o) (BO_T06_D4032:282a-14)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:282a-14",
+     "shows": "de la rgyu dang zhugs pa'i gnas ni byang chub sems dpa' dang gzhan dag thun mong par rig par bya'o"
+    },
+    {
+     "seg": "BO_T03_D3805:179b-11<>SA_T03_bsa051_u:7421",
+     "shows": "gzhan dag dang thun mong ma yin pa = anyair asādhāraṇaḥ (āveṇiko 'nyairasādhāraṇaḥ), so gzhan dag ... thun mong = anya-sādhāraṇa"
+    },
+    {
+     "seg": "dict thun mong",
+     "shows": "thun mong = sādhāraṇa (202)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:3843",
+     "shows": "avatārāvasthā utpāditabodhicittasya: avatāra is a state of its own, so hetu- and avatārāvasthā are two states (dual)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~14; Yamaguchi 28; mine 18",
+   "rationale": "Yamaguchi's sentence is twice the size of the space and has a wrong gender (anyānāṃ, feminine, for the other persons). rgyu dang zhugs pa'i gnas is a dvandva of two states (hetu- and avatārāvasthā), hence the dual. The compact compound bodhisattvānyasādhāraṇe renders byang chub sems dpa' dang gzhan dag thun mong par. I leave out veditavye (rig par bya'o) for the space. The last word is changed on purpose: the dual predicate replaces his veditavyā, and the preserved daṇḍa follows directly.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_T03_D3805:179b-11<>SA_T03_bsa051_u:7421",
+     "shows": "gzhan dag dang thun mong ma yin pa = anyair asādhāraṇaḥ, so gzhan dag ... thun mong = anya-sādhāraṇa"
+    },
+    {
+     "seg": "dict thun mong",
+     "shows": "thun mong = sādhāraṇa (202)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The evidence supports anya-sādhāraṇa and the reading of two states. Leaving out veditavye is a space decision I cannot check.",
+    "changes": [
+     {
+      "seg_old": "BO_T03_D3805:179b-11<>SA_T03_bsa051_u:7421",
+      "outcome": "ok_as_is",
+      "note": "False alarm. The pair has 'āveṇiko 'nyairasādhāraṇaḥ' (anyair without a space)."
+     }
+    ]
+   }
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e065_1_l3",
+   "yamaguchi": "sthā hi śaikṣasya | tasya phalānām",
+   "ms": "stheti śaikṣas tasya phalānām (image, upscaled: the first akṣara has the pṛṣṭhamātrā e, followed by ti; no syllable ya after śaikṣa)",
+   "proposed": "(sakaraṇīyāva)stheti | śaikṣas tasya phalānām",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "the Tibetan omits the sakaraṇīya passage (BO_T06_D4032:281b-15/16)",
+   "rationale": "The leaf gives the pratīka sakaraṇīyāvastheti followed by its gloss śaikṣaḥ, with the reason tasya phalānām aparisamāptatvāt. This is the same pattern as the next pratīka, akaraṇīyāvasthā 'śaikṣasyeti | aśaikṣo hi. Yamaguchi's hi and śaikṣasya are not on the leaf."
+  },
+  {
+   "line": "MAVT_e065_1_l7",
+   "yamaguchi": "adhimukticaryādyava sthābhiṣekādyavasthāvasānāḥ",
+   "ms": "adhimuktyādyavasthā abhiṣekādyavasthāvasānāḥ",
+   "proposed": "adhimuktyādyavasthā abhiṣekādyavasthāvasānāḥ",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "mos pas spyod pa la sogs pa'i gnas nas / dbang bskur ba'i gnas la thug gi bar du (BO_T06_D4032:282a-10, 11)",
+   "rationale": "The leaf has adhimuktyādy-avasthāḥ in the nominative plural (sandhi -ā a-), which agrees with avasānāḥ and uktāḥ: 'the states beginning with adhimukti and ending with the abhiṣeka state'. The term is the bhāṣya's adhimuktyavasthā (SA_T06_vmvkbh_u:936, and tatrādhimuktyavasthā on the next leaf). caryā follows the Tibetan's explanatory mos pas spyod pa and is not needed."
+  },
+  {
+   "line": "MAVT_e065_1_l7",
+   "yamaguchi": "ekadaśabhūmiprabhedasandarśanārtham",
+   "ms": "ekādaśabhūmiprabhedasandarśanārtham",
+   "proposed": "ekādaśabhūmiprabhedasandarśanārtham",
+   "basis": "manuscript",
+   "type": "form",
+   "confidence": "certain",
+   "tibetan": "sa bcu gcig (BO_T06_D4032:282a-9)",
+   "rationale": "The numeral is ekādaśa, as the leaf has it. Yamaguchi's ekadaśa is a slip."
+  },
+  {
+   "line": "MAVT_e065_1_l7",
+   "yamaguchi": "kāyatrayaprathedapradarśanārthaṃ",
+   "ms": "kāyatrayaprabhedapradarśanārthaṃ",
+   "proposed": "kāyatrayaprabhedapradarśanārthaṃ",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "certain",
+   "tibetan": "sku gsum rab tu dbye ba bstan pa'i phyir (BO_T06_D4032:282a-12)",
+   "rationale": "prathed- is not a word. The leaf and the Tibetan rab tu dbye ba give prabheda, as in ekādaśabhūmiprabheda just before."
+  }
+ ],
+ "notes": "Sizes: on this leaf Yamaguchi's supplements are mostly too long, and grossly so in L106, L107, L111 and L113 (8 to 14 akṣaras). I shortened where the Tibetan allowed (L107, L111, L113). In L106 every clause has a Tibetan counterpart, so the size conflict stays open. Tibetan alignment: D4032 281b-11 reads rgyun du zhugs pa'i gnas, a corruption of rgyu dang zhugs pa'i gnas (cf. 282a-14). D4032 also has nothing for the sakaraṇīya pratīka and its explanation (between 281b-15 and 281b-16). Line 1: Yamaguchi's bracketed kuśala[mūla]samārambhaḥ is not on the leaf (the leaf has kuśalasamārambhaḥ). The Tibetan dge ba'i rtsa ba yang dag par brtsams supports mūla, but neither compound is attested in the corpus, so I leave this open. MS slips not recorded (Yamaguchi correct): cittotpāda for cittotpādād, samantāgata, viśeśaiḥ, viśiṣṭhā'avasthā, sauvānuttarā, tisryo, adhimkticaryā, bodhisattvasy svapara-."
+}

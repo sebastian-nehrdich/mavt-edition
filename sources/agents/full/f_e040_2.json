@@ -1,0 +1,411 @@
+{
+ "chunk": "f_e040_2",
+ "lacunae": [
+  {
+   "id": "F0490",
+   "reconstruction": "rā | tataḥ parikalpitasvabhāvābhiniveśavāsanā vāsanāsamudaya ity ucyate | samutthānasamu",
+   "aksaras": 34,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "de bas na kun brtags pa'i ngo bo nyid la bag chags kyis kun 'byung ba zhes bya'o/ / kun nas byung ba'i kun 'byung ni (BO_T06_D4032:248a-4, 248a-5)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4027:11b-34 <> SA_T06_vmvkbh_u:594",
+     "shows": "bag chags kyi kun 'byung ba ni kun brtags pa'i ngo bo nyid la mngon par zhen pa'i bag chags = vāsanāsamudayaḥ parikalpitasvabhāvābhiniveśavāsanā; kun nas 'byung ba'i kun 'byung ba = samutthānasamudayaḥ"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya III.8 (SA_T06_vmvkbh_u:594): vāsanāsamudayaḥ parikalpitasvabhāvābhiniveśavāsanā",
+   "size": "image ~32; mine 33; Yamaguchi's 26 is short",
+   "rationale": "Yamaguchi's 'parikalpitasvabhāvo vāsanāsamudaya' makes the parikalpita nature itself the samudaya, against the bhāṣya, which defines vāsanāsamudaya as parikalpitasvabhāvābhiniveśavāsanā; the preceding preserved sentence (abhiniveśam upādāya ... vāsanāṃ vyavasthāpayanti, na tu vigatābhiniveśāḥ) leads straight to this conclusion. Tib 'kun brtags pa'i ngo bo nyid la bag chags' (with la, as in the bhāṣya's Tibetan for the abhiniveśa compound) fits the compound better than a nominative parikalpitasvabhāvaḥ. 'zhes bya'o' = ity ucyate. The longer wording also fills the measured space (32) that Yamaguchi's 26 leaves unfilled. Junction pieces kept."
+  },
+  {
+   "id": "F0491",
+   "reconstruction": "aratantrasvabhāvaḥ | avisaṃyogasamudayas tathatāyā iti | katham ity ata āha | āvaraṇā",
+   "aksaras": 33,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "gzhan gyi dbang gi ngo bo nyid do/ / ma bral ba'i kun 'byung ba ni de bzhin nyid la bya ste/ ji lta zhe na de'i phyir/ sgrib pa dang ma bral zhes bya ba smos te/ (BO_T06_D4032:248a-9..12)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:595-596",
+     "shows": "avisaṃyogasamudayaḥ / tathatāyā āvaraṇāvisaṃyogaḥ: the pratīkas avisaṃyogasamudayaḥ ... tathatāyāḥ and āvaraṇāvisaṃyoga iti are bhāṣya words"
+    },
+    {
+     "seg": "preserved MAVT_e040_2_l1",
+     "shows": "te ca vasturūpatvāt p- continues paratantrasvabhāvaḥ (Tib dngos po'i rang bzhin yin pas gzhan gyi dbang gi ngo bo nyid)"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya III.8 (SA_T06_vmvkbh_u:595-596): avisaṃyogasamudayaḥ tathatāyā āvaraṇāvisaṃyogaḥ",
+   "size": "image ~31; mine 33; fits",
+   "rationale": "Yamaguchi's supplement follows the bhāṣya pratīkas and the Tibetan step by step (ji lta zhe na de'i phyir ... smos te = katham ity ata āha) and fits the space. No change."
+  },
+  {
+   "id": "F0492",
+   "reconstruction": "yanāmalābha iti | trividhena nirodhena mūlatattve nirodhasatyam | tat punar na vijñ",
+   "aksaras": 29,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "kun 'byung ba'i ming 'thob po zhes bya bar bstan par 'gyur ro/ / 'gog pa rnam pa gsum gyis rtsa ba'i de kho nar 'gog pa'i bden pa yin na de yang mi shes nas de'i phyir/ (BO_T06_D4032:248a-15, 248a-16)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:597",
+     "shows": "bhāṣya: trividhena nirodhena nirodhasatyaṃ"
+    },
+    {
+     "seg": "BO_T06_D4032:248a-16",
+     "shows": "'gog pa rnam pa gsum gyis rtsa ba'i de kho nar 'gog pa'i bden pa yin na de yang mi shes nas de'i phyir"
+    },
+    {
+     "seg": "BO_T06_D4032:248a-27",
+     "shows": "de yang mi shes nas de'i phyir (same formula, later in the text)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2524",
+     "shows": "tat punar na vijñāyata ity ata āha (Sanskrit of the same formula)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2541",
+     "shows": "ukto nirodhasatyasya mūlatattve 'ntarbhāvaḥ (locative mūlatattve)"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:597): trividhena nirodhena nirodhasatyam",
+   "size": "image ~28; mine 29",
+   "rationale": "Two changes. Tib 'rtsa ba'i de kho nar' (la-don) gives a locative: mūlatattve, as in the preserved summary 'nirodhasatyasya mūlatattve 'ntarbhāvaḥ'; Yamaguchi's nominative mūlatattvaṃ has no support. Tib 'de yang mi shes nas de'i phyir' is the same formula that four lines on is preserved on the leaf as 'tat punar na vijñāyata ity ata āha', so 'tat punar' replaces Yamaguchi's 'tac ca'. Junctions kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_vmvkbh_u:597",
+     "shows": "bhāṣya: trividhena nirodhena nirodhasatyaṃ"
+    },
+    {
+     "seg": "BO_T06_D4032:248a-27 with preserved MAVT_e040_2_l4",
+     "shows": "'de yang mi shes nas de'i phyir' = preserved 'tat punar na vijñāyata ity ata āha'"
+    },
+    {
+     "seg": "preserved MAVT_e041_1_l1",
+     "shows": "ukto nirodhasatyasya mūlatattve 'ntarbhāvaḥ (locative mūlatattve)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The Tibetan la-don (de kho nar) and the ṭīkā's own phrase 'mūlatattve 'ntarbhāvaḥ' support the locative. 'de yang mi shes nas de'i phyir' is the same formula that the ṭīkā elsewhere gives as 'tat punar na vijñāyata ity ata āha'. The joins are intact.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4032:248a-27 with preserved MAVT_e040_2_l4",
+      "outcome": "id_corrected",
+      "note": "248a-27 reads 'de yang mi shes nas de'i phyir'. The Sanskrit 'tat punar na vijñāyata ity ata āha' is cited separately as SA_T06_sthmavtyg:2524."
+     },
+     {
+      "seg_old": "preserved MAVT_e041_1_l1",
+      "outcome": "id_corrected",
+      "note": "Replaced with SA_T06_sthmavtyg:2541, which reads 'ukto nirodhasatyasya mūlatattve 'ntarbhāvaḥ'."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0493",
+   "reconstruction": "tvād ātyantikānutpattir vandhyāputravat | grāhyagrāhakayor anutpattiḥ paratantrasya | tasyāpi grāhyagrāha",
+   "aksaras": 32,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de ni mo gsham gyi bu bzhin du ngo bo nyid med pas gtan du mi skye ste/ gzung ba dang 'dzin pa gnyis mi skye ba ni gzhan gyi dbang ste/ de yang gzung ba dang 'dzin pa gnyis kyi rang bzhin dang gtan bral ba'i phyir (BO_T06_D4032:248a-22..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:600",
+     "shows": "bhāṣya: grāhyagrāhakayor anutpattir"
+    },
+    {
+     "seg": "BO_T06_D4053:68a-1<>SA_T06_abhsubhu:2673",
+     "shows": "gtan du mi skye ba = (duḥkhasy)ātyantamanutpatti-"
+    },
+    {
+     "seg": "BO_T07_D4092:15a-14<>SA_T07_yabhkvyu:887",
+     "shows": "de gtan du mi skye bar = atyantaṃ tadanutpattir"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2521",
+     "shows": "Yamaguchi: tasyāpi grāhyagrāhakasvarūpābhyām atyantarahitatvād"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya III.9 (SA_T06_vmvkbh_u:600): grāhyagrāhakayor anutpattiḥ",
+   "size": "image ~28 for the lost part; mine 32 including 'tvād ā' (end of l3, on the leaf) and the opening 'grā'; the lost part proper is about 29-30, fits",
+   "rationale": "The image shows the end of l3 as '...niḥsvabhāvatvād ā' (r14 OCR 'tvādā' agrees), so 'tvād ā-' is preserved and confirms Yamaguchi's ātyantika-; the start of l4 reads 'hyagrāhakarūpābhyām' (one akṣara 'rū' between 'ka' and 'pā', no 'sva'), so the lacuna ends with 'grā', not 'grāhyagrāha'. Hence the last piece is deliberately shortened to 'grā' (see reading for l4). Otherwise Yamaguchi is right; his 'grāhva' is a misprint for the bhāṣya's grāhya-. The checker's END warning is intended: the leaf begins l4 with 'hya', so only 'grā' is lost.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_vmvkbh_u:600",
+     "shows": "bhāṣya: grāhyagrāhakayor anutpattiḥ"
+    },
+    {
+     "seg": "BO_T06_D4053:68a-1 <> SA_T06_abhsubhu:2673",
+     "shows": "gtan du mi skye ba = atyantam anutpatti-"
+    },
+    {
+     "seg": "preserved MAVT_e040_2_l3",
+     "shows": "parallel 'tatra svabhāvānutpattiḥ parikalpitasya' (Tib ... ni kun brtags pa ste) supports 'anutpattiḥ paratantrasya'"
+    }
+   ],
+   "cite_audit": {
+    "action": "revise",
+    "reason": "The wording is correct (Yamaguchi, with grāhva corrected to grāhya), but shortening the end to 'grā' breaks the join. The preserved text after the break begins 'kasvarūpābhyām', so 'tasyāpi grā' + 'kasvarūpābhyām' gives a non-word. Yamaguchi's 'grāhyagrāha' is restored so that the join gives grāhyagrāhakasvarūpābhyām (= Yamaguchi 2521).",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4053:68a-1 <> SA_T06_abhsubhu:2673",
+      "outcome": "ok_as_is",
+      "note": "False alarm: the Sanskrit has 'duḥkhasyātyantamanutpatti' written as one word. Also added D4092:15a-14<>yabhkvyu:887 (atyantaṃ ... anutpattir)."
+     },
+     {
+      "seg_old": "preserved MAVT_e040_2_l3",
+      "outcome": "dropped",
+      "note": "Not a segment id the tools can print. The parallel is already in the 'before' text."
+     }
+    ]
+   },
+   "reconstruction_pre_cite": "tvād ātyantikānutpattir vandhyāputravat | grāhyagrāhakayor anutpattiḥ paratantrasya | tasyāpi grā"
+  },
+  {
+   "id": "F0494",
+   "reconstruction": "āha | pratisaṃkhyānirodhatathatākhyam iti | malaṃ dvividham | rāgādyāvaraṇ",
+   "aksaras": 26,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de'i phyir so sor brtags pa'i 'gog pa dang / de bzhin nyid ces bya ba'o zhes bya ba smos so/ / dri ma ni rnam pa gnyis te/ 'dod chags la sogs pa'i sgrib pa dang kun brtags pa'o (BO_T06_D4032:248a-27, 248b-0..2)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:600",
+     "shows": "bhāṣya: malaśāntidvayaṃ ca pratisaṃkhyānirodhatathatākhyam"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya III.9 (SA_T06_vmvkbh_u:600): pratisaṃkhyānirodhatathatākhyam",
+   "size": "image ~29; mine 26; within tolerance",
+   "rationale": "The pratīka is exactly the bhāṣya's wording and 'malaṃ dvividham' renders 'dri ma ni rnam pa gnyis te'. No evidence against Yamaguchi; kept."
+  },
+  {
+   "id": "F0495",
+   "reconstruction": "jñānena parikalpitamalasyānutpādātmikā śāntiḥ tathatā | etad dhi dvayaṃ pariniṣpa",
+   "aksaras": 30,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "gnyis su med pa'i ye shes kyis kun brtags pa'i dri ma mi skye ba'i bdag nyid kyis zhi ba ni de bzhin nyid do/ / 'di gnyis ni yongs su grub pa'i ngo bo nyid do (BO_T06_D4032:248b-5, 248b-6)",
+   "attestations": [
+    {
+     "seg": "preserved MAVT_e040_2_l5",
+     "shows": "parallel wording 'rāgādimalānām atyantam anutpādātmikā śāntiḥ pratisaṃkhyānirodhaḥ' (Tib mi skye ba'i bdag nyid kyis zhi ba)"
+    }
+   ],
+   "quotation": "",
+   "size": "image ~30; mine 30",
+   "rationale": "Built on the preserved parallel sentence of l5 and matches the Tibetan clause for clause; fits the space. Kept."
+  },
+  {
+   "id": "F0496",
+   "reconstruction": "atety ucyate | dvayanirodhaḥ prakṛtinirodhaś ceti vacanāt | prakṛtir iti tathatā | prakṛ",
+   "aksaras": 31,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de bzhin nyid ces brjod do/ gnyis 'gog pa dang rang bzhin 'gog pa zhes 'byung ba'i phyir ro/ / rang bzhin zhes bya ba ni sems rang bzhin gyis 'od gsal ba'i phyir de bzhin nyid la bya'o (BO_T06_D4032:248b-8..10)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:601-602",
+     "shows": "bhāṣya: dvayanirodhaḥ / prakṛtinirodhaś ca"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya III.9 (SA_T06_vmvkbh_u:601-602): dvayanirodhaḥ prakṛtinirodhaś ca",
+   "size": "image ~28; mine 31; within tolerance",
+   "rationale": "The wording inside the lacuna is right (bhāṣya quotation with 'zhes 'byung ba'i phyir' = iti vacanāt; prakṛtir iti tathatā ... prakṛtiprabhāsvaratvāc cittasyeti). But the image shows that l6 does not end in '...śāntis tath': it ends '...maladvayaśāntir iti malaśānti' (both OCRs agree, checked on the crop), so the text runs '...kleśaparikalpitamaladvayaśāntir iti malaśāntis tathatety ucyate'; see the reading for l6. The start of l7 was checked on the image: 'prabhāsvaratvāc cittasyety atas tathatālambanād'."
+  },
+  {
+   "id": "F0497",
+   "reconstruction": "athatety apare | nirodhasya punar anutpādātmakatvāt sarvaṃ svabhāvānutpattyādikaṃ saṃ",
+   "aksaras": 30,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "kha cig na re 'dir 'gags pas 'gog pa ni de bzhin nyid do/ / 'gog pa ni mi skye ba'i bdag nyid pas ngo bo nyid kyis mi skye ba la sogs pa thams cad bsdus te (BO_T06_D4032:248b-13, 248b-14)",
+   "attestations": [
+    {
+     "seg": "SA_T04_canprasu:4538",
+     "shows": "anutpādātmakaḥ (masc., of svabhāva): the masculine/neuter form of the compound"
+    },
+    {
+     "seg": "preserved MAVT_e040_2_l5",
+     "shows": "anutpādātmikā only where it agrees with feminine śāntiḥ"
+    }
+   ],
+   "quotation": "",
+   "size": "image ~33; mine 30; within tolerance",
+   "rationale": "Only a form: with masculine nirodha the abstract must be anutpādātmaka-tvāt; Yamaguchi's anutpādātmika-tvāt carries over the feminine of 'anutpādātmikā śāntiḥ'. Otherwise his wording matches Tib clause by clause (kha cig na re ... = ... ity apare; thams cad bsdus te = sarvaṃ ... saṃkṣipya)."
+  },
+  {
+   "id": "F0498",
+   "reconstruction": "vyavasthāpyata ity ata āha | parijñāyāṃ prahāṇe cetyādi | parikalpitasya parijñāna i",
+   "aksaras": 29,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "rtsa ba'i de kho nar rnam pa gsum du ji ltar rab tu gzhag ce na zhes dris pa dang de'i phyir/ yongs su shes par bya ba la sogs pa gsungs so/ / kun brtags pa ni yongs su shes par bya ba'o zhes bya ba la/ (BO_T06_D4032:248b-17..19)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:603",
+     "shows": "bhāṣya question: mārgasatyaṃ trividhe mūlatatve kathaṃ vyavasthāpyate"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:604",
+     "shows": "kārikā III.9: parijñāyāṃ prahāṇe ca prāptisākṣātkṛtāv ayaṃ"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:607",
+     "shows": "bhāṣya: parikalpitasya parijñāne"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya SA_T06_vmvkbh_u:603 (kathaṃ vyavasthāpyate), kārikā III.9 (604), bhāṣya 607 (parikalpitasya parijñāne)",
+   "size": "image ~31; mine 31",
+   "rationale": "The sentence the ṭīkā asks ('pṛcchati', preserved) is the bhāṣya's own question, which reads 'kathaṃ vyavasthāpyate', not Yamaguchi's 'pratyavasthāpyate' (a word that means 'is refuted/answered'); the first piece is therefore changed on purpose. Tib 'de'i phyir ... gsungs so' is the formula for 'ity ata āha' throughout this passage, and 'la sogs pa' = ityādi; Yamaguchi's 'ity ataḥ parijñāyāṃ prahāṇe ca | ityādivacanam' leaves 'ataḥ' without a verb. The kārikā words are kept as Yamaguchi has them. The checker's START warning is intended (pratyavasthāpyata -> vyavasthāpyata, from the bhāṣya)."
+  },
+  {
+   "id": "F0499",
+   "reconstruction": "thāsattvaṃ vijñeyaṃ na tu kalpitavat sarvātmanāsattvam | karmakleśayor vastvātmatvā",
+   "aksaras": 27,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "ji ltar snang ba de ltar med par shes par bya'i/ brtags pa bzhin du thams cad kyi bdag nyid kyis med par ni ma yin no/ / las dang nyon mongs pa ni dngos po'i bdag nyid yin pas (BO_T06_D4032:248b-22, 248b-23, 249a-0, 249a-1)",
+   "attestations": [
+    {
+     "seg": "dict.py thams cad kyi bdag nyid",
+     "shows": "instrumental thams cad kyi bdag nyid kyis = sarvātmanā (sarva-ātman 13)"
+    },
+    {
+     "seg": "BO_T11_D4268:102a-3 <> SA_T11_n2992u:834",
+     "shows": "thams cad kyi bdag nyid kyis = sarvātmanā"
+    },
+    {
+     "seg": "BO_T02_D1189:226a-30 <> SA_T02_Ratnākaraśānti_Muktāvalī-Hevajratantra_Tripathi-Negi_2001:305",
+     "shows": "thams cad kyi bdag nyid kyis = sarvātmanā"
+    }
+   ],
+   "quotation": "",
+   "size": "image ~28; mine 27",
+   "rationale": "'thams cad kyi bdag nyid kyis' is the standard rendering of the adverb sarvātmanā ('entirely'), attested several times; Yamaguchi's 'sarvātmatvena' is not idiomatic. The Tibetan order (brtags pa bzhin du first) is followed. The rest of Yamaguchi's wording fits and is kept with both junctions."
+  },
+  {
+   "id": "F0500",
+   "reconstruction": "yaparivṛttitaś ca | āśrayaparivṛttir vimuktidharmakāyatvena sākṣātkartavyeti śūnyatā pa",
+   "aksaras": 33,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "gnas gyur pa nyid du yongs su shes par bya zhing / gnas par gyur pa nyid rnam par grol ba chos kyi skur mngon sum du bya ba yin pas stong pa nyid ni yongs su shes par bya ba'o (BO_T06_D4032:249a-3, 249a-4)",
+   "attestations": [
+    {
+     "seg": "SA_T06_bsa073_u:1538",
+     "shows": "vimuktidharmakāyau: vimukti and dharmakāya as a pair, the source of Tib 'rnam par grol ba chos kyi sku' without genitive"
+    },
+    {
+     "seg": "SA_T06_bsa073_u:1561",
+     "shows": "vimuktidharmakāyābhyāṃ"
+    }
+   ],
+   "quotation": "",
+   "size": "image ~26; mine 33 by the checker, but 'yapari' (3 akṣaras) stands on the leaf at the end of l3, so the lost part is about 30, at the upper edge of the tolerance; Yamaguchi's lost part would be 32. The size warning is accepted: the Tibetan repeats 'gnas par gyur pa nyid' and 'rnam par grol ba chos kyi sku', and no shorter wording renders it",
+   "rationale": "The image shows l3 ending '...lakṣaṇam ataḥ parijñeyaḥ | āśrayapari', so 'yapari' is preserved and the form is parivṛtti; Yamaguchi's 'āśrayaparāvṛttitā' in the next clause is replaced by the same 'āśrayaparivṛttiḥ' (Tib gnas par gyur pa nyid), which also removes his odd -tā. 'rnam par grol ba chos kyi sku' renders the attested pair vimukti-dharmakāya (Ratnagotravibhāga), not 'vinirmuktadharmakāya'. Junction pieces kept formally; the lost stretch proper begins at 'vṛttitaś'."
+  },
+  {
+   "id": "F0501",
+   "reconstruction": "parijñeyaṃ prathamaṃ tṛtīyaṃ ca | dvitīyaṃ tūbhayaparijñeyam | sākṣātkri",
+   "aksaras": 24,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de la dngos po [read dang po] dang gsum pa ni shes pa'i yongs su shes pas yongs su shes par bya ba'o/ / gnyis pa ni gnyis kas yongs su shes par bya'o/ / mngon sum du bya ba rnam pa gnyis ni (BO_T06_D4032:249a-8..10)",
+   "attestations": [
+    {
+     "seg": "preserved MAVT_e041_1_l5",
+     "shows": "parallel 'sākṣātkriyāpi dvidhā ... tatra jñānasākṣātkriyayā trayam api sākṣātkartavyam | prāptisākṣātkriyayā tu tṛtīyam eva' (leaf spelling tṛtīya)"
+    }
+   ],
+   "quotation": "",
+   "size": "image ~28; mine 24; slightly short but within tolerance",
+   "rationale": "Yamaguchi's structure (jñānaparijñā-parijñeyam, ubhaya-parijñeyam) is good Sanskrit and fits Tib; only orthography is adjusted: tṛtīya as the leaf spells it in l5, and the hiatus 'tu ubhaya' joined to 'tūbhaya'. The Tibetan 'dngos po' is a corruption of 'dang po' (prathama)."
+  },
+  {
+   "id": "F0502",
+   "reconstruction": "mūlatattve parijñāprahāṇasākṣātkriyāyāṃ mārgasatyavyavasthānam iti veditavyam | na",
+   "aksaras": 30,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de ltar rtsa ba'i de kho na 'dir yongs su shes par bya ba dang / spang bar bya ba dang / mngon sum du bya ba rnams kyis lam gyi bden pa rnam par gzhag par rig par bya'i/ de'i khongs su gtogs par bsdu ba ni ma yin no (BO_T06_D4032:249a-15, 249a-18)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:608",
+     "shows": "bhāṣya: evam atra parijñāprahāṇasākṣātkriyāyāṃ mārgasatyavyavasthānam iti veditavyaṃ"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:608) with mūlatattve added (Tib rtsa ba'i de kho na)",
+   "size": "image ~30; mine 30",
+   "rationale": "Bhāṣya quotation with the ṭīkā's addition mūlatattve, matching Tib; 'bya'i ... ma yin' = 'na tu'. Kept."
+  },
+  {
+   "id": "F0503",
+   "reconstruction": "sūkṣmatattvaṃ punar iti | audārikatattvaṃ saṃvṛtisatyaṃ sūkṣmatattvaṃ paramārthasatyam | yata ādā",
+   "aksaras": 33,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "rags pa dang phra ba'i de kho na ni zhes bya ba la/ rags pa'i de kho na ni kun rdzob kyi bden pa'o/ / phra ba'i de kho na ni don dam pa'i bden pa ste/ 'di ltar dang por (BO_T06_D4032:249a-23..26)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:610",
+     "shows": "bhāṣya: audārikasūkṣmatatvaṃ punaḥ saṃvṛtiparamārthasatyaṃ"
+    },
+    {
+     "seg": "preserved MAVT_e041_1_l7",
+     "shows": "'saṃvṛtisatyam audārikatattvam' (Tib kun rdzob kyi bden pa ni rags pa'i de kho na) confirms the term audārikatattva"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:610): audārikasūkṣmatattvaṃ punaḥ",
+   "size": "image ~29; mine 33, Yamaguchi 42; mine within tolerance, Yamaguchi's clearly too long",
+   "rationale": "The 'audārika' at the end of l6 on the leaf is the start of the pratīka itself (Tib 'rags pa dang phra ba'i de kho na ni zhes bya ba la'), not a section heading: Yamaguchi's '5) Audārikasūkṣmatattvam' is his own heading, and his supplement then repeats 'audārikasūkṣmatattvaṃ', 8 akṣaras too many. Read 'audārika-sūkṣmatattvaṃ punar iti' once. 'tu' dropped (Tib 'ste' only links to the next sentence); saṃvṛti spelt as in the bhāṣya. The last piece 'ādā' is kept. The checker's START warning is only sandhi: 'sūkṣmatattvaṃ' before 'punar' instead of Yamaguchi's 'sūkṣmatattvam' before a vowel; the word is the same."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e040_2_l4",
+   "yamaguchi": "kasvarūpābhyām atyantarahitatvād",
+   "ms": "looked at the image: the line opens 'hyagrāhakarūpābhyām atyantarahitatvād' (first glyph hya, then grā ha ka, one akṣara rū, then pā bhyā); both OCRs read '-grāhakarūpābhyām'",
+   "proposed": "(grā)hyagrāhakarūpābhyām atyantarahitatvād",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "gzung ba dang 'dzin pa gnyis kyi rang bzhin dang gtan bral ba'i phyir (BO_T06_D4032:248a-24)",
+   "rationale": "The leaf has no 'sva': Yamaguchi adds it and puts 'grāhyagrāha' wholly into the lacuna, whereas 'hyagrāhaka' is on the leaf. rūpa for 'rang bzhin' as in the preserved 'vasturūpatvāt' (Tib dngos po'i rang bzhin)."
+  },
+  {
+   "line": "MAVT_e040_2_l6",
+   "yamaguchi": "kleśaparikalpitamaladvayaśāntis tath",
+   "ms": "looked at the image: the line ends '...kleśaparikalpitamaladvayaśāntir iti malaśānti' (both OCRs agree)",
+   "proposed": "kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)",
+   "basis": "manuscript",
+   "type": "omission",
+   "confidence": "probable",
+   "tibetan": "gzhan dag na re de bzhin nyid rab tu rtogs pas nyon mongs pa dang kun brtags pa'i dri ma gnyis zhi ba ni de bzhin nyid ces brjod do (BO_T06_D4032:248b-8)",
+   "rationale": "Yamaguchi omits 'iti malaśānti', which is on the leaf: the others gloss the bhāṣya's word malaśānti as 'the pacification of the two impurities, kleśa and parikalpita' and call it tathatā. The Tibetan compresses the gloss; the lacuna F0496 then begins after 'malaśānti'."
+  },
+  {
+   "line": "MAVT_e041_1_l3",
+   "yamaguchi": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśra",
+   "ms": "looked at the image: '...vinirmuktalakṣaṇam ataḥ parijñeyaḥ | āśrayapari' at the line end (both OCRs agree)",
+   "proposed": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)",
+   "basis": "manuscript+emendation",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "dngos po dang dngos po med pa las rnam par grol ba'i mtshan nyid dang gnas gyur pa nyid du yongs su shes par bya zhing (BO_T06_D4032:249a-3)",
+   "rationale": "Yamaguchi silently emends the leaf's 'lakṣaṇam ataḥ' to 'lakṣaṇataḥ', which Tib (mtshan nyid dang gnas gyur pa nyid du, two coordinated -taḥ) supports; the apparatus should record the MS reading. He also prints only 'āśra' where the leaf has 'āśrayapari'."
+  },
+  {
+   "line": "MAVT_e041_1_l6",
+   "yamaguchi": "anukramas tv eṣāṃ yathābhisamayam iti || 5) Audārika",
+   "ms": "OCR (both): 'anukramastveṣāṃyathābhisamayamiti | audārik(a)'; no heading on the leaf",
+   "proposed": "anukramas tv eṣāṃ yathābhisamayam iti | audārika(sūkṣmatattvaṃ punar iti)",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "rags pa dang phra ba'i de kho na ni zhes bya ba la (BO_T06_D4032:249a-23)",
+   "rationale": "The leaf's 'audārika' begins the pratīka of the bhāṣya, not a heading; Yamaguchi's '5) Audārika...' heading plus the repeated pratīka in his supplement doubles the compound (see F0503)."
+  }
+ ],
+ "notes": "Line ends checked on the image: e040_2_l3 ends 'niḥsvabhāvatvād ā' (so 'tvād ā' of F0493 is preserved), e040_2_l6 ends 'śāntir iti malaśānti', e041_1_l3 ends 'āśrayapari'; the formal junction pieces of F0493/F0496/F0500 follow Yamaguchi's text so the check can run, but the true lost stretches are shorter by these letters. e041_1_l4 'ubhayaṃ cobhayathety' : the leaf seems to have a conjunct like 'śce' (r14 'cobhayaścety'), not clearly 'the'; Tib 'gnyis la rnam pa gnyis gnyis' - left unrecorded, needs a better image. e041_1_l7 checked: 'kārikānuguṇyād viparyayoktiḥ' and 'sūkṣmaṃ' as Yamaguchi (OCR 'ānta' is an OCR error). Tib 249a-8 'dngos po dang gsum pa' is a corruption of 'dang po dang gsum pa'."
+}

@@ -1,0 +1,180 @@
+{
+ "batch": "c01",
+ "items": [
+  {
+   "id": "P0026",
+   "print": "abhūtasamāropapratiṣedhārthaṃ",
+   "base_words": "abhūtasamāropapratiṣedhārtham",
+   "verdict": "base_wrong",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0027",
+   "print": "anyair",
+   "base_words": "anyair",
+   "verdict": "base_ok",
+   "note": "printed anyāir (= anyair); Argon dropped a"
+  },
+  {
+   "id": "P0028",
+   "print": "sarvaprāṇinām",
+   "base_words": "sarvaprāṇinām",
+   "verdict": "base_ok",
+   "note": "printed m"
+  },
+  {
+   "id": "P0029",
+   "print": "vyavadānasvarūpaparikṣārtham",
+   "base_words": "vyavadānasvarūpaparikṣārtham",
+   "verdict": "base_ok",
+   "note": "short i as printed (misprint for parīkṣā)"
+  },
+  {
+   "id": "P0030",
+   "print": "tadgrahabhiniveśatyājanārthaṃ",
+   "base_words": "tadgrahabhiniveśatyājanārthaṃ",
+   "verdict": "base_ok",
+   "note": "printed tadgrahabhi-, no macrons"
+  },
+  {
+   "id": "P0031",
+   "print": "anyathaikāntikaśūnyataiv āśūnyānto",
+   "base_words": "anyathaikāntikaśūnyatāk āśūnyānto",
+   "verdict": "base_wrong",
+   "note": "printed çūnyatāiv[Tib. 25, b]āçūnyānto"
+  },
+  {
+   "id": "P0032",
+   "print": "vāsyārambhaḥ",
+   "base_words": "vasyārambhaḥ",
+   "verdict": "base_wrong",
+   "note": "ā with worn macron"
+  },
+  {
+   "id": "P0033",
+   "print": "saṃskṛtaṃ",
+   "base_words": "saṃskṛtaṃ",
+   "verdict": "base_ok",
+   "note": "printed saṁskṛitaṁ"
+  },
+  {
+   "id": "P0034",
+   "print": "Svalakṣaṇam",
+   "base_words": "Svalakṣaṇam",
+   "verdict": "base_ok",
+   "note": "OCRs read the heading label '(b)'"
+  },
+  {
+   "id": "P0035",
+   "print": "svalakṣaṇam",
+   "base_words": "svalakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0036",
+   "print": "nivṛtāvyākṛtaṃ | ¶ kleśasaṃprayuktatvād",
+   "base_words": "nivṛtāvyākṛtam | ¶ kleśasamprayuktatvād",
+   "verdict": "base_wrong",
+   "note": "printed ṁ in both words"
+  },
+  {
+   "id": "P0037",
+   "print": "sthāṇaḥ",
+   "base_words": "sthāṇuḥ",
+   "verdict": "base_wrong",
+   "note": "misprint in the print (sthāṇaḥ for sthāṇuḥ)"
+  },
+  {
+   "id": "P0038",
+   "print": "keśoṇḍukādivat",
+   "base_words": "keśoṇḍukādivat",
+   "verdict": "base_ok",
+   "note": "dots under n and d printed"
+  },
+  {
+   "id": "P0039",
+   "print": "evedam",
+   "base_words": "evedam",
+   "verdict": "base_ok",
+   "note": "printed m"
+  },
+  {
+   "id": "P0040",
+   "print": "bhinnārthasvarūpam",
+   "base_words": "bhinnārthasvarūpaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0041",
+   "print": "vijñānaṃ",
+   "base_words": "vijñānam",
+   "verdict": "base_wrong",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0042",
+   "print": "bhrāntimātretpādād",
+   "base_words": "bhrāntimātrasyotpādād",
+   "verdict": "base_wrong",
+   "note": "print reads mātretpādād (misprint, likely for mātrotpādād)"
+  },
+  {
+   "id": "P0043",
+   "print": "pūrvaṃbaddhād",
+   "base_words": "pūrvambaddhād",
+   "verdict": "base_wrong",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0044",
+   "print": "tatkṣepān",
+   "base_words": "tatkṣayān",
+   "verdict": "base_wrong",
+   "note": "print has tatkṣepān here and in the kārikā line above"
+  },
+  {
+   "id": "P0045",
+   "print": "bhavati | ¶ yathā",
+   "base_words": "syāt | ¶ yathā",
+   "verdict": "base_wrong",
+   "note": "print: saṃkleśavyavadānāpavādadoṣo bhavati | yathā"
+  },
+  {
+   "id": "P0046",
+   "print": "ca",
+   "base_words": "ca",
+   "verdict": "base_ok",
+   "note": "ca || printed at foot of p. 21; OCRs dropped a"
+  },
+  {
+   "id": "P0047",
+   "print": "grāhya",
+   "base_words": "grāhya",
+   "verdict": "base_ok",
+   "note": "OCR read '(7, a)' before grāhya"
+  },
+  {
+   "id": "P0048",
+   "print": "grāhakarahitam",
+   "base_words": "grāhakarahitam",
+   "verdict": "base_ok",
+   "note": "print grāhya[Tib.29, a]grāhaka-, OCR read the Tib. marker"
+  },
+  {
+   "id": "P0049",
+   "print": "teṣām",
+   "base_words": "teṣāṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0050",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "printed anusvāra (paratam̐traḥ)"
+  }
+ ]
+}

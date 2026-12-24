@@ -1,0 +1,63 @@
+{
+ "chapters": [
+  {
+   "ch": 1,
+   "name": "Lakṣaṇapariccheda",
+   "segs": 1308,
+   "counts": {
+    "lacuna": 258,
+    "stanley_all": 258,
+    "stanley": 93,
+    "reading": 70,
+    "dropped": 1
+   }
+  },
+  {
+   "ch": 2,
+   "name": "Āvaraṇapariccheda",
+   "segs": 795,
+   "counts": {
+    "lacuna": 189,
+    "stanley_all": 178,
+    "reading": 50,
+    "stanley": 60,
+    "dropped": 1
+   }
+  },
+  {
+   "ch": 3,
+   "name": "Tattvapariccheda",
+   "segs": 1083,
+   "counts": {
+    "lacuna": 269,
+    "stanley_all": 181,
+    "reading": 69,
+    "stanley": 55,
+    "dropped": 9
+   }
+  },
+  {
+   "ch": 4,
+   "name": "Pratipakṣabhāvanāpariccheda",
+   "segs": 718,
+   "counts": {
+    "lacuna": 164,
+    "stanley_all": 110,
+    "reading": 58,
+    "stanley": 37
+   }
+  },
+  {
+   "ch": 5,
+   "name": "Yānānuttaryapariccheda",
+   "segs": 980,
+   "counts": {
+    "lacuna": 232,
+    "stanley_all": 157,
+    "reading": 76,
+    "stanley": 69,
+    "dropped": 52
+   }
+  }
+ ]
+}

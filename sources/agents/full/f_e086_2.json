@@ -1,0 +1,367 @@
+{
+ "chunk": "f_e086_2",
+ "lacunae": [
+  {
+   "id": "F1063",
+   "reconstruction": "ṃ ca prahāṇatvena kalpayitvā śūnyatā",
+   "aksaras": 13,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "chos rnams ni spang bar bya ba nyid/ stong pa nyid ni spong bar byed pa brtags nas stong pa nyid la skrag pa skye'o (BO_T06_D4032:310b-30/31)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1284",
+     "shows": "bhāṣya: praheyaprahāṇakalpanayā śūnyatāyās trasanāt, i.e. both praheya (dharmas) and prahāṇa (śūnyatā) are imagined"
+    }
+   ],
+   "quotation": "",
+   "size": "image: no physical loss. e086_2 l1 starts at the intact left margin (leaf edge visible) with 'yām'; e086_1 l8 ends on the leaf with '…praheyatvena kalpayitvā śūnyatā'. Mine 13 = Yamaguchi, but none of it is lost space",
+   "rationale": "Leaf intact here: I read the end of e086_1 l8 as '…dharmān praheyatvena kalpayitvā śūnyatā' and e086_2 l1 begins 'yām uttrāso' at the margin. So 'kalpayitvā śūnyatā' is on the leaf, and the scribe left out 'śūnyatāṃ ca prahāṇatvena' (eye-skip from -tvena to -tvena). The Tibetan (stong pa nyid ni spong bar byed pa) and the bhāṣya's praheyaprahāṇakalpanayā need the words, so Yamaguchi's text is right as an emendation of an omission. It is not a lacuna. The SIZE warning does not apply: nothing is physically lost."
+  },
+  {
+   "id": "F1064",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "ji ltar rnam par shes pa'i bdag nyid la snang ba de bzhin du (BO_T06_D4032:311a-2)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image ~12 is an artefact of the margin estimate. l2 starts at the intact margin (x~120), 0 lost",
+   "rationale": "Leaf intact here. l1 ends 'vipari' and l2 begins 'vartante tathaiva te dravyataḥ' at the margin (r14 reads this correctly), so the text is continuous: viparivartante. The SIZE warning is an artefact: the dossier's margin estimate lies outside the leaf, and the real margin is visible."
+  },
+  {
+   "id": "F1065",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "mi la la nam mkha' la skrag cing 'jigs nas (BO_T06_D4032:311a-8)",
+   "attestations": [],
+   "quotation": "",
+   "size": "0 lost. l3 starts at the intact margin",
+   "rationale": "Leaf intact here. The image shows l2 ending '…puruṣa ākāśato' and l3 beginning 'bhītaḥ soras tāḍaṃ' at the margin. So the text is Yamaguchi's 'ākāśato bhītaḥ', only with the line break after 'to'. The SIZE warning is an artefact: the dossier's margin estimate lies outside the leaf, and the real margin is visible."
+  },
+  {
+   "id": "F1066",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "de dag ni sems 'khrugs pa chen por gyur to zhes nga smra'o (BO_T06_D4032:311a-16)",
+   "attestations": [],
+   "quotation": "",
+   "size": "0 lost. l4 starts at the intact margin",
+   "rationale": "Leaf intact here. l3 ends 'tān aham mahāvikṣe[pa]' (both OCRs read kṣep at the end of l3) and l4 begins 'prāptān iti vadāmi' at the margin. Yamaguchi's 'mahāvikṣepaprāptān' is the leaf's text. The SIZE warning is an artefact: the dossier's margin estimate lies outside the leaf, and the real margin is visible."
+  },
+  {
+   "id": "F1067",
+   "reconstruction": "na ca dharmāprahāṇena śūnyatā vyavasthānād apanetuṃ śakyate",
+   "aksaras": 22,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "chos ma spangs pas stong pa nyid gnas pa las bsal bar yang mi nus la (BO_T06_D4032:311a-22)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image: no physical loss. l5 starts at the intact margin with '| na ca dharmaprahāṇena śū[nya]tā vyavasthāpayitum'. The 22 akṣaras are an addition, not lost space",
+   "rationale": "Leaf intact here. l4 ends 'apanetuṃ na śakyate |' and l5 begins 'na ca dharmaprahāṇena śūnyatā vyavasthāpayitum' at the margin. The Tibetan has two clauses (chos ma spangs pas … bsal bar yang mi nus la / chos bsal bas … gzhag pa yang ma yin), and the leaf has only the second: an eye-skip from 'na ca dharma(a)prahāṇena śūnyatā vyavasthā-' to the second such clause. Yamaguchi's restoration renders 311a-22 word for word (ma spangs pas = aprahāṇena, gnas pa las = vyavasthānāt, bsal bar … mi nus = apanetuṃ na śakyate), so I keep it, as an emendation. The SIZE warning does not apply: nothing is physically lost."
+  },
+  {
+   "id": "F1068",
+   "reconstruction": "ṣṭaphalam tasmiṃs trāsye tasmiṃś ca bhaye yo vikalpaḥ",
+   "aksaras": 16,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "de las mi 'dod pa'i 'bras bu'o/ skrag par bya ba de dang 'jigs pa de la gang rnam par rtog pa de ni mtha' ste (BO_T06_D4032:311a-29/30)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1285",
+     "shows": "bhāṣya: trāsye 'pi vikalpo 'ntas tataś ca trāsyād bhaye 'pi: the extreme (anta) is the vikalpa itself"
+    }
+   ],
+   "quotation": "explains bhāṣya trāsye 'pi vikalpo 'ntas tataś ca trāsyād bhaye 'pi (SA_T06_vmvkbh_u:1285)",
+   "size": "Measured on the leaf: l6 starts at the margin (x~120). 'ṣṭaphalaṃ tasmiṃs tr…' is preserved at x 120-412, then a gap to ~860, which holds ~10 akṣaras (47 px each), with traces of one akṣara just before 'so'. Mine 16 (6 preserved + 10 lost). Yamaguchi's 18 is ~3 too long",
+   "rationale": "On the image the lower-left part of the leaf preserves the first ~6 akṣaras: 'ṣṭaphalaṃ tasmiṃs tr[āsye]' (no daṇḍa after phalaṃ). This confirms Yamaguchi's opening. The lost space after it takes ~10 akṣaras, and Yamaguchi's 'trāsye tasmiṃś ca bhaye yo vikalpayati' has 13. I keep both 'tasmin' (Tib de dang … de la) and read 'yo vikalpaḥ so 'ntaḥ'. The bhāṣya's point is that the vikalpa is the extreme (vikalpo 'ntaḥ), not the person who imagines, and this also fits the space. Tib 'gang rnam par rtog pa de' allows either form. The last piece changes from 'vikalpayati' on purpose. (The START warning is only m/ṃ spelling: the leaf writes 'phalaṃ tasmiṃs'.) The SIZE warning comes from the dossier's margin estimate (x=-445): the real margin is in the photograph at x~120."
+  },
+  {
+   "id": "F1069",
+   "reconstruction": "yo rūpādibhyas tannimittebhyaś ca bhayabhītāḥ | eta",
+   "aksaras": 17,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "gzugs la sogs pa de dag dang / de'i mtshan ma rnams kyis 'jigs shing skrag par 'gyur ro (BO_T06_D4032:311b-3); rnam par rtog pa'i mtha' de gnyis yongs su spang ba'i phyir (311b-5)",
+   "attestations": [
+    {
+     "seg": "BO_K08_D0087:140b-18<>SA_K08_kasyparu:999",
+     "shows": "Kāśyapaparivarta: gzugs dang / sgra ... reg byas 'jigs shing skrag nas = rūpaśabdagandharasasparśair bhayabhītā(ḥ)"
+    },
+    {
+     "seg": "BO_K10_D0107:128a-14<>SA_K10_bsu021_u:2821",
+     "shows": "Laṅkāvatāra: mtshan mas 'jigs shing skrag ste = nimittabhayabhītā"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:1286",
+     "shows": "bhāṣya: etasya vikalpadvayāntasya parivarjanārthaṃ citrakaradṛṣṭāntaḥ (the preserved continuation)"
+    }
+   ],
+   "quotation": "",
+   "size": "Measured: l7 is lost from the margin (x~120) to 'sya' at x~870, so ~15 akṣaras at 49.5 px. Mine 17. Yamaguchi 19",
+   "rationale": "The caution flag comes from the OCR: it put the preserved lower-left fragment ('ṣṭaphalaṃ tasmiṃs…') at the head of l7, but that fragment belongs to l6. For l7 nothing is preserved before '[eta]sya'. Tib ''jigs shing skrag' is attested twice as bhayabhīta, once with exactly this pairing (nimittabhayabhītāḥ, Laṅkāvatāra; rūpa… bhayabhītāḥ, Kāśyapaparivarta, the sūtra Sthiramati is commenting on). Yamaguchi's 'bhayāt trasantīti' does not match the Tibetan (no ablative noun, no zhes) and is too long. 'bhavanti' (par 'gyur) would make 20 akṣaras, which does not fit. The SIZE warning (image ~11) uses the wrong margin estimate; measured from the visible margin the space is ~15.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_K08_D0087:140b-18<>SA_K08_kasyparu:999",
+     "shows": "Kāśyapaparivarta: gzugs dang sgra … reg byas 'jigs shing skrag nas = rūpaśabdagandharasasparśair bhayabhītā(ḥ)"
+    },
+    {
+     "seg": "BO_K10_D0107:128a-14<>SA_K10_bsu021_u:2821",
+     "shows": "Laṅkāvatāra: mtshan mas 'jigs shing skrag ste = nimittabhayabhītāḥ"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:1286",
+     "shows": "bhāṣya: etasya vikalpadvayāntasya parivarjanārthaṃ citrakaradṛṣṭāntaḥ (the preserved continuation)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "''jigs shing skrag' = bhayabhīta, attested twice, once with rūpa etc. in the Kāśyapaparivarta that is being commented on. The reconstruction is supported.",
+    "changes": [
+     {
+      "seg_old": "BO_K10_D0107:128a-14<>SA_K10_bsu021_u:2821",
+      "outcome": "ok_as_is",
+      "note": "The pair is in bosa: 'mtshan mas 'jigs shing skrag ste' = 'nimittabhayabhītā nimittadarśanāt...'. The wording is present (without the final visarga)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F1070",
+   "reconstruction": "janāḥ svayaṃkṛtai rūpaśabdagandharasasparśaiḥ saṃsāre bh",
+   "aksaras": 20,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "byis pa so so'i skye bo rnams/ gzugs dang / sgra dang / dri dang / ro dang / reg pa bdag nyid kyis byas pa de dag gis 'khor ba na 'khor yang (BO_T06_D4032:311b-9/10)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:311b-10",
+     "shows": "gzugs dang / sgra dang / dri dang / ro dang / reg pa bdag nyid kyis byas pa de dag gis 'khor ba na 'khor yang"
+    },
+    {
+     "seg": "BO_T06_D4032:311b-20",
+     "shows": "bdag nyid kyis byas pa zhes bya ba bdag nyid kyi rnam par rtog pa dag gis 'khor ba na 'khor te (the gloss is in the instrumental)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4875",
+     "shows": "Yamaguchi's text of that gloss: svayaṃ kṛtair iti svayaṃ vikalpitaiḥ saṃsāre bhrāmyante (instrumental pratīka and the verb bhrāmyante)"
+    },
+    {
+     "seg": "SA_K08_kasyparu:999",
+     "shows": "Kāśyapaparivarta's form of the list: rūpaśabdagandharasasparśair (instrumental)"
+    },
+    {
+     "seg": "BO_T06_D4035:119a-18<>SA_T06_n1394u:5506",
+     "shows": "bdag nyid kyis byas pa = svayaṃkṛta (svayaṃkṛtāni na parakṛtāni)"
+    }
+   ],
+   "quotation": "Kāśyapaparivarta (citrakara simile), quoted. The Sanskrit of this paragraph is not in the corpus",
+   "size": "Measured: the top-left of e087_1 is broken, and l1 is lost from the margin (x~175) to 'rāmyante' at x~909, so ~16 akṣaras. 'janāḥ' is actually on the leaf at the end of e086_2 l7 (I read '…sarvabālapṛthagjanāḥ'). Lost part = 17 akṣaras (svayaṃ … saṃsāre + bh). Yamaguchi's lost part = 23, too long",
+   "rationale": "Yamaguchi's 'svayam eva rūpa…sparśān kṛtvā tebhyaḥ' copies the wording of the citrakara clause above. But the ṭīkā's own gloss two lines below, preserved on the leaf as 'svayaṃkṛ[tair iti]' (Tib bdag nyid kyis byas pa zhes bya ba … dag gis), shows that the sūtra had the instrumental svayaṃkṛtaiḥ + the five objects: Tib 'bdag nyid kyis byas pa de dag gis 'khor ba na 'khor'. The verb on the leaf is '[bh]rāmyante', not Yamaguchi's 'yanti' (see readings). My last piece 'bh' therefore differs from his 'bhrām' on purpose, and 'janāḥ' stands at the end of the previous line. The SIZE warning compares with a wrong margin estimate; measured on the leaf the space is ~16-17 lost akṣaras, and 'janāḥ' is preserved at the end of e086_2 l7.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_T06_D4032:311b-20 (ṭīkā gloss, preserved on e087_1 l2: '…prasṛtāḥ svayaṃkṛ[tair iti]')",
+     "shows": "bdag nyid kyis byas pa zhes bya ba = svayaṃkṛtair iti: the ṭīkā itself glosses the sūtra word as an instrumental svayaṃkṛtaiḥ"
+    },
+    {
+     "seg": "BO_K08_D0087:140b-18<>SA_K08_kasyparu:999",
+     "shows": "Kāśyapaparivarta's form of the list: rūpaśabdagandharasasparśaiḥ (instrumental)"
+    },
+    {
+     "seg": "BO_T06_D4035:119a-18<>SA_T06_n1394u:5580",
+     "shows": "bdag nyid kyis byas pa = svayaṃkṛta"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The sūtra Tibetan (311b-10) and the ṭīkā's own gloss (311b-20, Yamaguchi 4875 'svayaṃ kṛtair iti ... bhrāmyante') both support the instrumental svayaṃkṛtai rūpa...sparśaiḥ. The verb bhrāmyante is also in Yamaguchi's gloss, which supports the ending 'bh'.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4032:311b-20 (ṭīkā gloss, preserved on e087_1 l2: '…prasṛtāḥ svayaṃkṛ[tair iti]')",
+      "outcome": "wording_corrected",
+      "note": "The Tibetan segment has only 'bdag nyid kyis byas pa zhes bya ba ... dag gis'. The Sanskrit 'svayaṃ kṛtair iti' is in Yamaguchi SA_T06_sthmavtyg:4875, now cited separately."
+     },
+     {
+      "seg_old": "BO_T06_D4035:119a-18<>SA_T06_n1394u:5580",
+      "outcome": "id_corrected",
+      "note": "In seg.py numbering the Sanskrit is SA_T06_n1394u:5506 ('kena kāraṇena, svayaṃkṛtāni na parakṛtāni ...')."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F1071",
+   "reconstruction": "aprasṛtāḥ svayaṃkṛtair iti svayaṃ vikalpitaiḥ saṃsāre bh",
+   "aksaras": 20,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "byis pa log par rnam par rtog pa la zhugs pa … / bdag nyid kyis byas pa zhes bya ba bdag nyid kyi rnam par rtog pa dag gis 'khor ba na 'khor te (BO_T06_D4032:311b-19/20)",
+   "attestations": [],
+   "quotation": "glosses the Kāśyapaparivarta word svayaṃkṛtaiḥ (see F1070)",
+   "size": "Measured: margin x~175, preserved text resumes at 1011, so ~19 akṣaras. On the leaf the lower-left fragment (its top row, x 220-470) preserves '[pa]prasṛtāḥ svayaṃkṛ', ~6 akṣaras. The rest, 'tair iti … saṃsāre bh', is ~12 akṣaras in the ~12 akṣara gap (470-1011). Mine 20 = Yamaguchi (the dossier's ~28 comes from a wrong margin estimate)",
+   "rationale": "The OCR piece the dossier could not place ('sṛtākāś…') is this fragment: I read 'prasṛtāḥ svayaṃkṛ' on the leaf, which confirms Yamaguchi's opening. The remaining wording matches the Tibetan (zhes bya ba = iti, 'khor ba na 'khor = saṃsāre bhrāmyante) and fits the gap exactly, so I keep it. Tib 'bdag nyid kyi' (genitive) might point to sva-vikalpaiḥ, but that is not strong enough to change it. The SIZE warning uses the dossier's wrong margin estimate; see the size field for the measurement on the leaf, which includes the preserved fragment."
+  },
+  {
+   "id": "F1072",
+   "reconstruction": "dharmavikalpena saṃkliśyate vikalpakleśatvād ity eke",
+   "aksaras": 19,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "byang chub sems dpa' ni kun brtags pa'i chos la rnam pa kun nas nyon mongs pa ste/ rnam par rtog pa ni nyon mongs pa'i phyir ro zhe'o (BO_T06_D4032:311b-25/26)",
+   "attestations": [],
+   "quotation": "",
+   "size": "Measured: l3 starts at the margin (x~175). The leaf preserves '[dha]rmavikalpena saṃkliśyate' (x 175-548), then traces of '…lpakleśatvā…', then damage up to 'nānayor' at ~900 (~8 akṣaras: 'vikalpakleśatvād ity eke' = 9). Mine 19 = Yamaguchi, mostly preserved",
+   "rationale": "Caution flag resolved: the unplaced OCR piece (r14 '…nyena saṃkliśyat…') is preserved text. I read '…rmavikalpena saṃkliśyate' at the head of l3 and faint '…lpakleśatvā' before the damaged patch. Both confirm Yamaguchi's supplement, which also renders the Tibetan (rnam par rtog pa ni nyon mongs pa'i phyir = vikalpakleśatvāt, zhe'o = ity eke). Kept. The SIZE warning uses the dossier's wrong margin estimate; see the size field for the measurement on the leaf, which includes the preserved fragment."
+  },
+  {
+   "id": "F1073",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "'di ni chos su 'dzin pa'i gnyen po'o zhe'o (BO_T06_D4032:312a-1)",
+   "attestations": [],
+   "quotation": "",
+   "size": "0 lost. l4 starts at the margin (x~195)",
+   "rationale": "Leaf intact here. l3 ends 'pūrvaka ātmagrāhapratipakṣeṇa' and l4 begins '[a]yaṃ punar dharmagrāhapratipakṣeṇeti' at the margin. Only the initial 'a' is faint. The SIZE warning is an artefact: the dossier's margin estimate lies outside the leaf, and the real margin is visible."
+  },
+  {
+   "id": "F1074",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "bdag la sogs pa dang 'dra bar sgro btags pa'i bdag nyid du ji ltar 'gyur zhes (BO_T06_D4032:312a-7)",
+   "attestations": [],
+   "quotation": "",
+   "size": "0 lost. The leaf edge is present. The first ~2 akṣaras of l5 (x 175-256) are abraded",
+   "rationale": "Leaf intact here. l4 ends on the leaf with '…adhyāropitātmāno' (I read 'ātmāno' at the right end), and l5 begins '[bhavi]ṣyantīty evaṃ grāhyagrāhakayor', with the first akṣaras rubbed. Yamaguchi's continuous text 'ātmāno bhaviṣyantīty' is what the leaf had. The SIZE warning is an artefact: the dossier's margin estimate lies outside the leaf, and the real margin is visible."
+  },
+  {
+   "id": "F1075",
+   "reconstruction": "raṃ khādeta | evam eva Kāśyapa yogācāro bhikṣur yad yad evālambanaṃ manasikaroti tat sarvam asya riktakam eva khyātīti vistaraḥ | katham anenaivaṃvidhaṃ vikalpadvayāntaṃ parivarjayatīti | ata āha | vijñaptimātrajñānakṛtaṃ hy arthābhāvajñānam | tac cārthābhāvajñānaṃ ta",
+   "aksaras": 94,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "sgyu ma sprul pa des sgyu ma byed pa de nyid zos pa … dmigs pa gang dang gang yid la byed pa de dag thams cad de la gsog tu snang ngo zhes rgya cher 'byung ba'o/ ji ltar 'dis rnam par rtog pa'i mtha' 'di gnyis yongs su spong zhe na/ de'i phyir/ rnam par rig pa tsam du shes pas don dngos po med par shes par byas nas/ don dngos po med par shes pa des kyang … (BO_T06_D4032:312a-13..18)",
+   "attestations": [
+    {
+     "seg": "SA_K07_pplg202u:163",
+     "shows": "riktakam … khyāti idiom (śunyakam evākhyāti riktakam)"
+    }
+   ],
+   "quotation": "Kāśyapaparivarta (māyākāra simile), quoted. Not in the Sanskrit corpus",
+   "size": "Not a lacuna: this is the whole of e087_1 l6, which is on the leaf (it starts at the margin with 'raṃ khādeta | evam eva kāśyapa yo…' and ends '…tac cārthābhāvajñānaṃ ta' at the right edge) but is missing from the OCR/alignment. l7 starts at the margin with 'd eva vijñapti…'. One full line = ~93 akṣaras, which fits",
+   "rationale": "Leaf intact: I read line 6 on the image. It agrees with Yamaguchi's text (raṃ khādeta, yogācāro bhi[kṣur] with 'gā' and 'bhi' faded, yad yad evālambanaṃ manasikaroti tat sarvam asya riktakam eva khyātīti vistaraḥ, ata āha, vijñaptimātra…). There are two small corrections. (1) 'parivarjayamtīti' → 'parivarjayatīti': the leaf shows no anusvāra, and the subject is singular 'anena' (Tib 'dis … spong). (2) 'anenaivaṃ vidhaṃ' → 'anenaivaṃvidhaṃ' (one compound). The SIZE warning is an artefact: the whole line is preserved, so this is a reading check, not a lacuna."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e086_2_l1",
+   "yamaguchi": "kathaṃ trividho hi saṃkleśaḥ praheyaḥ sa yadi prakṛtiśūnyaḥ | tataḥ pudgalavan na praheyaḥ syāt",
+   "ms": "image: kathaṃ trividho hi [sa]ṃkleśaḥ praheyaḥ sa yadi prakṛtiśūnyaḥ | tataḥ … (the 'sa' is smudged, anusvāra visible)",
+   "proposed": "katham | trividho hi saṃkleśaḥ praheyaḥ | sa yadi prakṛtiśūnyaḥ tataḥ pudgalavan na praheyaḥ syāt",
+   "basis": "emendation",
+   "type": "punctuation",
+   "confidence": "probable",
+   "tibetan": "ji lta zhe na/ kun nas nyon mongs pa rnam pa gsum ni spang bar bya ba yin na/ gal te de rang bzhin gyis stong pa lta na go/ de'i phyir gang zag spang bar bya ba ma yin par 'gyur ro (310b-32..35)",
+   "rationale": "'katham' is a separate question (Tib ji lta zhe na), and 'hi' starts the answer: the threefold saṃkleśa is to be abandoned. If it were empty by nature, then (tataḥ) it would not be abandonable, like the pudgala. Yamaguchi's punctuation makes 'kathaṃ … praheyaḥ' one question and cuts the conditional from its apodosis."
+  },
+  {
+   "line": "MAVT_e086_2_l2",
+   "yamaguchi": "teṣāṃ parikalpitasvarūpāṇāṃ rūpādīnām",
+   "ms": "image: teṣāṃ parikalpita(ṃ)rūpāṇāṃ rūpādīnā(m): no 'sva' (both OCRs agree)",
+   "proposed": "teṣāṃ parikalpitarūpāṇāṃ rūpādīnām",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "kun brtags pa'i ngo bo'i gzugs la sogs pa de dag (311a-3)",
+   "rationale": "The leaf has 'parikalpitarūpāṇāṃ', with rūpa = 'nature' (ngo bo). The same idiom is preserved two lines below: parikalpitarūpa- rūpādīn = kun brtags pa'i ngo bo gzugs la sogs pa (311a-33). Yamaguchi's 'sva' is not on the leaf and is not needed."
+  },
+  {
+   "line": "MAVT_e086_2_l2",
+   "yamaguchi": "prakṛtyaivāsattvam ajñānāc chūnyatāyā bibheti",
+   "ms": "image: prakṛtyaivāsattvam ajānānāś chūnyatāyā bi(bhya)ti | tasmād (OCRs: 'madānānā…', the jā looks like dā)",
+   "proposed": "prakṛtyaivāsattvam ajānānāś chūnyatāyā bibhyati",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "bdag bzhin du rang bzhin gyis med par ma shes nas stong pa nyid kyis skrag go (311a-3)",
+   "rationale": "The leaf has the participle 'ajānānāś', which renders Tib ma shes nas and agrees with the plural subject (rūpavedanādayo … abhiniviṣṭāḥ). A plural verb is then needed: I read bi…ti with a conjunct in the middle, i.e. bibhyati, not Yamaguchi's singular 'bibheti', which has no singular subject."
+  },
+  {
+   "line": "MAVT_e086_2_l4",
+   "yamaguchi": "tasyā eva bibhyaṃtīti",
+   "ms": "image: tasyā eva bibhyatīti || (no anusvāra)",
+   "proposed": "tasyā eva bibhyatīti",
+   "basis": "manuscript",
+   "type": "form",
+   "confidence": "probable",
+   "tibetan": "de nyid kyis 'jigs pa'i phyir ro zhes 'byung ba'o (311a-18)",
+   "rationale": "'bibhyaṃti' is not a correct form. The 3rd plural of bhī is bibhyati, and the leaf shows no anusvāra."
+  },
+  {
+   "line": "MAVT_e086_2_l4",
+   "yamaguchi": "vyavasthitety apanetuṃ ne śakyate",
+   "ms": "image and both OCRs: vyavasthitety apanetuṃ na śakyate |",
+   "proposed": "vyavasthitety apanetuṃ na śakyate",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "certain",
+   "tibetan": "dus thams cad du gnas par bsal bar mi nus te (311a-21)",
+   "rationale": "'ne' is a misprint or misreading. The leaf has the negation 'na'."
+  },
+  {
+   "line": "MAVT_e086_2_l6",
+   "yamaguchi": "bālā hi parikalpitarūparūpādīn vastutaḥ kalpayitvā",
+   "ms": "image: bālā hi parikalpitarūpārūpādīna vastutaḥ kalpayitvā (both OCRs: rūpārūpādīnavastutaḥ)",
+   "proposed": "bālā hi parikalpitarūpān rūpādīn vastutaḥ kalpayitvā",
+   "basis": "manuscript+emendation",
+   "type": "word division",
+   "confidence": "possible",
+   "tibetan": "byis pa ni kun brtags pa'i ngo bo gzugs la sogs pa la dngos por kun brtags nas (311a-33/311b-0)",
+   "rationale": "The leaf's 'rūpā rūpādīn(a)' points to an adjective 'parikalpitarūpān' (with n dropped before r) agreeing with 'rūpādīn'. That is the same construction as the leaf's 'parikalpitarūpāṇāṃ rūpādīnām' in l2. Yamaguchi's compound 'parikalpitarūparūpādīn' is clumsy and does not follow the leaf's long ā."
+  },
+  {
+   "line": "MAVT_e086_2_l7",
+   "yamaguchi": "tasmād eva bhītasrasto 'dhomukho nipatya",
+   "ms": "image: tasmād eva bhītas t(r)asto 'dhomukho nipatya: the conjunct is blurred (OCRs: 'bhītastambho')",
+   "proposed": "tasmād eva bhītas trasto 'dhomukho nipatya",
+   "basis": "manuscript+emendation",
+   "type": "misreading",
+   "confidence": "possible",
+   "tibetan": "des 'jigs skrag ste/ kha bub tu 'gyel nas (311b-8)",
+   "rationale": "Tib ''jigs skrag' = bhīta + trasta (frightened and terrified), the usual pair. 'srasta' (slackened) has no counterpart in the Tibetan, and the leaf's conjunct is compatible with 'tra'."
+  },
+  {
+   "line": "MAVT_e087_1_l1",
+   "yamaguchi": "yanti na ca tān dharmān yathābhūtaṃ prajānantīti",
+   "ms": "image: [bh]rāmyante na ca tān dharmān yathābhū(taṃ) prajānantīti, with the first letter (bh) lost at the break. Both OCRs read '…mānte'/'…māntena', and the same three-akṣara group as in l2's preserved '[bh]rāmyante'",
+   "proposed": "[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "de dag gis 'khor ba na 'khor yang / chos de dag yang dag pa nyid ji lta ba bzhin du rab tu mi shes so (311b-10/15)",
+   "rationale": "The leaf has an ātmanepada ending '-nte', and the ṭīkā's own gloss uses the same verb, 'saṃsāre bhrāmyante' (l2, preserved). Yamaguchi's 'bhrām-yanti' is a misreading of the line start."
+  },
+  {
+   "line": "MAVT_e087_1_l3",
+   "yamaguchi": "śrāvakaḥ śūnyatātrāsād adhigantavyam nādhigacchati",
+   "ms": "image: śrāvakaḥ śūnyatātrāsād anadhigataṃ nādhigacchati | (both OCRs agree)",
+   "proposed": "śrāvakaḥ śūnyatātrāsād anadhigataṃ nādhigacchati",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "gzhan dag na re nyan thos ni stong pa nyid kyis skrag pa'i phyir rtogs par bya ba ma rtogs so (311b-29)",
+   "rationale": "The leaf clearly reads 'anadhigataṃ nādhigacchati' ('does not attain what is not yet attained'), a normal Buddhist Sanskrit idiom. Tib rtogs par bya ba is a free rendering or a reading of the same sense. Yamaguchi's 'adhigantavyam' is a retranslation, not the leaf's text."
+  }
+ ],
+ "notes": "Geometry: on e086_2 the left end of lines 1-5 is intact (the leaf's left edge is in the photograph, text starts at x~110-130). Only the lower-left corner is broken: l6 keeps 'ṣṭaphalaṃ tasmiṃs tr…' at x 120-412 and l7 is lost up to x~870. The OCR put the l6 fragment at the head of l7 ('mathālatisthitvā'). On e087_1 the top-left is broken: l1 is lost to x~909, and l2 keeps '[pa]prasṛtāḥ svayaṃkṛ' on a fragment (x 220-470) that the OCR put into l3. l3 keeps '…rmavikalpena saṃkliśyate'. Lines 4-7 start at the margin. e087_1 line 6 is entirely on the leaf but missing from the OCR (hence the 94-akṣara 'lacuna' F1075). So F1063 and F1067 are not physical losses but scribal omissions (homoeoteleuton) that Yamaguchi restored from the Tibetan, and they should be printed as editorial additions <…>, not as supplements of lost text. In e086_2 l5 the leaf's 'na ca dharmaprahāṇena śūnyatā vyavasthāpayitum ataś' lacks a finite verb (Tib gzhag pa yang ma yin): a 'śakyate'/'śakyā' may also have fallen out in the same omission. I did not emend that. e087_1 l2: the ṭīkā's pratīka reads 'śrāvakān adhikṛtya' on the leaf, while the bhāṣya edition has 'śrāvakān ārabhya' (SA_T06_vmvkbh_u:1287), and Tib las brtsams pa fits both. I left the leaf's reading. The Kāśyapaparivarta paragraphs with the ākāśa/citrakara/māyākāra similes are not in the Sanskrit corpus, so the sūtra quotations could not be checked against a Sanskrit text. In e086_2 l3, after 'evam eva kāśyapa' the leaf is faded before 'śramaṇa' ('e[te]' is likely, Tib gang dag)."
+}

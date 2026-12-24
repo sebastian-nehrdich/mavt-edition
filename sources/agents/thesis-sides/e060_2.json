@@ -1,0 +1,179 @@
+{
+  "chunk": "e060_2",
+  "lacunae": [
+    {
+      "id": "L015",
+      "reconstruction": "tpannānāṃ prabandhacchedo 'nutpannānāṃ cānutpādaḥ | pratipakṣāgamāya ceti pratipakṣ",
+      "aksaras": 29,
+      "vs_yamaguchi": "same",
+      "confidence": "probable",
+      "tibetan": "'dir skyes pa rnams kyi rgyun chad pa dang / ma skyes pa rnams mi skyed pa'o/ / gnyen po bskyed pa'i phyir zhes bya ba la/ gnyen po (BO_T06_D4032:272b-6, 272b-15, 272b-16)",
+      "attestations": [
+        {
+          "seg": "SA_T06_vmvkbh_u:815",
+          "shows": "bhāṣya: vipakṣāpagamāya pratipakṣopagamāya ca vīryañ caturdhā saṃpravartate"
+        },
+        {
+          "seg": "SA_K12_Āgama_Sampuṭatilaka:1143",
+          "shows": "a copy of this ṭīkā passage reads pratipakṣāvagamāya (MS A), edited -opagamāya"
+        }
+      ],
+      "quotation": "MAVBh 4.1 (vmvkbh_u:815): pratipakṣopagamāya ca",
+      "size": "image ~29; mine 29",
+      "rationale": "Yamaguchi fits the Tibetan exactly (rgyun chad pa = prabandhaccheda, mirroring the preserved prabandhānuvṛtti; mi skyed pa = anutpāda) and the space. The bhāṣya reads pratipakṣopagamāya, but the preserved gloss word on the leaf is pratipakṣ|āgama, so the ṭīkā's own lemma was probably -āgamāya (cf. Sampuṭatilaka MS -āvagamāya); kept."
+    },
+    {
+      "id": "L016",
+      "reconstruction": "nām akuśalānāṃ dharmāṇāṃ prahāṇāyeti vistara ity anenāgamena vīryasyai",
+      "aksaras": 26,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "sdig pa mi dge ba'i chos skyes pa rnams spang ba'i phyir zhes rgya cher 'byung ngo zhes bya ba 'dis ni lung gis brtson 'grus nyid (BO_T06_D4032:272b-18)",
+      "attestations": [
+        {
+          "seg": "SA_K12_Āgama_Sampuṭatilaka:1143",
+          "shows": "utpannānāṃ pāpakānām akuśalānāṃ dharmāṇāṃ prahāṇāyeti vistaraḥ (same quotation of the sūtra formula)"
+        },
+        {
+          "seg": "SA_GSP29_nyabhu:2130",
+          "shows": "'ity anenāgamena' attested as a Sanskrit collocation"
+        }
+      ],
+      "quotation": "samyakprahāṇa sūtra formula: utpannānāṃ pāpakānām akuśalānāṃ dharmāṇāṃ prahāṇāya ...",
+      "size": "image ~27; mine 26 (Yamaguchi 26)",
+      "rationale": "Yamaguchi's 'vistara itidam āgamena' is ungrammatical (nominative idam with instrumental āgamena). The Tibetan 'zhes bya ba 'dis ni lung gis' = 'ity anenāgamena': the quoted words plus 'vistaraḥ' are referred to by anena. The size fits slightly better too."
+    },
+    {
+      "id": "L017",
+      "reconstruction": "kpradadhātīti | evam anutpannānāṃ pāpakānām akuśalānāṃ dharmāṇām anu",
+      "aksaras": 26,
+      "vs_yamaguchi": "same",
+      "confidence": "probable",
+      "tibetan": "yang dag par rab tu 'jog go zhes bya ba dang / de bzhin du sdig pa mi dge ba'i chos ma skyes pa rnams mi bskyed pa'i (BO_T06_D4032:272b-24)",
+      "attestations": [
+        {
+          "seg": "SA_K02_ilx_gr_zatasAhasrikAprajJApAramitA_1:8230",
+          "shows": "cittaṃ pragṛhṇāti samyak pradadhāti, standard formula"
+        }
+      ],
+      "quotation": "samyakprahāṇa sūtra formula",
+      "size": "image ~25; mine 26",
+      "rationale": "Yamaguchi matches the Tibetan (de bzhin du = evam, ma skyes pa ... mi bskyed pa = anutpannānāṃ ... anutpādāya) and the space; kept."
+    },
+    {
+      "id": "L018",
+      "reconstruction": "taye bhūyobhāvāya paripūraṇāya cchandaṃ janayati vyāyacchate vīryam ārabha",
+      "aksaras": 28,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "gnas pa dang phyir zhing 'byung ba dang / yongs su rdzogs par bya ba'i phyir 'dun pa bskyed do/ / 'bad do/ / brtson 'grus brtsam mo (BO_T06_D4032:272b-27, 272b-29, 272b-30)",
+      "attestations": [
+        {
+          "seg": "BO_T16_D4346:21b-42<>SA_T17_n996u:930",
+          "shows": "Mahāvyutpatti: gnas pa dang phyir zhing 'byung ba dang nyams par mi 'gyur ba dang yongs su rdzogs par = sthitāya bhūyobhāvāya asaṃpramoṣāya paripūraṇāya; D4032 lacks nyams par mi 'gyur ba (asaṃpramoṣa)"
+        },
+        {
+          "seg": "SA_K03_psp_1u:7942",
+          "shows": "sthitaye bhūyobhāvāya asaṃpramoṣāya"
+        },
+        {
+          "seg": "SA_T04_sanssr:8325",
+          "shows": "utpannānāṃ ca sthitaye bhūyobhāvāya chandaṃ janayati"
+        }
+      ],
+      "quotation": "samyakprahāṇa sūtra formula (fourth member)",
+      "size": "image ~25; mine 28; Yamaguchi's 35 is far too long",
+      "rationale": "The Tibetan has only three goals (gnas pa, phyir zhing 'byung ba, yongs su rdzogs pa), and the ṭīkā's preserved gloss explains exactly these three (sthiti, bhūyobhāva, paripūri); Yamaguchi's asaṃpramoṣāya has no Tibetan counterpart and overfills the space by ~10 akṣaras. bhūyobhāvāya is the attested form (Mvy, PSP, Śikṣ.) beside Yamaguchi's bhūyobhāvatāyai; paripūraṇāya follows the Mvy pair for the same Tibetan."
+    },
+    {
+      "id": "L019",
+      "reconstruction": "gauravavīryabhāvanāprayogaṃ darśayati | vyāyacchata iti kausīdya",
+      "aksaras": 23,
+      "vs_yamaguchi": "rewritten",
+      "confidence": "possible",
+      "tibetan": "'dun pa skyed ces bya ba ni gus par brtson 'grus bsgom pa'i sbyor ba ston to/ / 'bad ces bya ba ni le lo (BO_T06_D4032:273a-1, 273a-2)",
+      "attestations": [
+        {
+          "seg": "tools/dict.py gus pa",
+          "shows": "gus pa = gaurava (247)"
+        },
+        {
+          "seg": "SA_T04_bsa047:492",
+          "shows": "kausīdyaprahāṇāya, standard collocation"
+        },
+        {
+          "seg": "D4032:273a-28 (Yamaguchi 3481)",
+          "shows": "same Tibetan pair later: gus par 'jug pa = (vīryabhāvanāyāṃ) sagauravaṃ pravartamānaḥ (not on this side, preservation not checked)"
+        }
+      ],
+      "quotation": "",
+      "size": "image ~26; mine 23 (Yamaguchi 22)",
+      "rationale": "The first word keeps the leaf's 'sa' but changes Yamaguchi's compound on purpose: Tibetan gus par brtson 'grus bsgom pa'i sbyor ba = sagaurava-vīryabhāvanā-prayoga; Yamaguchi's 'udyukta' and 'samṛddhi' have no Tibetan basis (sbyor ba is prayoga, not samṛddhi; there is no word for udyukta). The ṭīkā itself pairs sagaurava with vīryabhāvanā in the ṛddhipāda passage (Tib. gus par). The compound is not attested verbatim, hence possible."
+    },
+    {
+      "id": "L020",
+      "reconstruction": "nīyadharmamanaskāraiḥ | uddhate citte tasminn evālambane",
+      "aksaras": 20,
+      "vs_yamaguchi": "same",
+      "confidence": "probable",
+      "tibetan": "dga' bar bya ba'i chos yid la byed pas bying ba'i sems rab tu 'dzin to/ / sems rgod par gyur na dmigs pa de nyid la (BO_T06_D4032:273a-6, 273a-8)",
+      "attestations": [],
+      "quotation": "",
+      "size": "image ~18; mine 20",
+      "rationale": "Yamaguchi matches the Tibetan (sems rgod par gyur na = uddhate citte, dmigs pa de nyid la = tasminn evālambane) and is within tolerance of the space; kept."
+    },
+    {
+      "id": "L021",
+      "reconstruction": "samyakpradhānāni | karmaṇyatā sthites tatra | iti vistaraḥ",
+      "aksaras": 18,
+      "vs_yamaguchi": "same",
+      "confidence": "probable",
+      "tibetan": "yang dag par 'dzin pa rnams so/ / der gnas las su rung ba nyid/ / ces rgya cher 'byung ba la (BO_T06_D4032:273a-11, 273a-12, 273a-13)",
+      "attestations": [
+        {
+          "seg": "SA_T06_vmvkbh_u:819",
+          "shows": "kārikā 4.3a: karmaṇyatā sthites tatra sarvārthānāṃ samṛddhaye"
+        }
+      ],
+      "quotation": "MAVK 4.3a (vmvkbh_u:819)",
+      "size": "image ~17; mine 18",
+      "rationale": "The nirukti 'samyag ebhiḥ ... dhārayanti' requires samyakpradhānāni (Tib. yang dag par 'dzin pa); the pratīka is the kārikā verbatim, followed by iti vistaraḥ (ces rgya cher). Kept."
+    }
+  ],
+  "readings": [
+    {
+      "line": "MAVT_e060_2_l6",
+      "yamaguchi": "evaṃ ca samyakpradhānāni vīryātmakānīti",
+      "ms": "evaṃcasamyakprahāṇānivīryātmakānīti (transcription; image at --full too small to read the akṣaras, not verified)",
+      "proposed": "evaṃ ca samyakprahāṇāni vīryātmakānīti",
+      "basis": "manuscript",
+      "type": "misreading",
+      "confidence": "probable",
+      "tibetan": "de ltar yang dag par spong ba rnams ni brtson 'grus kyi rang bzhin du bstan pa yin te (BO_T06_D4032:273a-10)",
+      "rationale": "Tibetan spong ba = prahāṇa, as on the leaf, whereas the following nirukti uses 'dzin pa = pradhāna. The text deliberately uses the usual name samyakprahāṇa first and then gives the etymology of samyakpradhāna, so Yamaguchi's normalization erases the distinction."
+    },
+    {
+      "line": "MAVT_e060_2_l6",
+      "yamaguchi": "samyakpradadhāti saṃvedanīyapramodanīyadharmamanaskārair dhārayatīty arthaḥ",
+      "ms": "samyakdadhāti saṃvejanīyapramodanīyadharmamanaskāraiḥdhārayatītyarthaḥ (transcription)",
+      "proposed": "samyakpradadhāti saṃvejanīyapramodanīyadharmamanaskārair dhārayatīty arthaḥ",
+      "basis": "manuscript",
+      "type": "misreading",
+      "confidence": "possible",
+      "tibetan": "sems rgod par gyur na dmigs pa de nyid la yang dag par rab tu 'jog ste/ 'dzin zhes bya ba'i tha tshig go (BO_T06_D4032:273a-8, 273a-9; the instrumental is not rendered here)",
+      "rationale": "For the excited (uddhata) mind the doctrinally expected term is saṃvejanīya ('sobering', cf. Śrāvakabhūmi saṃvejanīyeṣu dharmeṣu saṃvegaḥ, SA_T06_srabhu_u:5654), which the leaf has; Yamaguchi assimilated it to the saṃvedanīya of l5. The Tibetan does not render this second instrumental, so it cannot decide."
+    },
+    {
+      "line": "MAVT_e060_2_l7",
+      "yamaguchi": "sarvārthasaṃriddhiyogyatā",
+      "ms": "sarvārthasamṛddhiyogyatā (transcription)",
+      "proposed": "sarvārthasamṛddhiyogyatā",
+      "basis": "manuscript",
+      "type": "misreading",
+      "confidence": "certain",
+      "tibetan": "don thams cad 'byor par nus pa nyid (BO_T06_D4032:273a-14)",
+      "rationale": "saṃriddhi is not a Sanskrit form; the leaf's samṛddhi matches the kārikā (sarvārthānāṃ samṛddhaye, vmvkbh_u:819). The same correction applies to Yamaguchi's saṃriddhir/saṃriddhihetutvād later in segment 3481."
+    }
+  ],
+  "notes": "The --full crop of l6 is too small at this scale to verify individual akṣaras; Job B readings rest on the diplomatic transcription. Other MS/Yamaguchi differences on this side are scribal slips Yamaguchi rightly corrects (votpādaḥ, caturdhvā, bhedana, vyāvacchate, kāyācitte, aprakarśaṇa, the metathesis pratipakṣāyāpāgama) or orthography. The leaf has samyakpradadhāti without iti on l4 where Yamaguchi adds iti (Tib. zhes bya ba'o supports it)."
+}

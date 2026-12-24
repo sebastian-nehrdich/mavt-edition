@@ -1,0 +1,363 @@
+{
+ "batch": "b18",
+ "items": [
+  {
+   "id": "I059",
+   "italic_ok": false,
+   "italic_print": "tvād vijñaptitattvasya vijñaptitathatocyate | saṃniveśatattvaṃ duḥkhasatyam | saṃskārāṇāṃ duḥkhasa",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e044_2_l7",
+   "aksaras": 32,
+   "basis": "Print p.133 l.20 to p.134 l.2: upright ananyathābhāva, italic tvād vi|jñaptitattvasya ... duḥkhasa, then (41,b) and upright nniviṣṭatvāt (Argon wrongly italicised -atvāt). Leaf 41a (e044_2) l7 ends ananyathābhāva at the edge with nothing more on our photo; 41b (e045_1) l1 begins nnirviṣṭatā (Yamaguchi fn.1 Ms. ......nniviṣṭatā). About 32 akṣaras lost at the end of 41a, with no lacuna in our pipeline."
+  },
+  {
+   "id": "F0556",
+   "italic_ok": true,
+   "italic_print": "raṇaviśuddhiḥ | sā punas tathatā nirodhasatyaṃ ca | āśrayaparāvṛttyātmatā nirodhātmatā nirodhasatyam evety apare",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "raṇaviśuddhiḥ | sā punas tathatā nirodhasatyaṃ ca | āśrayaparāvṛttyātmatā nirodhātmatā nirodhasatyam evety apare |",
+     "reconstruction": "raṇaviśuddhiḥ | sā tathatā nirodhasatyaṃ ca | āśrayaparāvṛttyātmakaṃ nirodhasatyam evety apare |"
+    }
+   ],
+   "ms_reading": "l1 ends kleśajñeyāva (Yamaguchi fn.2 drops jñeya after the Tibetan)",
+   "basis": "Print p.134 l.5-7: upright kleśāva, italic raṇaviśuddhiḥ ... evety apare, upright samyakpratipattitattvaṃ mārgasatyam. Leaf e045_1 l1 ends kleśajñeyāva at the broken edge; l2 begins samyakpratipatte(r). Our span ate the upright samyakpratipattitattvaṃ, now cut back."
+  },
+  {
+   "id": "F0558",
+   "italic_ok": false,
+   "italic_print": "āt paratantraḥ svabhāvaḥ | evaṃ yeṣāṃ yā ca pravṛttis tat pravṛttitattvam iti nirdiṣṭaṃ bhava",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "tvāt paratantraḥ svabhāvaḥ | evaṃ yeṣāṃ yā ca pravṛttis tat pravṛttitattvam iti nirdiṣṭaṃ bhava",
+     "reconstruction": "tvāt paratantraḥ svabhāvaḥ | evaṃ yeṣāṃ yā ca pravṛttis tat pravṛttitattvam iti nirdiṣṭaṃ bhava"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.134 l.15-17: upright hetuprabhāvitatv, italic āt paratantraḥ ... bhava, upright ti. Leaf l3 ends hetuprabhāvita at the broken edge, so Yamaguchi's upright tv is not on the leaf; l4 begins ti | atha vā. Our span already starts at tvāt and ends at bhava."
+  },
+  {
+   "id": "F0559",
+   "italic_ok": true,
+   "italic_print": "dvividham | mūlatattvam ity uktam | evaṃ sanniveśaḥ kupannatā | iti | mithyāpratipattiḥ",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "ttvaṃ dvividham | mūlatattvam ity uktam | evaṃ saṃniveśakupannatā | iti | mithyā pratipattiḥ",
+     "reconstruction": "ttvaṃ dvividhaṃ mūlatattvam ity uktam | tathā sanniveśakupannateti | mithyāpratipattiḥ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.134 l.19-25: upright pravṛttitattvaṃ, italic dvividham ... mithyā[Tib.]pratipattiḥ, upright kupannatā. Leaf l4 ends pravṛttita at the broken edge (Yamaguchi's upright ttvaṃ is not on it, our span starts there); l5 begins (ku)pannatā. Our span stopped at pratipa; extended over ttiḥ, which our reconstruction already has.",
+   "print_text": "ttvaṃ dvividham | mūlatattvam ity uktam | evaṃ sanniveśaḥ kupannatā | iti | mithyāpratipattiḥ"
+  },
+  {
+   "id": "F0562",
+   "italic_ok": true,
+   "italic_print": "kṣaṇavijñaptitattvābhyāṃ dharmasāmyam | viśuddhitattvena bodhisāmyam | samyakpratipattita",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "kṣaṇavijñaptitattvābhyāṃ dharmasāmyam | viśuddhitattvena bodhisāmyam | samyakpratipattita",
+     "reconstruction": "kṣaṇavijñaptitattvābhyāṃ dharmasāmyam | viśuddhitattvena bodhisāmyam | samyakpratipattita"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.135 l.11-12: upright darśitam | la, italic kṣaṇavijñapti... samyakpratipattita, then (42,a) and upright ttvena. Leaf e045_1 l7 ends darśitam | la; e046_2 l1 begins tvena. Our span ate upright 'am | la' and 'ttv'."
+  },
+  {
+   "id": "F0563",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "tu | bodhiprajñāsāmyam evam ekaika",
+     "reconstruction": "tu | bodhiprajñāsāmyam evam ekaika"
+    }
+   ],
+   "ms_reading": "right fragment l1 begins with a damaged akṣara (OCR tra, cf. our ekaikatra), not clearly Yamaguchi's śaḥ",
+   "basis": "Leaf 42a is two fragments: left e046_2, right e045_2. Print p.135 l.15-17 prints tu | bodhiprajñāsāmyam evam ekaikaśaḥ pradarśitam || iti || all upright, with no note. But left l1 ends dvayena at the break and the right fragment l1 begins with a damaged akṣara, then pradarśitam iti || o || prabhedatattvā...uddiṣṭa, so the lost stretch is only 'tu ... ekaika'. Everything from (śaḥ) pradarśitam to uddiṣṭa is on the right fragment and stays. The lost stretch after uddiṣṭa belongs to F0569 (it follows e045_2 l1)."
+  },
+  {
+   "id": "F0569",
+   "italic_ok": false,
+   "italic_print": "m | atas tat pradarśayann āha | daśadhā kauśalyatattvam ātmadṛṣṭipratipakṣatā | ta",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "m | atas tat pradarśayann āha | kauśalyatattvam darśanapratipakṣeṇety uktam |  ta",
+     "reconstruction": "m | atas tat pradarśayann āha | kauśalyatattvaṃ darśanapratipakṣeṇety uktam | ta"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.135 l.19-22 to p.136 l.1: upright uddiṣṭa, italic m | atas tat pradarśayann āha | and the kārikā daśadhā kauśalyatattvam ātmadṛṣṭipratipakṣatā |, then italic ta, upright t punaḥ (Argon left eṇety uktam upright and italicised the whole tat). Right fragment e045_2 l1 ends uddiṣṭa; left e046_2 l2 begins (t)punaḥ. Our span also ate the whole left-fragment line 2 and the gap after it (F0564's).",
+   "print_text": "m | atas tat pradarśayann āha | daśadhā kauśalyatattvam ātmadṛṣṭipratipakṣatā | ta"
+  },
+  {
+   "id": "F0564",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "ṣu daśa",
+     "reconstruction": "ṣu skandhādiṣu daśa"
+    },
+    {
+     "replace": "tmadarśana",
+     "reconstruction": "tmadarśana",
+     "after": "eṣu daśavidham ā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.2-3: katham etad daśavidham ātmadarśanam, upright with Yamaguchi's lacuna brackets fn.1 'Ms. kathame......vidham' and fn.2 'Ms. °vidhamā........mity'. Left l2 ends katham e; a small flake at the left of right-fragment l2 reads vidhamā; the main right l2 begins m ity ata āha. So there are two lost pieces with the island vidham ā between them (piece 2 is the tmadarśana after that island; 'after' gives the preceding text, because tmadarśana also occurs 70 letters earlier). The karikā gap after vaśavartane | ā belongs to F0570.",
+   "print_text": "katham etad daśavidham ātmadarśanam"
+  },
+  {
+   "id": "F0570",
+   "italic_ok": false,
+   "italic_print": "dhipatyarthanityatve kleśaviśuddhiniśraye | yogyamuktavimuktatve eteṣu hy ātmadarśanam || iti | skandhā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "dhipatyārthanityatve kleśaśuddhyāśraye 'pi ca || yogitvāmuktamuktatve ātmādarśanam eṣu hi | iti | skandhā",
+     "reconstruction": "dhipatyārthanityatve kleśaśuddhyāśraye 'pi ca || yogitvāmuktamuktatve ātmadarśanam eṣu hi | iti | skandhā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.4-7: upright ekahetutva...vaśavartane || a, then italic dhipatyarthanityatve ... ātmadarśanam || iti | skandhā, upright diṣv. The e-text kārikā wording differs from the print. Right fragment l2 ends vaśavartane | ā; left l3 begins diṣv iti. Our span ate 'e | ā' and the whole left l3 plus the next gap (F0565's).",
+   "print_text": "dhipatyarthanityatve kleśaviśuddhiniśraye | yogyamuktavimuktatve eteṣu hy ātmadarśanam || iti | skandhā"
+  },
+  {
+   "id": "F0565",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "vād asadgrāha ity ā",
+     "reconstruction": "vād asadgrāha ity ā"
+    }
+   ],
+   "ms_reading": "l3 ends ātmano 'bhā(sa?) (Yamaguchi: Ms. 'bhāsa)",
+   "basis": "Print p.136 l.7-8: upright ātmano 'sattvād asaṃ grāha ity āha inside Yamaguchi's lacuna brackets, fn.5 'Ms. ātmano 'bhāsa......ru......ha'. Left l3 ends ātmano 'bhā (faint traces after it); right fragment l3 begins ha | yady ātmā. Our span ate 'bhā' and the whole right-fragment l3 plus the next gap (F0571's).",
+   "print_text": "'sattvād asaṃ grāha ity ā"
+  },
+  {
+   "id": "F0571",
+   "italic_ok": false,
+   "italic_print": "iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt teṣāṃ pratipakṣatvena daśavi",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt yasya pratipakṣeṇa daśavi",
+     "reconstruction": "iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt tatpratipakṣeṇa daśavi"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.9-11: upright pravartata, italic iti ... daśavi, upright dhaṃ skandhādikauśalyam (Argon ran on to dhaṃ). Right l3 ends grāhaḥ pravarta(t)... at the edge; left l4 begins (dha)ṃ skandhādikauśalyam. Our span ate 'a' and the left-fragment l4 text.",
+   "print_text": "iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt teṣāṃ pratipakṣatvena daśavi"
+  },
+  {
+   "id": "F0566",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tv ātmā san ni",
+     "reconstruction": "tv ātmā san ni"
+    }
+   ],
+   "ms_reading": "right l4 begins ścīyate (print niścīyate; e-text nicśiyate)",
+   "basis": "Print p.136 l.12-13: upright na tv ātmā san niśćīyate inside lacuna brackets, fn.6 'Ms. graho........niścīyate'. Left l4 ends ātmagrāho n(a); right l4 begins (ni)ścīyate | yataḥ. Our span ate the whole right l4 and the next gap (F0572's).",
+   "print_text": "tv ātmā san niścīyate"
+  },
+  {
+   "id": "F0572",
+   "italic_ok": false,
+   "italic_print": "labhyate | yad ātmavādīnām ātmakriyāsvarūpaṃ tat sarvam api pravartate skandhādiṣv",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "labhyate | yad ātmavādīnām ātmakriyāsvarūpaṃ tat sarvam api pravartate skandhādiṣv",
+     "reconstruction": "labhyate | yad ātmavādinām ātmakriyāsvarūpaṃ tat sarvam api pravartate skandhādiṣv"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.14-15: upright nopa, italic labhyate | yad ... skandhādiṣv, upright evety (Argon began at yad). Right l4 ends parīkṣyamāṇo nopa at the edge; left l5 begins (e)vety ataḥ. Our span ate upright 'opa' and the left l5 text."
+  },
+  {
+   "id": "F0567",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "r vidhair daśa",
+     "reconstruction": "r ākārair daśa"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.16: ebhir vidhair daśabhir upright inside lacuna brackets, fn.7 'Ms. ebhi......nir'. Left l5 ends pratīyate | ebhi; right l5 begins with a damaged akṣara + r ātmābhiniveśinām (Yamaguchi's 'nir' = bhir). Our span ate the right l5 text and the next gap (F0573's)."
+  },
+  {
+   "id": "F0573",
+   "italic_ok": false,
+   "italic_print": "dikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | tathā hi | ekatvagrāha iti pañcopā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "dikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | yad uta | ekatvagrāha iti pañcopā",
+     "reconstruction": "dikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | yad uta | ekatvagrāha iti pañcopā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.17-19: upright skandhā, italic dikauśalyaṃ ... tathā hi | ekatvagrāha iti pañcopā as one stretch (Argon left '| eka' and 'pā' upright), upright dānaskaṃdheṣu. Right l5 ends ity ataḥ skandhā; left l6 begins dānaskaṃdheṣu. Our span ate the left l6 text.",
+   "print_text": "dikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | tathā hi | ekatvagrāha iti pañcopā"
+  },
+  {
+   "id": "F0568",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tutvagrāha iti cakṣurādināṃ",
+     "reconstruction": "tutvagrāha iti cakṣurādīnāṃ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.136 l.20 to p.137 l.1: hetutvagrāha iti cakṣurādīnāṃ upright inside lacuna brackets, fn.9 'Ms. ha......prayojaka'. Left l6 ends skaṃdhakauśalyaṃ | he; right l6 begins with a trace, then prayojakatvād. Our span ate 'm | he' and the right l6 text plus the next gap (F0574's).",
+   "print_text": "tutvagrāha iti cakṣurādīnāṃ"
+  },
+  {
+   "id": "F0574",
+   "italic_ok": true,
+   "italic_print": "śalyam | evam anyeṣv api vipakṣapratipakṣaṃ vaktavyam | atha vātmatvāt sarvaṃ pravartata ity ayaṃ he",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "śalyam | evam anyeṣv api vipakṣapratipakṣaṃ vaktavyam | atha vātmatvāt sarvaṃ pravartata ity ayaṃ he",
+     "reconstruction": "śalyam | evam anyeṣv api vipakṣapratipakṣaṃ vaktavyam | atha vātmataḥ sarvaṃ pravartata ity ayaṃ he"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.137 l.2-4: upright dhātukau, italic śalyam ... ity ayaṃ he, upright tutvagrāhaḥ. Right l6 ends dhātu + a broken akṣara (Yamaguchi fn.1 Ms. dhātuca); left l7 begins tutvagrāhaḥ | yasya. Our span ate upright 'hātukau' and the left l7 text."
+  },
+  {
+   "id": "F0576",
+   "italic_ok": false,
+   "italic_print": "tṛtvagrāhaḥ | svatantratvagrāha iti yat svairaṃ vaśitvaṃ sa ātmā | yo 'dhikāraḥ sātmeti yo",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "ti yo grāhaḥ |",
+     "reconstruction": "ti yo grāhaḥ |",
+     "after": "karmaṇāṃ karte"
+    },
+    {
+     "replace": "tṛtvagrāhaḥ | svatantragrāha iti yat svairaṃ vaśitvaṃ sa ātmā | yo 'dhikāraḥ sātmeti yo",
+     "reconstruction": "tṛtvagrāhaḥ | svatantragrāha iti yat svairaṃ vaśitvaṃ sa ātmā | yo 'dhikāraḥ sātmeti yo"
+    }
+   ],
+   "ms_reading": "left l1 ends kartre (e-text karteti)",
+   "basis": "Leaf 42b is two fragments: left e047_1, right e046_1. Print p.137 l.9-12: kartreti yo grāhaḥ | yo upright inside lacuna brackets (fn.7 'Ms. kartre ......yāvā'), then upright yo vā ... sa ātmeti kar, italic tṛtvagrāhaḥ ... sātmeti yo as one stretch (Argon left iti upright), upright grāhaḥ. Left l1 ends karmaṇāṃ kartre; right l1 runs yo vā karaṇādyupetas ... sa ātmeti ka to its broken edge; left l2 begins grāhaḥ | hetvanurūpa. So there are two lost pieces with the right-fragment line between them (piece 1 is the 'ti yo grāhaḥ |' after karmaṇāṃ kart(e); 'after' disambiguates it from sātmeti yo grāhaḥ).",
+   "print_text": "kartreti yo grāhaḥ | ... svatantratvagrāha iti yat svairaṃ vaśitvaṃ sa ātmā | yo 'dhikāraḥ sātmeti yo"
+  },
+  {
+   "id": "F0577",
+   "italic_ok": false,
+   "italic_print": "ccaraṇasyādhipatitvam ātmety adhipatitvagrāhaḥ | śāśvatatvagrāha iti hetvādivastunā",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "grāhaḥ | adhipatitvagrāha i",
+     "reconstruction": "grāhaḥ | adhipatitvagrāha i"
+    },
+    {
+     "replace": "taccaraṇasyādhipatitvam ātmety adhipatitvagrāhaḥ | nityatvagrāha iti hetvādivastunā",
+     "reconstruction": "taccaraṇasyādhipatitvam ātmety adhipatitvagrāhaḥ | nityatvagrāha iti hetvādivastunā"
+    }
+   ],
+   "ms_reading": "right l2 ends phalasyaiva vā ā (Yamaguchi fn.10), not his upright phalānurūpasyaiva vā ta; this supports our original phalasyaiva vānurūpyeṇa",
+   "basis": "Print p.137 l.13-16: svatantratvagrāhaḥ | adhipatitvagrāha iti upright inside lacuna brackets (fn.9 'Ms. °tva----------ti', ten syllables), then upright yo 'dhipatiḥ ... phalānurūpasyaiva vā ta, italic ccaraṇasyādhipatitvam ... hetvādivastunā, upright paṃcavidhenā. Left l2 ends svatantra(tva); right l2 begins a trace + ti | yo 'dhipatiḥ and ends phalasyaiva vā ā at the edge (fn.10); left l3 begins pañcavidhenā. Two lost pieces. The second starts at ta, since the leaf has ā there, not Yamaguchi's upright ta.",
+   "print_text": "śāśvatatvagrāha iti hetvādivastunā"
+  },
+  {
+   "id": "F0578",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tavipranāśaś ca | tathā",
+     "reconstruction": "tavipranāśaś ca | tathā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.138 l.1: kṛtasya nāśaś ca | tathā upright inside lacuna brackets, fn.1 'Ms. kṛ........smṛteḥ'. Left l3 ends abhyāgamaḥ kṛ; right l3 begins smṛteḥ pratyabhijñānasya. Our span ate 'ḥ kṛ' and the right l3 text plus the next gap (F0582's). Yamaguchi's 4-syllable lacuna inside left l3 (fn.11, anyathā----bhyāgamaḥ) is not in any span.",
+   "print_text": "tasya nāśaś ca | tathā"
+  },
+  {
+   "id": "F0582",
+   "italic_ok": true,
+   "italic_print": "ha iti saṃkleśavyavadānāśrayatvāt | yogitvagrāha iti | ātmani manaso",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ha iti saṃkleśavyavadānāśrayatvāt | yogitvagrāha iti | ātmani manaso",
+     "reconstruction": "ha iti saṃkleśavyavadānāśrayatvāt | yogitvagrāha iti | ātmani manaso"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.138 l.2-3: upright saṃkliṣṭavyavadānatvagrā, italic ha iti ... ātmani manaso, upright dhāraṇaṃ. Right l3 ends vyavadānatva(grā) at the edge; left l4 begins dhāraṇaṃ yogaḥ. Our span ate upright 'grā' and the left l4 text."
+  },
+  {
+   "id": "F0579",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "gaviśeṣo yoga",
+     "reconstruction": "gaviśeṣo yoga"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.138 l.5: saṃyogaviśeṣo yogaḥ upright inside lacuna brackets, fn.2 'Ms. saṃyo......ḥ | sosya'. Left l4 ends manasā saṃyo; right l4 begins ḥ | so 'syāstīti. Our span ate the right l4 text and the next gap (F0583's)."
+  },
+  {
+   "id": "F0583",
+   "italic_ok": false,
+   "italic_print": "ād vimukta iti yo vikalpaḥ | etad daśavidhaṃ kauśalyaṃ kathaṃ mūlatattve 'ntarbhava",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ād vimukta iti yo vikalpaḥ | katham idaṃ daśavidhaṃ kauśalyatattvaṃ mūlatattve 'ntarbhava",
+     "reconstruction": "ād vimukta iti yo vikalpaḥ | katham idaṃ daśavidhaṃ kauśalyatattvaṃ mūlatattve 'ntarbhava"
+    }
+   ],
+   "ms_reading": "right l4 ends ātmano baṃdha (Yamaguchi fn.3; no pūrva)",
+   "basis": "Print p.138 l.6-8: upright ātmanaḥ pūrvabandh, italic ād vimukta ... and the kārikā etad daśavidhaṃ kauśalyaṃ kathaṃ mūlatattve 'ntarbhava, upright tīti (Argon split it into pieces). Right l4 ends ātmano baṃdha (fn.3) at the edge; left l5 begins tīti | kauśalyaṃ. Our span ate upright 'ḥ pūrvabandh' and the left l5 text.",
+   "print_text": "ād vimukta iti yo vikalpaḥ | etad daśavidhaṃ kauśalyaṃ kathaṃ mūlatattve 'ntarbhava"
+  },
+  {
+   "id": "F0580",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "rbhavati | asaṃbhā",
+     "reconstruction": "rbhavati | asaṃbhā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.138 l.9: svabhāveṣv antarbhavati | asaṃbhāvayataḥ upright inside lacuna brackets, fn.5 'Ms. anta........veyataḥ'. Left l5 ends svabhāveṣv a(nta), with faint traces; right l5 begins vayataḥ praśnaḥ. Our span ate the right l5 text and the next gap (F0584's, batch b19)."
+  }
+ ]
+}

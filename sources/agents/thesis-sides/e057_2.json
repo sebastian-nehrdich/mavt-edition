@@ -1,0 +1,161 @@
+{
+ "chunk": "e057_2",
+ "lacunae": [
+  {
+   "id": "L001",
+   "reconstruction": "nātreṣyate | ayaṃ sukhaduḥkhāduḥkhāsukhasahitaḥ kāyas tatphalam | tasmāt sukhādyavasthāsa",
+   "aksaras": 30,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "'dir gnas ngan len du 'dod do / bde ba dang / sdug bsngal dang / sdug bsngal yang ma yin bde ba yang ma yin pa dang lhan cig pa'i lus 'di ni de'i 'bras bu'o / de bas na bde ba la sogs pa'i gnas skabs dang lhan cig pa (BO_T06_D4032:271a-8, 271a-9, 271a-11, 271a-12)",
+   "attestations": [
+    {
+     "seg": "BO_T08_D4119:44b-7<>SA_K01_bsu058_u:2447",
+     "shows": "'de'i gnas skabs' = tadavasthā; gnas skabs = avasthā, not avakāśa"
+    },
+    {
+     "seg": "SA_GK19_ksbhm06u:83",
+     "shows": "compound 'sukhādyavasthā' exists"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~30; mine 30",
+   "rationale": "Yamaguchi's 'sukhādyavakāśa' does not match Tib. 'bde ba la sogs pa'i gnas skabs', which is sukhādyavasthā; same length. The Tibetan order 'sdug bsngal yang ma yin bde ba yang ma yin pa' renders the standard aduḥkhāsukha, not Yamaguchi's asukhāduḥkha. The opening 'nātreṣyate' (dauṣṭhulyena atreṣyate, Tib. 'dir gnas ngan len du 'dod) is kept. The final junction word is changed on purpose: sukhādyavakāśa- → sukhādyavasthā-sahitena (same number of akṣaras), on the evidence of Tib. gnas skabs."
+  },
+  {
+   "id": "L002",
+   "reconstruction": "atra kāraṇam āha | tasya sadauṣṭhulyasaṃskāralakṣaṇatvād iti | sabījasaṃskārātma",
+   "aksaras": 29,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "'dir rgyu smos pa / de'i mtshan nyid ni gnas ngan len dang bcas pa'i 'du byed yin pa'i phyir ro zhes bya ba ste / sa bon dang bcas pa'i 'du byed kyi bdag nyid (BO_T06_D4032:271a-16, 271a-17, 271a-18)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:803",
+     "shows": "bhāṣya 'tasya sadauṣṭhulyasaṃskāralakṣaṇatvāt', the quoted pratīka"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya IV.1 (SA_T06_vmvkbh_u:803): tasya sadauṣṭhulyasaṃskāralakṣaṇatvāt",
+   "size": "image says ~28; mine 29",
+   "rationale": "Yamaguchi's supplement quotes the bhāṣya exactly and matches the Tibetan clause by clause and the space. 'atraiva kāraṇam āha' (as in the preserved l7 for the same Tib. 'dir rgyu smos pa) would also be possible but there is no evidence to force it here."
+  },
+  {
+   "id": "L003",
+   "reconstruction": "yā sarvaṃ sāsravaṃ vastv āryā duḥkhataḥ paśyanti | evaṃ kāyasmṛtyupasthānena",
+   "aksaras": 25,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de bas na 'du byed kyi sdug bsngal nyid kyis zag pa dang bcas pa'i dngos po thams cad 'phags pa rnams kyis sdug bsngal nyid du gzigs so / de ltar na lus dran pa nye bar gzhag pas (BO_T06_D4032:271a-22, 271a-23)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:805",
+     "shows": "bhāṣya 'tayā sarvaṃ sāsravaṃ vastv āryā duḥkhataḥ paśyantīti'"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:805): sarvaṃ sāsravaṃ vastv āryā duḥkhataḥ paśyanti",
+   "size": "image says ~26; mine 25",
+   "rationale": "The sentence restates the bhāṣya, so its wording is restored from it: 'sarvaṃ sāsravaṃ' (two words) and 'duḥkhataḥ' instead of Yamaguchi's compound 'sarvasāsravaṃ' and 'duḥkhatayā'. The opening 'yā' (saṃskāraduḥkhatayā, Tib. 'du byed kyi sdug bsngal nyid kyis) and the closing 'kāyasmṛtyupasthānena' are kept."
+  },
+  {
+   "id": "L004",
+   "reconstruction": "yā hetuḥ | duḥkhā tadasaṃyogaviyogatṛṣṇāyā hetuḥ | aduḥkhāsukhā tadava",
+   "aksaras": 26,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "...sred pa'i rgyu'o / sdug bsngal ni de dang mi phrad pa dang bral bar sred pa'i rgyu'o / sdug bsngal yang ma yin bde ba yang ma yin pa ni ... de'i gnas skabs (BO_T06_D4032:271b-2, 271b-3, 271b-4)",
+   "attestations": [
+    {
+     "seg": "BO_T08_D4119:44b-7<>SA_K01_bsu058_u:2447",
+     "shows": "'de'i gnas skabs' = tadavasthā, matching the junction tadava‖sthā"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~25; mine 26",
+   "rationale": "Yamaguchi follows the Tibetan exactly (mi phrad pa = asaṃyoga, bral ba = viyoga, in that order; sdug bsngal yang ma yin bde ba yang ma yin pa = aduḥkhāsukhā) and fits the space; kept."
+  },
+  {
+   "id": "L005",
+   "reconstruction": "āpi vedanā sukhatṛṣṇāyā hetur bhavati | tatparīkṣayā samudayasatyam avata",
+   "aksaras": 29,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "sdug bsngal ba'i tshor ba yang bde ba la sred pa'i rgyur 'gyur te / de la yongs su brtags pas kun 'byung ba'i bden pa la 'jug go (BO_T06_D4032:271b-7, 271b-8)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4053:14b-17<>SA_T06_abhsubhu:581",
+     "shows": "'legs par spyad pa'i bde ba la sred pa' = sucaritasukhatṛṣṇā: 'bde ba la sred pa' = sukhatṛṣṇā"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:806",
+     "shows": "bhāṣya 'tṛṣṇāhetur vedanā tatparīkṣayā samudayasatyam avatarati'"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:806): tatparīkṣayā samudayasatyam avatarati",
+   "size": "image says ~27; mine 29; Yamaguchi 30",
+   "rationale": "Yamaguchi's 'sukhāya tṛṣṇāyā hetuḥ' is awkward Sanskrit; Tib. 'bde ba la sred pa' renders the compound sukhatṛṣṇā (attested in the Abhidharmasamuccayabhāṣya pair), which also brings the length closer to the space. Opening 'āpi' (duḥkhāpi) and the bhāṣya sentence ending in 'avata‖rati' are kept."
+  },
+  {
+   "id": "L006",
+   "reconstruction": "samudayasatyam ity uktā | ko duḥkhasamudayaḥ | tṛṣṇā paunarbhavikī nan",
+   "aksaras": 25,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "mdo sde las sred pa ni kun 'byung ba'i bden par gsungs te / sdug bsngal kun 'byung ba gang zhe na / yang 'byung ba'i sred pa dga' ba'i 'dod chags dang ldan pa'o zhes rgya cher 'byung ngo (BO_T06_D4032:271b-11, 271b-12, 271b-13)",
+   "attestations": [
+    {
+     "seg": "SA_K01_vinv171u:4439",
+     "shows": "sūtra formula 'tṛṣṇā paunarbhavikī nandīrāgasahagatā'"
+    },
+    {
+     "seg": "SA_K10_bsu022_u:8422",
+     "shows": "'katamo duḥkhasamudayaḥ' as the sūtra question (Tib. gang zhe na)"
+    }
+   ],
+   "quotation": "sūtra on the four truths (e.g. Lalitavistara SA_K10_bsu022_u:8423): tṛṣṇā paunarbhavikī nandīrāgasahagatā",
+   "size": "image says ~23; mine 25; Yamaguchi 27-28",
+   "rationale": "Yamaguchi's 'paṭhyate' has no counterpart in the Tibetan and makes the supplement too long for the space; dropped. The sūtra form is 'paunarbhavikī', not 'paunarbhavikā'. The opening 'samudayasatyam' and the closing 'nan' (nandīrāga-) are kept."
+  },
+  {
+   "id": "L007",
+   "reconstruction": "d ātmābhiniveśālambanaṃ cittam eva | tasmāt tatparīkṣayā",
+   "aksaras": 20,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "bdag tu mngon par zhen pa'i dmigs pa ni sems nyid do / de bas na de yongs su brtags pas (BO_T06_D4032:271b-16, 271b-17)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:807",
+     "shows": "bhāṣya 'ātmābhiniveśavastu cittaṃ tatparīkṣayā nirodhasatyam avataraty'"
+    }
+   ],
+   "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:807): tatparīkṣayā nirodhasatyam avatarati",
+   "size": "image says ~21; mine 20",
+   "rationale": "Yamaguchi matches the Tibetan (dmigs pa = ālambana, sems nyid = cittam eva, de bas na = tasmāt) and the bhāṣya 'tatparīkṣayā'; fits the space; kept."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e057_2_l3",
+   "yamaguchi": "duḥkhasatyam avataratīti | tṛṣṇāhetur vedanā",
+   "ms": "duḥkhasatyamavatarti | tṛṣṇaheturtuvedanā (transcription; I opened the full crop but the resolution does not allow checking single akṣaras)",
+   "proposed": "duḥkhasatyam avatarati | tṛṣṇāhetur vedanā",
+   "basis": "manuscript+emendation",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "de ltar na lus dran pa nye bar gzhag pas sdug bsngal gyi bden pa la 'jug go (271a-23), no zhes bya ba",
+   "rationale": "The leaf has 'avatarti', a slip for 'avatarati'; Yamaguchi's 'avataratīti' adds an 'iti' that neither the leaf nor the Tibetan supports (the parallel sentences in l5 and l6 end 'avatarati |'). The leaf's 'tu' after 'tṛṣṇāhetur' is not in the bhāṣya pratīka (SA_T06_vmvkbh_u:806) and is best taken as a scribal slip, so Yamaguchi's omission of it stands; Tib. 'zhes bya ba ni' may point to a lost 'iti' after vedanā."
+  },
+  {
+   "line": "MAVT_e057_2_l5",
+   "yamaguchi": "svarūpataḥ kāraṇataḥ kāryato 'nityato",
+   "ms": "svarūpataḥ| kāraṇato 'nityato (transcription; crop too coarse to verify)",
+   "proposed": "svarūpataḥ kāraṇato 'nityato",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "rang bzhin dang 'bras bu dang mi rtag pa dang sdug bsngal ba nyid du (271b-9)",
+   "rationale": "Yamaguchi inserts 'kāryataḥ' from Tib. 'bras bu' but keeps the leaf's 'kāraṇataḥ' too, a conflation no witness has (the Tibetan has four terms, not five). The leaf's 'kāraṇataḥ' is confirmed by the gloss that follows, 'tṛṣṇāṃ tatkāryatvenāvagacchati': feeling is examined as cause, craving understood as its effect; the Tibetan translator's 'bras bu' is a variant or interpretive rendering."
+  }
+ ],
+ "notes": "In l4 the leaf reads 'tatsaṃyogaviyogatṛṣṇāyāś'; Tib. 'de dang phrad cing mi 'bral bar' (271b-4) requires 'tatsaṃyogāviyoga-', as Yamaguchi prints (not recorded, his text is right). In l4 the leaf has 'saduḥkhavedanāspṛṣṭhaḥ ... abhinandantīti' where Yamaguchi prints 'sa duḥkhavedanayā spṛṣṭaḥ ... abhinandatīti'; Tib. 'de sdug bsngal gyi tshor bas reg na' supports Yamaguchi's singular and instrumental (the leaf's 'abhinandanti' is a sūtra-style plural or slip), so not recorded. The full-line crops were viewed but are too low-resolution to verify single akṣaras."
+}

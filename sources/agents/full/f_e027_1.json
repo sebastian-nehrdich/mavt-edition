@@ -1,0 +1,379 @@
+{
+ "chunk": "f_e027_1",
+ "lacunae": [
+  {
+   "id": "F0307",
+   "reconstruction": "tāni punar bhavasaktir bhogasaktir līnacittatā ca | bhavaḥ pañcopādā",
+   "aksaras": 24,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de dag kyang srid pa la chags pa dang / longs spyod la chags pa dang / sems zhum pa dang / srid pa ni nye bar len pa'i phung po lnga rnams so (228a-15, 228a-18)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:369",
+     "shows": "bhāṣya: bhavasaktir bhogasaktir līnacittatā ca"
+    }
+   ],
+   "quotation": "MAVBh (SA_T06_vmvkbh_u:369) bhavasaktir bhogasaktir līnacittatā ca",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. This stretch is the lost right end of MAVT_e027_2 l7 (the leaf is burnt there), about 20-25 akṣaras; mine 24.",
+   "rationale": "Quotation of the bhāṣya restored exactly; the rest matches the Tibetan. No reason to change Yamaguchi."
+  },
+  {
+   "id": "F0308",
+   "reconstruction": "tā 'nudāracittatā | kva buddhatvaṃ kva ca madvidha ity ātmany asaṃbhāvanā | tatra ca bhavasaktyā bhogasaktyā ca sugatau cittaṃ pariṇāmayati | līnacittatayā śrāvakayāne pariṇāmayati | kim atrāvaraṇam | bhavabhogatṛṣṇā",
+   "aksaras": 75,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "sems rgya chung ba ... bde 'gror sems sngo bar byed do/ sems zhum pas ni nyan thos kyi theg par sngo bar byed do/ 'di la sgrib pa gang zhe na/ srid pa dang longs spyod la sred pa (228a-22..29)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:228a-27",
+     "shows": "nyan thos kyi theg par: śrāvakayāne, no la sogs pa (no -ādi-)"
+    }
+   ],
+   "quotation": "",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Most of this stretch is preserved: e027_1 l1 ends 'līnacittatā 'nudāra', e028_1 l1 reads '(t)ā | kva buddhatvaṃ ... bhogasaktyā ca' (then burnt); only about 4 akṣaras (cittat-) between the fragments and ~30 at the lost right end are reconstructed.",
+   "rationale": "Text up to 'bhogasaktyā ca' is on fragment e028_1 l1 (read on the image). The one change is in the lost right end: Yamaguchi's 'śrāvakādiyāne' has no support in the Tibetan 'nyan thos kyi theg par' (no la sogs pa), so 'śrāvakayāne'."
+  },
+  {
+   "id": "F0309",
+   "reconstruction": "bodhisattvadharmeṣv adhimuktir abhīrutā | asaṃbhāvanā pudgale mahāyānanayābhidhāyinaḥ pudgalasyāviparītāvagame vacane ca śīlasamādhiprajñādiguṇe cāsaṃpratyayaḥ | anadhimuktir",
+   "aksaras": 68,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "gang zag la mi srid snyam pa ni theg pa chen po'i tshul mngon par brjod pa'i gang zag la ma nor bar khong du chud cing 'chad pa dang / tshul khrims dang ting nge 'dzin dang / shes rab la sogs pa yon tan la yid mi ches pa'o (228a-35, 228b-0)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:371",
+     "shows": "bhāṣya pratīka: asaṃbhāvanā pudgale"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:372",
+     "shows": "bhāṣya: anadhimuktir dharme"
+    },
+    {
+     "seg": "SA_T02_Samantabhadra_Sāramañjarī:1125",
+     "shows": "same list quoted: asambhāvanā pudgale, anadhimuktir dharme"
+    }
+   ],
+   "quotation": "MAVBh asaṃbhāvanā pudgale / anadhimuktir dharme",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Preserved: e027_1 l2 ends 'buddha', e028_1 l2 has '(dha)rmmeṣv adhimuktir abhīrutā | asaṃbhāvanā pudgale mahāyānanayābhidhāyinaḥ p'. Reconstructed: 'bodhisattvadha' (gap, ~5) and the lost right end (~35).",
+   "rationale": "Yamaguchi's 'bhrāntyāvagamo vacanaṃ ca' says the opposite of the Tibetan 'ma nor bar khong du chud cing 'chad pa' (unperverted understanding and teaching), which are the objects of the distrust (yid mi ches pa = asaṃpratyaya, as the leaf has it in the next line); hence locatives 'aviparītāvagame vacane ca ... guṇe ca asaṃpratyayaḥ'. Line 3 of e027_1 seems to begin with the ligature 'rmme', so 'dha' of 'dharme' probably stood at the end of this line; I keep the join piece as Yamaguchi."
+  },
+  {
+   "id": "F0310",
+   "reconstruction": "yaḥ | yathārutavicāraṇā cārthe 'nutpannāniruddhādiśāntādyarthaṃ yathāśabdam eva pratipādayati na tv ābhiprāyikārthatattvam avagacchati | tasmād anutpannādyarthe 'nadhimuk",
+   "aksaras": 60,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "don la sgra bzhin du spyod pa ni ... de'i phyir ma skyes pa la sogs pa'i don la mi mos so (228b-5, 228b-8)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:373",
+     "shows": "bhāṣya: yathārutavicāraṇārthe"
+    },
+    {
+     "seg": "SA_T02_Samantabhadra_Sāramañjarī:1125",
+     "shows": "quotes the bhāṣya as 'yathārutavicāraṇā cārthe', exactly the ṭīkā's preserved wording"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:338",
+     "shows": "kārikā 2.7 yathārutavicāraṇā"
+    }
+   ],
+   "quotation": "MAVBh yathārutavicāraṇārthe (pratīka with ca: yathārutavicāraṇā cārthe)",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Preserved: after the string hole e027_1 l3 reads 'yathāru' (image), e028_1 l3 '(vi)cāraṇā cārthe ... yathāśabdam eva pratip'. Reconstructed only 'ta vi' and the lost right end (~30). END: the leaf line 4 starts 'kim atrāvaraṇam' (no 'tiḥ |' at its head, image), so the whole word 'anadhimuktiḥ |' belongs to this lost end; I write 'anutpannādyarthe 'nadhimuk' for the fixed join, the check-tool warning is only the avagraha sandhi.",
+   "rationale": "The pratīka is the bhāṣya's 'yathārutavicāraṇārthe', confirmed by the Sāramañjarī quotation 'yathārutavicāraṇā cārthe' and by the letters 'yathāru' on the leaf; Yamaguchi's 'yathāśabdaṃ vicāraṇā' is a retranslation of sgra bzhin du. 'anutpannādyartha anadhimuktiḥ' is impossible sandhi; Tibetan 'don la' gives the locative 'anutpannādyarthe 'nadhimuktiḥ'. 'pratip(ādayati)' kept: only 'pratip' is on the leaf. END warning: 'anutpannādyarthe 'nadhimuk' is the same word as Yamaguchi's 'anadhimuk' after the corrected locative sandhi."
+  },
+  {
+   "id": "F0311",
+   "reconstruction": "vicāraṇavipakṣabhūtaṃ ceti | amātsaryasya trīṇi | amātsaryaṃ yataḥ saddharmasthitikārtham anyānugrahārthaṃ vā dharmaṃ deśayati | saddharme 'gauravam acitrīkāraḥ",
+   "aksaras": 55,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "dgongs pa'i don la spyod pa mi mthun pa'i phyogs ... ser sna med pa'i sgrib pa gsum ni ... dam pa'i chos la ched cher mi 'dzin pa ni gces su mi 'dzin pa ste (228b-10..17)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:374",
+     "shows": "bhāṣya: amātsaryasya trīṇi saddharme 'gauravaṃ"
+    },
+    {
+     "seg": "SA_T02_Samantabhadra_Sāramañjarī:1125",
+     "shows": "amātsaryasya trīṇi– saddharme 'gauravam"
+    }
+   ],
+   "quotation": "MAVBh amātsaryasya trīṇi saddharme 'gauravaṃ",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Preserved: e027_1 l4 after the hole 'vicāra', e028_1 l4 '(bhū)taṃ ceti | amātsaryasya trīṇi | amātsaryaṃ yataḥ saddharmasthi'. Reconstructed: 'ṇavipakṣabhū' (gap) and the lost right end (~25).",
+   "rationale": "Leaf reads 'amātsaryasya trīṇi |' without 'iti' (see readings). In the lost end the bhāṣya pratīka is 'saddharme 'gauravaṃ' (and Tibetan dam pa'i chos la ched cher mi 'dzin pa follows that order), so Yamaguchi's 'agauravaṃ saddharme' is reordered to the quoted wording."
+  },
+  {
+   "id": "F0312",
+   "reconstruction": "auravaṃ citrīkāraḥ | saddharmagaurave mā 'nyo 'pi mattulyo 'dhiko vā bhaviṣyatīty āśaṅkā | tasmāl lābhādyantarāyo bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārādhyavasāne 'py avidyamā",
+   "aksaras": 65,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bdag dang gzhan mtshungs sam lhag gi dogs te/ de'i phyir rnyed pa la sogs pa'i bar chad du 'gyur bas 'jigs nas chos mi 'chad pa'o/ rnyed pa dang bkur sti la lhag par zhen pa med kyang (228b-22..24)",
+   "attestations": [
+    {
+     "seg": "BO_K01_D0001:244b-33<>SA_K01_vinv04_u:233",
+     "shows": "bar chad du 'gyur = antarāyaḥ syāt"
+    },
+    {
+     "seg": "BO_T03_D3793:109b-1<>SA_T03_bsa031_u:1113",
+     "shows": "bar chad = antarāya"
+    }
+   ],
+   "quotation": "",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Preserved: e027_1 l5 'gau' before the hole and 'ravaṃ' after it (image), e028_1 l5 '(sa)ddharmagaurave ... bhaviṣyat' with traces of 'ty āśa' before the burn. Reconstructed: 'citrīkāraḥ | sa' (gap) and the lost right end (~38).",
+   "rationale": "Yamaguchi's 'lābhādikṣyavadhānaṃ' is not a word; Tibetan 'bar chad' is the standard rendering of antarāya (attested), hence 'lābhādyantarāyo bhaviṣyati'. 'āśāṅkā' corrected to 'āśaṅkā'. Rest kept."
+  },
+  {
+   "id": "F0313",
+   "reconstruction": "ṇikaḥ sattvaduḥkhenāpakriyate | kim atrāvaraṇam agauravaṃ lābhasatkārasaktir akāruṇyaṃ ceti | vaśitvasya trīṇi | cittasarvākāravaśitvaprāpter buddhatvaṃ vaśitvam | tasya trīṇy āvaraṇā",
+   "aksaras": 64,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "snying rje med pa ni sems can gyi sdug bsngal gyi gnod par mi 'gyur ro/ 'di la sgrib pa gang zhe na ... dbang gi sgrib pa gsum ni zhes bya ba la/ dbang ni sems kyi dbang rnam pa thams cad thob pas sangs rgyas nyid dbang ngo/ de'i sgrib pa gsum po dag (228b-26..32)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:376",
+     "shows": "bhāṣya: vaśitvasya trīṇi yair vibhutvaṃ na labhate"
+    }
+   ],
+   "quotation": "MAVBh vaśitvasya trīṇi",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. Preserved: e027_1 l6 continues past the hole 'akāruṇi(kaḥ) sattvaduḥkhenā', e028_1 l6 '(kim atrāvaraṇa)m agauravaṃ ... ceti | vaśitvasya trī'. Reconstructed: 'pakriyate | kim atrāvaraṇa' (gap) and the lost right end (~25).",
+   "rationale": "The ṭīkā's own pratīkas on this leaf are bare ('atrāsasya trīṇi', 'amātsaryasya trīṇi', both preserved), so 'vaśitvasya trīṇi' without Yamaguchi's 'āvaraṇānīti'. Yamaguchi's genitive 'vaśitvasya ... -prāptitvād' does not render 'dbang ni ... thob pas'; 'cittasarvākāravaśitvaprāpter buddhatvaṃ vaśitvam'. 'tasya trīṇy āvaraṇā(ni punar)' joins the preserved 'ni punar na jñāyanta'."
+  },
+  {
+   "id": "F0314",
+   "reconstruction": "riṇāmayati | līnacittatayā śrāvakayāne pariṇāmayati | kim atrāvaraṇam | bhavabhogatṛṣṇā kausīdyam akāruṇyaṃ ca | atrāsasya trīṇi | ko 'yam atrāsaḥ | śūnyatāyāṃ gambhīrodāreṣu ca buddhabodhisattvadha",
+   "aksaras": 71,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "nyan thos kyi theg par sngo bar byed do ... (228a-27..34)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:228a-27",
+     "shows": "'sems zhum pas ni nyan thos kyi theg par sngo bar byed do' = līnacittatayā śrāvakayāne pariṇāmayati (no la sogs pa = no -ādi)"
+    }
+   ],
+   "quotation": "",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'kausīdyam ... buddha' is preserved on e027_1 l2; only the lost right end of line 1 (~30) and 'bodhisattvadha' are reconstructed.",
+   "rationale": "Same text as F0308/F0309 seen from the other fragment: śrāvakādiyāne -> śrāvakayāne (Tibetan has no la sogs pa); the rest is on the leaf or kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_T06_D4032:228a-27",
+     "shows": "nyan thos kyi theg par = śrāvakayāne"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The Tibetan has 'nyan thos kyi theg par' without 'la sogs pa', which supports śrāvakayāne over Yamaguchi's śrāvakādiyāne.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4032:228a-27",
+      "outcome": "ok_as_is",
+      "note": "The Tibetan segment reads exactly 'sems zhum pas ni nyan thos kyi theg par sngo bar byed do/'. 'śrāvakayāne' is the Sanskrit equivalent. False alarm."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0315",
+   "reconstruction": "udgalasyāviparītāvagame vacane ca śīlasamādhiprajñādiguṇe cāsaṃpratyayaḥ | anadhimuktir dharme gambhīrodāranayapratipādake buddhavacanatvenāviparītārthena vāsaṃpratyayaḥ | yathārutav",
+   "aksaras": 72,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "ma nor bar khong du chud cing 'chad pa dang ... yon tan la yid mi ches pa'o/ chos la mi mos pa ni ... yid mi ches pa'o/ don la sgra bzhin du spyod pa ni (228b-0..5)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:372",
+     "shows": "anadhimuktir dharme"
+    },
+    {
+     "seg": "SA_T02_Samantabhadra_Sāramañjarī:1125",
+     "shows": "yathārutavicāraṇā cārthe"
+    }
+   ],
+   "quotation": "MAVBh anadhimuktir dharme / yathārutavicāraṇārthe",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'dharme gambhīra... vāsaṃpratyayaḥ | yathāru' is preserved on e027_1 l3 (read on the image: 'pratipādake buddha-', 'vā'); reconstructed only the lost right end of line 2 and 'ta'. START: 'udgalasyāviparītāvagame' is Yamaguchi's 'udgalasya' in sandhi with my changed next word (a-viparīta).",
+   "rationale": "See F0309 and F0310: aviparītāvagame vacane ca for Yamaguchi's bhrāntyāvagamo vacanaṃ ca (Tibetan ma nor bar), and the bhāṣya pratīka yathārutavicāraṇā for his yathāśabdaṃ vicāraṇā. The middle follows the leaf (pratipādake without Yamaguchi's added na; vā). END: 'yathārutav' replaces Yamaguchi's 'yathāśabdaṃ v' on purpose (bhāṣya pratīka); it still joins the preserved 'icāraṇā'."
+  },
+  {
+   "id": "F0316",
+   "reconstruction": "ādayati na tv ābhiprāyikārthatattvam avagacchati | tasmād anutpannādyarthe 'nadhimuktiḥ | kim atrāvaraṇam | vicikitsā prajñāsamādhivipakṣabhūtam ajñānam ābhiprāyikārthavicāraṇavipakṣa",
+   "aksaras": 66,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "dgongs pa'i don gyi de kho na khong du mi chud pa ste/ de'i phyir ma skyes pa la sogs pa'i don la mi mos so/ 'di la sgrib pa gang zhe na/ the tshom dang ... (228b-5..10)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:228b-8",
+     "shows": "ma skyes pa la sogs pa'i don la: locative anutpannādyarthe"
+    }
+   ],
+   "quotation": "",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'kim atrāvaraṇam ... ābhiprāyikārtha | vicāra' is preserved on e027_1 l4; reconstructed the lost right end of line 3 (~30) and 'ṇavipakṣa'.",
+   "rationale": "Only change: 'anutpannādyartha anadhimuktiḥ' -> 'anutpannādyarthe 'nadhimuktiḥ' (sandhi; Tibetan don la). The leaf line 4 starts with 'kim', so 'anadhimuktiḥ |' stood entire at the end of line 3."
+  },
+  {
+   "id": "F0317",
+   "reconstruction": "thitikārtham anyānugrahārthaṃ vā dharmaṃ deśayati | saddharme 'gauravam acitrīkāraḥ | tenānyasantānāprāpaṇāc cirasthitikaṃ saddharmaṃ na karoti | lābhasatkārapūjāyāṃ gauravaṃ citrīkār",
+   "aksaras": 64,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "dam pa'i chos gnas par bya ba'i phyir ram/ gzhan rjes su gzung ba'i phyir chos ston par byed pa'o/ dam pa'i chos la ched cher mi 'dzin pa ni gces su mi 'dzin pa ste (228b-15..17)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:374",
+     "shows": "saddharme 'gauravaṃ"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:375",
+     "shows": "lābhasatkārapūjāyāṃ gauravaṃ"
+    }
+   ],
+   "quotation": "MAVBh saddharme 'gauravaṃ / lābhasatkārapūjāyāṃ gauravaṃ",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'tenānya... pūjāyāṃ gau|ravaṃ' preserved on e027_1 l5; reconstructed the lost right end of line 4 (~25) and 'citrīkāraḥ'.",
+   "rationale": "Bhāṣya order 'saddharme 'gauravam' for Yamaguchi's 'agauravaṃ saddharme' (see F0311); otherwise kept."
+  },
+  {
+   "id": "F0318",
+   "reconstruction": "īty āśaṅkā | tasmāl lābhādyantarāyo bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārādhyavasāne 'py avidyamāne sattveṣv akāruṇyaṃ ceti sattveṣu karuṇābhāvān na deśayati | na hy akāruṇikaḥ sattvaduḥkhenāpakriyate | kim atrāvaraṇa",
+   "aksaras": 83,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "dogs te/ de'i phyir rnyed pa la sogs pa'i bar chad du 'gyur bas 'jigs nas chos mi 'chad pa'o ... (228b-22..27)",
+   "attestations": [
+    {
+     "seg": "BO_K01_D0001:244b-33<>SA_K01_vinv04_u:233",
+     "shows": "bar chad = antarāya"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:375",
+     "shows": "satveṣv akāruṇyaṃ ca"
+    }
+   ],
+   "quotation": "MAVBh sattveṣv akāruṇyaṃ ca",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'ne sattveṣv ... sattvaduḥkhenā' preserved on e027_1 l6; reconstructed the lost right end of line 5 (~38) and 'pakriyate | kim atrāvaraṇa'.",
+   "rationale": "As F0312 (antarāya, āśaṅkā). The leaf has 'karuṇābhāvān na deśayati' without Yamaguchi's bracketed 'dharmaṃ' (see readings)."
+  },
+  {
+   "id": "F0319",
+   "reconstruction": "a trīṇi | cittasarvākāravaśitvaprāpter buddhatvaṃ vaśitvam | tasya trīṇy āvaraṇāni punar na jñāyanta ity ata āha | yair vibhutvaṃ na labhata iti | cittavaśitvapratibaddhatvād vibhutvasya yair vibhutvaṃ na",
+   "aksaras": 66,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "dbang ni sems kyi dbang rnam pa thams cad thob pas sangs rgyas nyid dbang ngo ... dbang byed pa ni sems kyi dbang la rag lus pa'i phyir/ gang dag gis dbang byed pa mi 'thob pa de nyid dbang gis sgrib pa'o (228b-31..229a-3)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4027:7b-15<>SA_T06_vmvkbh_u:376",
+     "shows": "bhāṣya: dbang gi sgrib pa gsum ni/ gang dag gis dbang byed pa mi 'thob pa = vaśitvasya trīṇi yair vibhutvaṃ na labhate (dbang byed pa = vibhutva, dbang = vaśitva)"
+    },
+    {
+     "seg": "BO_T06_D4032:228b-31",
+     "shows": "dbang ni sems kyi dbang rnam pa thams cad thob pas sangs rgyas nyid dbang ngo"
+    },
+    {
+     "seg": "BO_T06_D4032:229a-1",
+     "shows": "pratīka gang dag gis dbang byed pa mi 'thob pa ste (= bhāṣya yair vibhutvaṃ na labhate)"
+    },
+    {
+     "seg": "BO_T06_D4032:229a-2",
+     "shows": "dbang byed pa ni sems kyi dbang la rag lus pa'i phyir = cittavaśitvapratibaddhatvād vibhutvasya"
+    },
+    {
+     "seg": "BO_T06_D4032:229a-3",
+     "shows": "gang dag gis dbang byed pa mi 'thob pa de nyid dbang gis sgrib pa'o = yair vibhutvaṃ na labhate tāny eva vaśitvasyāvaraṇāni"
+    }
+   ],
+   "quotation": "MAVBh vaśitvasya trīṇi yair vibhutvaṃ na labhate",
+   "size": "The dossier's size is not usable here: the image shows the left margin of MAVT_e027_1 intact (folio numeral 23 in the margin at line 4) and MAVT_e028_1 is the right-hand fragment of the same leaf (folio 23b), so each physical line = e027_1 line + a short gap + e028_1 line + a lost right end. 'ni punar ... iti | cittavaśi' preserved on e027_1 l7 (the line ends at x~1000, the fragment broken below the hole); e028_1 l7 begins 'labhate tāny eva' (image: pṛṣṭhamātrā te, the OCR 'na bhavati' is wrong). Reconstructed: lost right end of line 6 (~25) and 'tvapratibaddhatvād vibhutvasya yair vibhutvaṃ na' (~16).",
+   "rationale": "Tibetan distinguishes dbang byed pa (vibhutva, the word of the bhāṣya quote) from dbang (vaśitva): 'dbang byed pa ni sems kyi dbang la rag lus pa'i phyir / gang dag gis dbang byed pa mi 'thob pa' = 'cittavaśitvapratibaddhatvād vibhutvasya yair vibhutvaṃ na labhate'; Yamaguchi's 'vaśitvasya yair vaśitvaṃ' blurs this and his '-pratibaddhād' lacks the abstract suffix rendered by 'phyir'. Pratīka 'vaśitvasya trīṇi' as in F0313.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_vmvkbh_u:376",
+     "shows": "yair vibhutvaṃ na labhate: dbang byed pa = vibhutva, dbang = vaśitva"
+    },
+    {
+     "seg": "BO_T06_D4032:229a-1",
+     "shows": "gang dag gis dbang byed pa mi 'thob pa = yair vibhutvaṃ na labhate"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The Tibetan clearly separates dbang byed pa (vibhutva) from dbang (vaśitva), and the bhāṣya pair confirms it. The pratīka 'vaśitvasya trīṇi' matches the bhāṣya Sanskrit, even though the Tibetan adds sgrib pa.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4032:229a-1",
+      "outcome": "wording_corrected",
+      "note": "This is a Tibetan segment, so the Sanskrit 'yair' cannot be in it. The 'shows' now quotes the Tibetan. The Sanskrit equation comes from the bhāṣya pair BO_T06_D4027:7b-15<>SA_T06_vmvkbh_u:376, added. Also added 228b-31, 229a-2 and 229a-3."
+     },
+     {
+      "seg_old": "SA_T06_vmvkbh_u:376",
+      "outcome": "wording_corrected",
+      "note": "Now cited as the bhāṣya pair with its Tibetan."
+     }
+    ]
+   }
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e027_1_l3",
+   "yamaguchi": "gambhīrodāranayapratipādakena buddhavacanatvena",
+   "ms": "image: 'gambhīrodāranayapratipādake buddhavacanatvena' (no -na; Yamaguchi himself marks [na] as his addition)",
+   "proposed": "gambhīrodāranayapratipādake buddhavacanatvena",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "sangs rgyas kyi gsung rab la tshul zab cing rgya che ba khong du chud par byed pa (228b-3)",
+   "rationale": "'pratipādake' agrees with 'dharme' (the Dharma that teaches the deep and vast method); the added 'na' is unnecessary."
+  },
+  {
+   "line": "MAVT_e027_1_l3",
+   "yamaguchi": "cāsaṃpratya",
+   "ms": "image: 'vā 'saṃpratya(yaḥ)', both OCR 'vā'",
+   "proposed": "vāsaṃpratyayaḥ",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "possible",
+   "tibetan": "don ma log pa'o zhes yid mi ches pa'o (228b-3)",
+   "rationale": "The leaf has vā; distrust either as to its being the Buddha's word or as to its unperverted meaning gives good sense, so the manuscript is kept against Yamaguchi's ca."
+  },
+  {
+   "line": "MAVT_e027_1_l6",
+   "yamaguchi": "karuṇā'bhāvān na dharmaṃ deśayati",
+   "ms": "image and both OCR: 'karuṇābhāvān na deśayati' (Yamaguchi brackets [dharmaṃ] as his addition)",
+   "proposed": "karuṇābhāvān na deśayati",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "snying rje med pas chos mi 'chad de (228b-25)",
+   "rationale": "The object dharmaṃ is clear from the context (dharmaṃ na deśayati just before); Tibetan chos is supplied by the translator. Keep the leaf."
+  },
+  {
+   "line": "MAVT_e028_1_l4",
+   "yamaguchi": "amātsaryasya trīṇīti",
+   "ms": "image and both OCR: 'amātsaryasya trīṇi |'",
+   "proposed": "amātsaryasya trīṇi",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "ser sna med pa'i sgrib pa gsum ni zhes bya ba la (228b-14)",
+   "rationale": "The leaf has no iti, like 'atrāsasya trīṇi |' on e027_1 l2."
+  },
+  {
+   "line": "MAVT_e027_1_l4",
+   "yamaguchi": "tiḥ | kim atrāvaraṇam",
+   "ms": "image: the line begins 'kim atrāvaraṇam' directly at the left margin (folio numeral 23 beside it)",
+   "proposed": "kim atrāvaraṇam",
+   "basis": "manuscript",
+   "type": "word division",
+   "confidence": "probable",
+   "tibetan": "",
+   "rationale": "Yamaguchi's line-initial 'tiḥ |' is not on this line; the whole 'anadhimuktiḥ |' stood at the lost end of the previous line. Text unchanged, only the line division."
+  }
+ ],
+ "notes": "MAVT_e027_1 and MAVT_e028_1 are the left and right fragments of one leaf (folio 23b): e027_1 lines start at the intact left margin (numeral 23 at line 4; no left lacuna at all), each continues on the same line of e028_1 after a gap of a few akṣaras, and the right end of each line beyond e028_1 is lost (burnt). The dossier's lacunae of one fragment therefore contain the preserved text of the other; I give that text as read, and the image-size estimates (based on a margin at x=-2783/-3180) do not apply. e027_1 lines 3-6 continue past the string hole (l3 'yathāru', l4 'vicāra', l5 'ravaṃ', l6 'ṇi(kaḥ) sattvaduḥkhenā'); OCR missed or garbled these ('samāpta', 'grā nitīra', '26'). Line 7 of e027_1 ends at 'cittavaśi'. Line 3 of e027_1 may begin with the ligature 'rmme' ('dha' at the end of line 2). e028_1 l1 right end under the burn is illegible after 'bhogasaktyā ca'."
+}

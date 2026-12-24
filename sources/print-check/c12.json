@@ -1,0 +1,180 @@
+{
+ "batch": "c12",
+ "items": [
+  {
+   "id": "P0301",
+   "print": "nivaraṇāni",
+   "base_words": "nīvaraṇāni",
+   "verdict": "base_wrong",
+   "note": "short i printed"
+  },
+  {
+   "id": "P0302",
+   "print": "paṃcanivaraṇaprahāṇapratibaddhatā",
+   "base_words": "paṃcanīvaraṇaprahāṇapratibaddhatā",
+   "verdict": "base_wrong",
+   "note": "short i printed; anusvara ṃc as printed"
+  },
+  {
+   "id": "P0303",
+   "print": "evābhisaṃbuddho",
+   "base_words": "evābhisambuddho",
+   "verdict": "base_wrong",
+   "note": "anusvara printed"
+  },
+  {
+   "id": "P0304",
+   "print": "cāsaṃbhavād",
+   "base_words": "cāsaṃbhavād",
+   "verdict": "base_ok",
+   "note": "italic, anusvara printed"
+  },
+  {
+   "id": "P0305",
+   "print": "dṛṣṭisaṃpanno",
+   "base_words": "dṛṣṭisampanno",
+   "verdict": "base_wrong",
+   "note": "anusvara printed"
+  },
+  {
+   "id": "P0306",
+   "print": "aniṣṭādipāratantryānugatam",
+   "base_words": "aniṣṭādipāratantryānugataṃ",
+   "verdict": "base_wrong",
+   "note": "italic, final m printed"
+  },
+  {
+   "id": "P0307",
+   "print": "Indriyārthaḥ",
+   "base_words": "Indriyārthaḥ",
+   "verdict": "base_ok",
+   "note": "section heading '[(f) Indriyārthaḥ]'; OCR 'f' is the section letter"
+  },
+  {
+   "id": "P0308",
+   "print": "kārikānukūlārtham",
+   "base_words": "kārikāmukūlārtham",
+   "verdict": "base_wrong",
+   "note": "italic, n printed"
+  },
+  {
+   "id": "P0309",
+   "print": "itīndriyam",
+   "base_words": "itindriyam",
+   "verdict": "base_wrong",
+   "note": "italic, macron on second i visible"
+  },
+  {
+   "id": "P0310",
+   "print": "nīlarūpam pitarūpādivijñānasyālambanam",
+   "base_words": "nīlarūpam pītarūpādivijñānasyālambanam",
+   "verdict": "base_wrong",
+   "note": "print has short i in pita (misprint for pīta); final m of nīlarūpam as printed"
+  },
+  {
+   "id": "P0311",
+   "print": "pūrvapūrvakṣaṇasarūpeṣv",
+   "base_words": "pūrvapūrvakṣaṇasarūpeṣu",
+   "verdict": "base_wrong",
+   "note": "italic, sandhi v printed"
+  },
+  {
+   "id": "P0312",
+   "print": "sthitisaṃbhāvād",
+   "base_words": "sthitisambhāvād",
+   "verdict": "base_wrong",
+   "note": "anusvara printed (sthitisaṃbhā-vād across line)"
+  },
+  {
+   "id": "P0313",
+   "print": "kulasaṃdhāne",
+   "base_words": "kulasandhāne",
+   "verdict": "base_wrong",
+   "note": "italic, anusvara printed"
+  },
+  {
+   "id": "P0314",
+   "print": "kulasaṃdhānam",
+   "base_words": "kulasandhānam",
+   "verdict": "base_wrong",
+   "note": "anusvara printed"
+  },
+  {
+   "id": "P0315",
+   "print": "tatsambhārabhāvaś",
+   "base_words": "tatsambhārabhāvaś",
+   "verdict": "base_ok",
+   "note": "m printed"
+  },
+  {
+   "id": "P0316",
+   "print": "saṃbhavam",
+   "base_words": "saṃbhavaṃ",
+   "verdict": "base_wrong",
+   "note": "final m printed"
+  },
+  {
+   "id": "P0317",
+   "print": "ucyaṃte",
+   "base_words": "ucyante",
+   "verdict": "base_wrong",
+   "note": "anusvara printed"
+  },
+  {
+   "id": "P0318",
+   "print": "daśendriyāni",
+   "base_words": "daśendriyāni",
+   "verdict": "base_ok",
+   "note": "italic, no underdot on n visible"
+  },
+  {
+   "id": "P0319",
+   "print": "nirvedhabhāgīyapṛṣṭhenottaravimokṣaspṛhāsaṃgṛhītaṃ",
+   "base_words": "nirvedhabhāgīyapṛṣṭhenottāravimokṣaspṛhāsaṃgṛhītaṃ",
+   "verdict": "base_wrong",
+   "note": "only a dot-like speck over the a, no macron"
+  },
+  {
+   "id": "P0320",
+   "print": "anājñātaṃ, evājñātuṃ",
+   "base_words": "anājñātaṃ, evājñātuṃ",
+   "verdict": "base_ok",
+   "note": "pencil strike through 'ev' and pencil note below; printed text unchanged"
+  },
+  {
+   "id": "P0321",
+   "print": "phalasya hetoś cānupayogārthenānāgato",
+   "base_words": "phalahetvanupayogārthenānāgato",
+   "verdict": "base_wrong",
+   "note": "italic; base has a different wording here (also print 'vartamānaḥ' where base has 'pratyutpannaḥ', outside this stretch)"
+  },
+  {
+   "id": "P0322",
+   "print": "vitaraḥ",
+   "base_words": "vistaraḥ",
+   "verdict": "base_wrong",
+   "note": "misprint in the print (vitaraḥ for vistaraḥ)"
+  },
+  {
+   "id": "P0323",
+   "print": "svayaṃ",
+   "base_words": "svayaṃ",
+   "verdict": "base_ok",
+   "note": "anusvara printed"
+  },
+  {
+   "id": "P0324",
+   "print": "mahāyānam",
+   "base_words": "mahāyānaṃ",
+   "verdict": "base_wrong",
+   "note": "italic, final m printed"
+  },
+  {
+   "id": "P0325",
+   "print": "saṃgṛhītaṃ",
+   "base_words": "bsaṃgṛhītaṃ",
+   "verdict": "base_wrong",
+   "note": "'b' (and '104,') are remnants of the folio marker [Tib. 104, b]; printed word is saṃgṛhītaṃ"
+  }
+ ]
+}

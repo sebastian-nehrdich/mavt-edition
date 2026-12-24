@@ -1,145 +1,187 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAVT ch. 4 — Sthiramati's Madhyāntavibhāgaṭīkā, re-edition</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madhyāntavibhāgaṭīkā: a working edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Serif+Tibetan&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg:#fdfdfb; --fg:#1c1c1c; --muted:#6b6b6b; --rule:#d8d3c8;
-  --accent:#6c4a1d; --recon-bg:#f0e7d9; --proposed-bg:#e1ecdb;
-  --warn-bg:#fde6e1; --link:#1d4f8e; --card-bg:#fff;
-}
-* { box-sizing:border-box; }
-html { font-size:16px; }
-body { font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif; background:var(--bg); color:var(--fg); margin:0; line-height:1.55; }
-header { background:linear-gradient(135deg,#3a2a18 0%,#6c4a1d 100%); color:#fdfdfb; padding:2.5rem 1.5rem 2rem; text-align:center; }
-header h1 { font-size:2.0rem; margin:0 0 0.4rem; font-weight:normal; letter-spacing:0.02em; }
-header h1 em { font-style:italic; color:#f3e9d8; }
-header .subtitle { font-size:1.05rem; color:#e8d8b8; margin:0; }
-header .meta-line { font-size:0.85rem; color:#c8b888; margin-top:0.8rem; letter-spacing:0.05em; }
-main { max-width:1080px; margin:0 auto; padding:2rem 1.5rem 4rem; }
-section.intro { background:#f4f0e6; border-left:3px solid var(--accent); padding:1.2rem 1.5rem; margin:1.5rem 0 2rem; font-size:0.98rem; }
-section.intro p { margin:0.6rem 0; }
-h2 { font-size:1.35rem; margin-top:2.6rem; padding-bottom:0.3rem; border-bottom:1px solid var(--rule); color:var(--accent); }
-h3 { font-size:1.05rem; margin-top:1.6rem; color:var(--accent); }
-.chapter-card { background:var(--card-bg); border:1px solid var(--rule); border-radius:4px; padding:1.2rem 1.5rem; margin:1rem 0; }
-.chapter-card h3 { margin-top:0; }
-.chapter-card .summary { color:#555; font-size:0.93rem; margin:0.4rem 0 1rem; }
-table.pages { width:100%; border-collapse:collapse; font-size:0.93rem; margin-top:0.5rem; }
-table.pages th { text-align:left; padding:0.4rem 0.7rem; background:#efeae0; border-bottom:1px solid #c8c0a8; font-weight:600; }
-table.pages td { padding:0.45rem 0.7rem; border-bottom:1px solid #ece7da; vertical-align:middle; }
-table.pages tr:hover { background:#fbf8ef; }
-table.pages td.headline { color:#555; font-size:0.88rem; font-style:italic; }
-.action { display:inline-block; padding:0.2rem 0.6rem; border-radius:3px; font-size:0.84rem; text-decoration:none; margin-right:0.35rem; border:1px solid transparent; transition:background 0.12s; }
-.action.edition { background:#f4ebe0; color:#6a3f10; border-color:#d8b888; }
-.action.edition:hover { background:#e8d8b8; }
-.action.image { background:#f6f1ef; color:#6a3030; border-color:#d0a8a8; }
-.action.image:hover { background:#e8c8c8; }
-.legend { font-size:0.82rem; color:var(--muted); margin:0.5rem 0 1.2rem; }
-.legend code { background:#efeae0; padding:0 0.3rem; border-radius:2px; }
-.status { display:inline-block; font-size:0.7rem; font-weight:700; letter-spacing:0.06em; padding:0.1rem 0.4rem; border-radius:2px; margin-left:0.3rem; }
-.status.verified { background:#cfe5c7; color:#244a18; }
-.status.proposed { background:#e9d9b3; color:#6b4a10; }
-.about { background:#f5f0e8; border-left:3px solid #6b4a2a; padding:0.9rem 1.2rem; margin:1.5rem 0; font-size:0.92rem; }
-footer { text-align:center; color:var(--muted); font-size:0.85rem; padding:1.5rem; border-top:1px solid var(--rule); margin-top:3rem; }
-a { color:var(--link); text-decoration:none; border-bottom:1px solid transparent; }
-a:hover { border-bottom-color:#c8d3e3; }
-.repo-link { display:inline-block; margin-top:0.6rem; padding:0.3rem 0.8rem; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.3); border-radius:3px; color:#fdfdfb; font-size:0.85rem; }
-.repo-link:hover { background:rgba(255,255,255,0.22); border-bottom-color:transparent; }
-</style>
-</head>
-<body>
+:root{color-scheme:light;--bg:#fff;--ink:#1a1a1a;--mute:#6b6b6b;--line:#e6e6e6;--card:#fff;--acc:#972e3a;--acc-d:#75232d;--soft:#fff;--light:#faf4f3;
+--em:#3d6b4f;--emb:transparent;--emb2:transparent;--sup:#44587f;--pri:#6e5a8a;--prib:transparent;--del:#8a3b30;--sel:#f6efe9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.skt,.text,.lem{font-family:"Noto Serif","Noto Serif Devanagari",Georgia,serif}
+.zh{font-family:"Noto Serif SC","Noto Serif",serif}
+.appbar{background:#fff;height:64px;display:flex;align-items:center;gap:14px;padding:8px max(4vw,16px);box-shadow:0 1px 3px -1px rgb(0 0 0/.1),0 1px 2px -2px rgb(0 0 0/.1)}
+.appbar img{width:149px;height:auto;display:block}
+.appbar span{font-size:1.175rem;font-weight:500;padding-left:14px;border-left:1px solid var(--line);white-space:nowrap}
+@media(max-width:600px){.appbar img{width:120px}.appbar span{font-size:1rem}}
+a{color:var(--acc)}
+header.top{padding:28px max(4vw,16px) 8px;max-width:1500px;margin:0 auto}
+.foot{max-width:1500px;margin:24px auto 0;padding:32px max(4vw,16px) 40px;display:flex;gap:18px;align-items:flex-start;border-top:1px solid var(--line);color:#424242;font-size:.9rem}
+.foot p{margin:0;max-width:760px}
+h1{font:500 clamp(26px,3.4vw,36px)/1.2 "Noto Sans",system-ui,sans-serif;margin:0 0 10px}
+.lede{max-width:78ch;margin:0 0 6px}
+.mute{color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1500px;margin:0 auto;padding:8px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{min-width:44px;min-height:40px;padding:4px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:600 15px "Noto Sans",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tabs button{border-radius:20px}.tabs button:hover{background:var(--light)}
+.tog{display:flex;gap:10px;flex-wrap:wrap;font-size:14px}
+.tog label{display:flex;align-items:center;gap:5px;min-height:40px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--acc)}
+.bar input[type=number]{width:6.5em;font:15px "Noto Sans";padding:7px 8px;min-height:40px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.bar a.dl{margin-left:auto;font-size:14px;color:var(--acc);font-weight:600}
+.bar a.dl+a.dl{margin-left:14px}
+main{max-width:1500px;margin:0 auto;padding:0 max(4vw,16px) 80px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.bar{position:static}.text{font-size:17px}.page{grid-template-columns:2.4em minmax(0,1fr);gap:0 8px}}
+.chead{margin:26px 0 4px}
+.chead h2{font:500 clamp(22px,2.4vw,28px)/1.2 "Noto Sans",sans-serif;margin:0}
+.chead p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.page{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:0 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pno{font:600 13px "Noto Sans";color:var(--mute);padding-top:4px;text-align:right}
+.text{font-size:18px;line-height:1.75;overflow-wrap:anywhere;max-width:72ch}
+.e{color:var(--em);background:var(--emb2);border-bottom:2px solid var(--em);cursor:pointer;border-radius:2px;padding:0 1px}
+.e.c3{background:var(--emb)}
+.e.c1{border-bottom-style:dashed;background:none}
+.e.pr{color:var(--pri);background:var(--prib);border-bottom-color:var(--pri)}
+.e.pr.on{box-shadow:0 0 0 2px var(--pri)}
+.pn{border-bottom:2px dotted var(--pri);cursor:pointer}
+.app .lemp{color:var(--pri);font-weight:600}
+.cred{font-size:13.5px;margin:8px 0;padding:8px 10px;background:var(--prib);border-radius:8px}
+.cred b{color:var(--pri)}.cred .q{display:block;color:var(--mute);font-size:12.8px;margin-top:2px}
+.e:hover,.e:focus-visible{background:var(--sel);outline:none}
+.e.on{background:var(--sel);box-shadow:0 0 0 2px var(--em)}
+.t{border-bottom:1px dotted var(--mute);cursor:pointer}
+.t:hover{background:var(--card)}
+.text p{margin:0 0 .7em}.text p:empty{display:none}
+.text p.vs{font-weight:600;margin:.5em 0 .8em 1.6em;line-height:1.6}
+.j{border-bottom:2px solid var(--sup);cursor:pointer;border-radius:2px;padding:0 1px}
+.j.ag{background:light-dark(#e8edf9,#1b2340)}
+.j:hover,.j:focus-visible{background:var(--sel);outline:none}.j.on{background:var(--sel);box-shadow:0 0 0 2px var(--sup)}
+.app .lemj{color:var(--sup);font-weight:600}
+.syn .text{max-width:none}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:0 18px;padding:6px 0;border-top:1px dashed var(--line)}
+.row:first-child{border-top:none}
+.row.nb{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nz{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nb.nz{grid-template-columns:minmax(0,1fr)}
+.row .bo,.row .zc{font-size:15px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
+.row .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif}
+.row .zc{font-family:"Noto Serif SC","Noto Serif",serif}
+.row .w{display:block;font:600 11px "Noto Sans";color:var(--mute);margin-top:2px}
+.row .w:first-child{margin-top:0}
+@media(max-width:1000px){.row,.row.nb,.row.nz{grid-template-columns:minmax(0,1fr)}.row .bo,.row .zc{padding-left:10px;border-left:3px solid var(--line)}}
+details.princ{max-width:78ch;margin:8px 0 0;font-size:14.5px}
+details.princ summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
+details.princ li{margin:4px 0}
+.ipb{font:600 11.5px "Noto Sans";color:var(--mute);vertical-align:super}
+.app{grid-column:2;margin-top:10px;font-size:13.8px;line-height:1.5;color:var(--ink);border-top:1px solid var(--line);padding-top:8px;max-width:80ch}
+.app span.ent{cursor:pointer}
+.app span.ent:hover .lem{text-decoration:underline}
+.app b.n{font:600 11.5px "Noto Sans";color:var(--mute);margin-right:2px}
+.app .lem{color:var(--em);font-weight:600}
+.app .rdg{font-style:italic}
+.app .sig{font-size:12.5px;color:var(--mute)}
+aside.panel{position:sticky;top:64px;border-radius:12px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+@media(max-width:1000px){aside.panel{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:62vh;margin:0;border-radius:14px 14px 0 0;z-index:20;box-shadow:0 -8px 30px rgba(0,0,0,.25);display:none}aside.panel.open{display:block}}
+.panel h3{font:600 13px "Noto Sans";color:var(--acc);margin:0 0 6px;text-transform:none}
+.panel .lemma{font:600 19px/1.4 "Noto Serif",serif;color:var(--em);overflow-wrap:anywhere}
+.panel .prr{font:17px/1.4 "Noto Serif",serif;overflow-wrap:anywhere;margin-top:4px}
+.panel .prr del{color:var(--del)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--line);color:var(--ink)}
+.tag.c-certain{background:var(--em);color:var(--bg)}
+.tag.c-probable{background:var(--emb);color:var(--em)}
+.crop{margin:10px 0 4px}
+.crop .img{width:100%;background-repeat:no-repeat;border-radius:4px;border:1px solid var(--line);filter:light-dark(none,invert(.9) sepia(.2))}
+.crop{cursor:zoom-in}.crop.zoom{cursor:zoom-out;overflow-x:auto}.crop.zoom .img{width:var(--nw);max-width:none}
+.crop figcaption{font-size:12.5px;color:var(--mute)}
+.wit{display:grid;grid-template-columns:5em minmax(0,1fr);gap:6px 10px;font-size:14px;margin:12px 0}
+.wit dt{font-weight:600;color:var(--acc);font-size:13px;padding-top:2px}
+.wit dd{margin:0;overflow-wrap:anywhere}
+.wit .rd{font-family:"Noto Serif","Noto Serif Devanagari",serif;display:block}
+.wit .nt{color:var(--mute);font-size:13.2px}
+.why{font-size:14.5px;border-top:1px solid var(--line);padding-top:8px}
+.close{float:right;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;font-size:15px}
+@media(min-width:1001px){.close{display:none}}
+.empty{color:var(--mute);font-size:14.5px}
+.help{font-size:14px;color:var(--mute);max-width:78ch;margin:4px 0 0}
+.legend{display:inline-flex;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-top:6px}
+.unpl{margin-top:30px;font-size:14.5px}
+.unpl summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+:focus-visible{outline:2px solid var(--sup);outline-offset:2px}
 
-<header>
-<h1>Sthiramati, <em>Madhyāntavibhāgaṭīkā</em> — chapter 4</h1>
-<p class="subtitle"><em>Pratipakṣa-bhāvanā-pariccheda</em>: a machine-driven, sentence-by-sentence re-edition of Yamaguchi 1934</p>
-<p class="meta-line">YAMAGUCHI pp. 166–170 — work in progress</p>
-<a class="repo-link" href="https://github.com/sebastian-nehrdich/mavt-edition">View on GitHub →</a>
-</header>
+/* understated overrides */
+body{font-size:16px}
+.e,.e.c3,.e.c2{color:var(--em);background:none;border-bottom:1px solid var(--em);padding:0;border-radius:0}
+.e.c1{border-bottom:1px dashed var(--em)}
+.e.pr{color:var(--pri);background:none;border-bottom:1px solid var(--pri)}
+.j{border-bottom:1px solid var(--sup);padding:0;border-radius:0}.j.ag{background:none;border-bottom:3px double var(--sup)}
+.pn{border-bottom:1px dotted var(--pri)}
+.e:hover,.e:focus-visible,.j:hover,.j:focus-visible,.pn:hover,.e.on,.j.on,.e.pr.on{background:var(--sel);box-shadow:none;outline:none}
+.t{border-bottom:1px dotted #aaa}
+.tabs button{background:#fff;border:1px solid var(--line);border-radius:4px;font-weight:500;min-width:40px}
+.tabs button:hover{background:var(--light)}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--acc);border-color:var(--acc);font-weight:700}
+.bar{background:#fff;backdrop-filter:none}
+aside.panel{background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.tag,.tag.c-certain,.tag.c-probable{background:none;border:1px solid var(--line);color:var(--mute);font-weight:500;border-radius:3px;padding:1px 7px}
+.cred{background:none;border-left:2px solid var(--pri);border-radius:0;padding:2px 0 2px 10px}
+.cred b{color:var(--ink);font-weight:600}
+.app{color:#333}.app .lem,.app .lemj,.app .lemp{font-weight:500}
+.panel .lemma{font-weight:500}
+.legend{gap:16px}
+.text p.vs{font-weight:600}
+.row{border-top:1px solid #f0f0f0}
+.crop .img{border-color:var(--line)}
+details.princ summary{color:var(--ink)}
+.unrev{font:13px/1.45 "Noto Sans",sans-serif;color:#7a4a00;border-left:2px solid #c98a2b;padding:4px 0 4px 10px;margin:6px 0 12px}
+.lede .rp{font-weight:600}
 
-<main>
-
-<section class="intro">
-<p>This site presents an ongoing re-edition of <strong>chapter 4 of
-Sthiramati's <em>Madhyāntavibhāgaṭīkā</em></strong> — the chapter on
-the cultivation of antidotes (<em>pratipakṣa-bhāvanā</em>: the 37
-<em>bodhipakṣya-dharmāḥ</em>, beginning with the four
-<em>smṛtyupasthāna</em>-s) — based on Susumu Yamaguchi's editio
-princeps (Nagoya, 1934) and on Sebastian Nehrdich's TEI-style
-critical edition.</p>
-<p>Every sentence is presented in three rows
-(Sanskrit / Tibetan / English) with the full philological apparatus
-inline: variants are collected by witness sigla (Ms, Na, Y, Pa, St
-for Sanskrit; D, P for Tibetan), inline Sanskrit and Tibetan
-quotations are <strong>clickable links</strong> to a search on
-<a href="https://dharmamitra.org/">DharmaMitra</a> / DharmaNexus,
-and editorial notes &amp; parallel-passage citations are tucked
-behind 📋 / 📝 expanders so the main text stays readable.</p>
-<p>For each Yamaguchi-page below, open the <strong>edition</strong>
-to read the sentence-by-sentence apparatus and proposed emendations.
-The original Yamaguchi 1934 scans are not redistributed in this
-repository.</p>
-</section>
-
-<p class="legend">
-<span class="action edition">edition</span>
-— per-page critical edition with full apparatus + Nehrdich-aligned reasoning.
-</p>
-
-<h2>Chapter 4 — <em>Pratipakṣa-bhāvanā-pariccheda</em></h2>
-
-<div class="chapter-card">
-<h3>Yamaguchi pp. 166–170</h3>
-<p class="summary">The chapter on the cultivation of the antidotes
-(<em>pratipakṣa-bhāvanā</em>): the 37 <em>bodhipakṣya-dharmāḥ</em>,
-beginning with the four <em>smṛtyupasthāna</em>-s and continuing
-into the four <em>samyak-prahāṇa</em>-s.</p>
-<table class="pages">
-<thead><tr><th>Page</th><th>PDF file p.</th><th>Status</th><th>Headline content</th><th>Open</th></tr></thead>
-<tbody>
-<tr><td>166</td><td>204</td><td><span class="status verified">10 sentences</span></td><td class="headline">Opening of ch. 4 (§§1–9.5): <em>tattvānantaram uddiṣṭatvāt</em>, 37 <em>bodhipakṣya-dharmā</em>, kārikā IV.1 cited; <em>kāya-smṛtyupasthāna</em> begins</td>
-<td><a class="action edition" href="editions/chapter-4/mavt-page-166.html">edition</a></td></tr>
-<tr><td>167</td><td>205</td><td><span class="status verified">17 sentences</span></td><td class="headline">§§9.7–22 (cross-page): <em>dauṣṭhulya</em>-gloss; the verse on rebirth as <em>anartha</em>; <em>karmaṇyatā</em> controversy + <em>ālayavijñāna</em>-seeds argument</td>
-<td><a class="action edition" href="editions/chapter-4/mavt-page-167.html">edition</a></td></tr>
-<tr><td>168</td><td>206</td><td><span class="status verified">12 sentences</span></td><td class="headline">§§23–35: <em>saṃskāra-duḥkhatā</em> as the pervasive kind of suffering; transition to <em>vedanā-smṛtyupasthāna</em></td>
-<td><a class="action edition" href="editions/chapter-4/mavt-page-168.html">edition</a></td></tr>
-<tr><td>169</td><td>207</td><td><span class="status verified">10 sentences</span></td><td class="headline">§§36–45: <em>vedanā-</em>, <em>citta-</em>, opening of <em>dharma-smṛtyupasthāna</em>; the <em>Pratītyasamutpādādivibhaṅganirdeśa</em> citation; <em>tṛṣṇā = samudayasatya</em></td>
-<td><a class="action edition" href="editions/chapter-4/mavt-page-169.html">edition</a></td></tr>
-<tr><td>170</td><td>208</td><td><span class="status verified">10 sentences</span></td><td class="headline">§§46–53.7: close of <em>dharma-smṛtyupasthāna</em>; the fourfold cultivation (impermanence/suffering/empty/no-self); transition to <em>samyak-prahāṇa</em></td>
-<td><a class="action edition" href="editions/chapter-4/mavt-page-170.html">edition</a></td></tr>
-</tbody>
-</table>
-</div>
-
-<h2>Methodology &amp; status</h2>
-<div class="chapter-card">
-<p>The editing methodology — search protocol, what counts as
-admissible evidence, lessons learned — is documented in
-<a href="mavt-reedition-workflow.md"><code>mavt-reedition-workflow.md</code></a>.
-The protocol is general and applies equally to chapter 4 and to
-other chapters that may follow.</p>
-</div>
-
-<section class="about">
-<strong>About this project.</strong> The editorial work is produced by
-an Anthropic Claude agent driving the
-<a href="https://dharmamitra.org/">DharmaMitra</a> <code>/primary/</code>
-search and <code>/cat-translate/</code> APIs over many sessions. The
-sentence-by-sentence apparatus is machine-generated and has not yet
-been reviewed by a human philologist; the original Yamaguchi text and
-the Tibetan witnesses are reproduced from public-domain / canonical
-sources. If you propose readings of your own or spot errors, please
-open an issue or pull request on
-<a href="https://github.com/sebastian-nehrdich/mavt-edition">GitHub</a>.
-</section>
-
-</main>
-
-<footer>
-Editorial work © 2026, released under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.
-Source: <a href="https://github.com/sebastian-nehrdich/mavt-edition">github.com/sebastian-nehrdich/mavt-edition</a>.
-</footer>
-
-</body>
-</html>
+.seg{padding:5px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0 18px}
+.seg.nb{grid-template-columns:minmax(0,1fr)}
+.seg .sid{font:600 11px "Noto Sans";color:var(--mute);display:block}
+.seg .tx{font-family:"Noto Serif",Georgia,serif;font-size:18px;line-height:1.75;overflow-wrap:anywhere}
+.seg .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif;font-size:15px;line-height:1.6;color:#333;overflow-wrap:anywhere}
+.seg .yg{grid-column:1/-1;font:15px/1.5 "Noto Serif",serif;color:var(--mute);margin-top:2px}
+.seg.nm .tx{color:#555}
+.sup{color:var(--em)}
+.rd{color:var(--em);border-bottom:1px solid var(--em)}
+.st{color:var(--pri);border-bottom:1px solid var(--pri)}
+sup.fn a{font:600 11px "Noto Sans";color:var(--acc);text-decoration:none;padding:0 1px;cursor:pointer}
+sup.fn a.on{background:var(--sel)}
+.panel .nt{font-size:14.5px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.panel .tag{display:inline-block;font:600 12px "Noto Sans";color:#fff;background:var(--acc);border-radius:10px;padding:1px 8px;margin-bottom:6px}
+.pmark{font:600 12px "Noto Sans";color:var(--mute);margin:14px 0 2px}
+</style></head><body>
+<div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"></div>
+<header class="top"><h1>Sthiramati, Madhyāntavibhāgaṭīkā</h1>
+<p class="lede"><span class="rp">Work in progress.</span> This edition is a pilot for a new kind of dynamic digital text that we might host on <a href="https://dharmamitra.org">dharmamitra.org</a> in the future. It was made possible by the search and database system of dharmamitra.org, its multilingual parallel data and its text search. Every entry was prepared by AI agents, from the manuscript, the Tibetan translation and the work of earlier scholars, and no editor has checked them yet. Please verify a reading against the sources before you rely on it. The text is Yamaguchi's edition (1934). <span class="sup">⟨Green text in angle brackets⟩</span> is our reconstruction of a lacuna of the manuscript, in place of Yamaguchi's supplement. <span class="rd">Green underlined text</span> is a reading where the manuscript shows Yamaguchi's text to be wrong. <span class="st">Violet</span> marks an emendation by Stanley (1988). Click a note number for the evidence. Switch on the Tibetan column to read the Tibetan translation segment by segment. <a href="sources.html">Sources</a> lists the base text and the witnesses with full references. <a href="stats.html">What this edition contributes, in numbers</a>.</p>
+<details class="princ"><summary>Editorial principles</summary><ol><li>Base text. Yamaguchi's edition (1934), as transcribed from a scan of the print. The transcription was compared with two independent OCRs of the print (Gemini Argon and the MITRA OCR model) and checked on the printed page wherever they differ from it. His page numbers are given throughout. Each segment can show Yamaguchi's printed text beside ours.</li><li>Manuscript. The palm-leaf manuscript of the National Archives, Kathmandu (no. 5-233), filmed by the Nepal-German Manuscript Preservation Project on reel A 38/10, read on the microfilm images. Two OCR models read every leaf, and the agents checked the leaf images at every place they discuss. Several leaves were filmed twice: the second exposure is cited in the note.</li><li>Lacunae. Yamaguchi prints what he supplied in italics and what he read on the leaf in upright type. The extent of each lacuna follows his italics, checked letter by letter on the printed page and on the leaf. Where the leaf shows more or less than he does, the note says so.</li><li>Reconstructions. For every lacuna the agents compared Yamaguchi's supplement with the Tibetan translation (Derge no. 4032), Vasubandhu's Bhāṣya, the kārikās and wordings attested elsewhere in the Sanskrit corpus (MITRA search), and kept his text unless the evidence pointed elsewhere. Each note gives the Tibetan, the attestations, Yamaguchi's supplement and the argument. A second round checked every junction with the surviving text and every cited attestation.</li><li>Readings. Where both OCRs of the leaf read against Yamaguchi, the agents checked the leaf image and the Tibetan. Departures are marked in the text with the evidence in the note.</li><li>Stanley. Richard Stanley's thesis (1988) emends Yamaguchi's text in his footnotes. An AI model extracted every emendation from a scan of the thesis, and a check confirmed that each change matches the wording of his note. 743 are in the text, marked violet, each with Stanley's note and Yamaguchi's printed reading. 145 notes that did not pass this check or that Stanley marks as tentative are given in the apparatus as proposals, and the text there is Yamaguchi's.</li><li>Tibetan column. Derge Tengyur no. 4032 in Esukhia's digital edition as held in the DharmaNexus corpus, linked to the Sanskrit segment by segment by automatic alignment (MITRA-parallel).</li></ol></details></header>
+<div class="bar"><div class="in"><div class="tabs"><button data-ch="1" aria-pressed="false">1</button><button data-ch="2" aria-pressed="false">2</button><button data-ch="3" aria-pressed="false">3</button><button data-ch="4" aria-pressed="false">4</button><button data-ch="5" aria-pressed="false">5</button></div>
+<div class="tog"><label><input type="checkbox" id="tbo"> Tibetan</label><label><input type="checkbox" id="tyg"> Yamaguchi's print</label></div>
+<a class="dl" href="etext/mavt-edition.txt">Plain text</a><a class="dl" href="tei/mavt-edition.tei.xml">TEI</a></div></div>
+<main><div id="txt"></div><aside class="panel" id="panel"><h3>Note</h3><p class="mute">Click a note number in the text.</p></aside></main>
+<footer class="foot"><p>Made with MITRA (DharmaMitra). Text and apparatus: work in progress, not reviewed by an editor.</p></footer>
+<script>
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LAB={lacuna:'Lacuna',reading:'Reading',stanley:'Stanley 1988',dropped:'No lacuna'};
+let D=null;
+function fmt(t){t=esc(t);
+ t=t.replace(/⟨/g,'<span class="sup">⟨').replace(/⟩/g,'⟩</span>').replace(/⟦/g,'<span class="rd">').replace(/⟧/g,'</span>').replace(/⦃/g,'<span class="st">').replace(/⦄/g,'</span>');
+ return t.replace(/\[\^(\d+)\]/g,(m,n)=>`<sup class="fn"><a data-n="${n}" href="#n${n}" id="r${n}">${n}</a></sup>`);}
+function render(){const bo=document.getElementById('tbo').checked,yg=document.getElementById('tyg').checked;let h=`<div class="chead"><h2>${D.ch}. ${esc(D.name)}</h2></div>`,lp=null;
+ for(const s of D.segs){if(s.p!==lp&&s.p!=null){h+=`<div class="pmark">Yamaguchi p. ${s.p}</div>`;lp=s.p}
+  const b=bo?`<div class="bo">${s.bo.map(x=>`<span class="sid">${esc(x.ref)}</span>${esc(x.text)}`).join(' ')}</div>`:'';
+  const y=yg&&s.y!==s.t.replace(/\[\^\d+\]|[⟨⟩⟦⟧⦃⦄]/g,'')?`<div class="yg">Yamaguchi: ${esc(s.y)}</div>`:'';
+  h+=`<div class="seg${bo?'':' nb'}${s.ms?'':' nm'}" id="${s.id}"><div><span class="sid">${s.id}${s.ms?'':' (no manuscript)'}</span><span class="tx">${fmt(s.t)}</span></div>${b}${y}</div>`;}
+ document.getElementById('txt').innerHTML=h;}
+function show(n){const a=D.notes[n];if(!a)return;document.querySelectorAll('sup.fn a.on').forEach(x=>x.classList.remove('on'));const r=document.getElementById('r'+n);if(r)r.classList.add('on');
+ const p=document.getElementById('panel');p.classList.add('open');p.innerHTML=`<h3>Note ${n}</h3><span class="tag">${LAB[a.type]||a.type}</span> <span class="mute">${esc(a.id)}</span><div class="nt">${esc(a.note)}</div><p><a href="#" onclick="document.getElementById('panel').classList.remove('open');return false">close</a></p>`;}
+async function load(ch){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ch==ch));
+ D=await (await fetch(`data/ch${ch}.json?v=202612241123`)).json();render();history.replaceState(null,'','#ch'+ch);}
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b)load(b.dataset.ch)};
+document.getElementById('tbo').onchange=render;document.getElementById('tyg').onchange=render;
+document.getElementById('txt').onclick=e=>{const a=e.target.closest('sup.fn a');if(a){e.preventDefault();show(a.dataset.n)}};
+load((location.hash.match(/ch(\d)/)||[0,1])[1]);
+</script></body></html>

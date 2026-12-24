@@ -1,0 +1,294 @@
+{
+ "chunk": "m02",
+ "lacunae": [
+  {
+   "id": "I022",
+   "replace": "vidyā saṃskārāṇāṃ pratyaya ucyate | ¶ sāmānyapratyayena samutthāne 'pi | ¶ avidyāyā hi sarvakleśasaṃprayuktatvād yathā",
+   "reconstruction": "vidyā saṃskārāṇāṃ pratyaya ucyate | ¶ sāmānyapratyayatvāt samutthāne 'pi | ¶ avidyāyā hi sarvakleśasaṃprayogitvād yathā",
+   "aksaras": 40,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bdag po tsam gyis ni ma rig pa 'du byed kyi rkyen zhes mi bya'i/ spyi'i rkyen yin pas kun nas 'byung ba na yang yin te/ 'di ltar ma rig pa ni nyon mongs pa thams cad dang mtshungs par ldan pa'i phyir/ ji ltar nyon ... (D4032 206b-29..32)",
+   "attestations": [
+    {
+     "seg": "BO_T07_D4090:252a-7 <> SA_T07_vakobhau:11083",
+     "shows": "ma rig pa rnams ni nyon mongs pa thams cad dang mtshungs par ldan pa'i phyir = avidyāyāḥ sarvakleśasaṃprayogitvāt (AKBh), the same Tibetan phrase as here"
+    },
+    {
+     "seg": "BO_T06_D4027:3a-38 <> SA_T06_vmvkbh_u:90",
+     "shows": "... rkyen yin pas = ... pratyayatvāt: 'rkyen yin pas' renders an ablative of -tva, not an instrumental"
+    }
+   ],
+   "quotation": "",
+   "size": "dossier ~42 aks.; the supplement is ~40; the OCR of the line begins '(sā)mānyena samutthānapratyayaḥ', so 'kleśasamutthānāṃ sā' (about 6 more) is probably also lost: ~46 against ~42, within the rough margin",
+   "rationale": "First clause kept (Tib bdag po tsam gyis ni ... rkyen zhes mi bya'i = na cādhipatyamātreṇaivāvidyā ... pratyaya ucyate). 'sāmānyapratyayena' -> 'sāmānyapratyayatvāt': Tib spyi'i rkyen yin pas, and 'rkyen yin pas' = pratyayatvāt in the MAVBh pair; the instrumental gives no sense ('not merely by dominance ... but because it is the common condition, also in the arising'). 'sarvakleśasaṃprayuktatvād' -> 'sarvakleśasaṃprayogitvād': the identical Tibetan sentence about avidyā renders 'avidyāyāḥ sarvakleśasaṃprayogitvāt' in AKBh 316,12. Junctions kept: '-mātreṇaivā|vidyā' and 'yathā | kleśasamutthānāṃ'."
+  },
+  {
+   "id": "I024",
+   "replace": "kṣaṇaṃ śūnyatāyāḥ sarvadharmasyādvayasvarūpatvāt … nānyathā tannānātvaṃ śakyate darśayi",
+   "reconstruction": "kṣaṇaṃ śūnyatā sarvadharmādvayasvarūpatvāt | nānyathā tannānātvaṃ śakyate darśayi",
+   "aksaras": 28,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "chos thams cad gnyis med pa'i ngo bo nyid kyi phyir stong pa nyid ni spyi'i mtshan nyid do/ gzhan du na de ni tha dad par bstan par mi nus te/ de'i phyir gzhi tha dad pas de tha dad par ston to/ gzhan du na de ni tha dad par bstan par mi nus so/ (D4032 215a-15..18)",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:1147 (internal.py OCR, MS e019_2_l3)",
+     "shows": "the leaf line after the lacuna reads 'tum ity ato vastunānātvena tannānātva(ṃ dar)śayati | pūrvaṃ tāvad bhoktā ...': the sentence 'ato vastunānātvena tannānātvaṃ darśayati' stands on the leaf AFTER 'darśayitum iti', not before 'nānyathā'"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4470 (preserved, MS e078_1_l3)",
+     "shows": "Sthiramati's idiom '... sarvadharmāṇāṃ prakṛtir iti sāmānyalakṣaṇam': emptiness/nairātmya is itself the sāmānyalakṣaṇa (nominative)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4540 (preserved)",
+     "shows": "-svarūpatvāt as Sthiramati's causal idiom ('vikalpaviṣayātikrāntasvarūpatvāt')"
+    },
+    {
+     "seg": "BO_T04_D3860:191b-22 <> SA_T04_canprasu:10108",
+     "shows": "tha dad par bstan par mi nus = na ... bhedena darśayituṃ śakyam (śak- + darśayitum confirmed)"
+    }
+   ],
+   "quotation": "",
+   "size": "dossier ~30 aks. The preceding leaf line ends 'ityevamādisāmān' (OCR), so the lost stretch is 'yalakṣaṇaṃ ... darśayi' = 2 + 28 = 30, an exact fit; with Yamaguchi's order (the 'ato ...' sentence inside) it would be ~46",
+   "rationale": "One lacuna, not two. On the leaf (crop l2/l3, OCR of e019_2_l3) the line after the break begins 'tum ity ato vastunānātvena tannānātvaṃ darśayati | pūrvaṃ tāvad bhoktā', so the edition must read: sāmānya[lakṣaṇaṃ śūnyatā sarvadharmādvayasvarūpatvāt | nānyathā tannānātvaṃ śakyate darśayi]tum ity ato vastunānātvena tannānātvaṃ darśayati | pūrvaṃ tāvad ... Yamaguchi moved the preserved 'ato ...' sentence in front of 'nānyathā' (following the second, repeated 'gzhan du na ...' of the Tibetan, 215a-18); the leaf has the order of 215a-16/17, and the size (30) confirms that only the two supplemented clauses are lost. Changes: 'śūnyatāyāḥ' -> 'śūnyatā' (Tib stong pa nyid ni spyi'i mtshan nyid do: emptiness IS the general characteristic; cf. preserved 4470); 'sarvadharmasyādvaya-' -> 'sarvadharmādvaya-' (the singular genitive has no support; Tib chos thams cad gnyis med pa'i). 'svarūpa' kept (ngo bo nyid renders svarūpa too; Sthiramati idiom). The second clause is kept as Yamaguchi has it; it joins the leaf's '-tum iti'. Junction: dossier starts after 'sāmānyala', the OCR shows only 'sāmān', the reconstruction is given from 'kṣaṇaṃ' to keep his junction."
+  },
+  {
+   "id": "I025",
+   "replace": "sarvadharmaśūnyatocyate | ¶ kīdṛśiha vibhāvaneti | ¶ jñeye jñānasyāvyavahita",
+   "reconstruction": "sarvadharmaśūnyatocyate | ¶ kīdṛśīha vibhāvaneti | ¶ jñeye jñānasyāvyavahita",
+   "aksaras": 27,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "de'i stong pa nyid ni chos thams cad stong pa nyid ces bya'o/ 'dir rnam par bsgom pa zhes bya ba ji lta bu zhe na/ shes par bya ba la shes pa bar chad med par 'jug pa ste/ (D4032 216b-26..28)",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:1208 (preserved, MS e020_2_l5)",
+     "shows": "the leaf continues '(ta/na)pravṛttiḥ | evaṃ tāvac caturdaśānām adhyātmaśūnyatādīnāṃ sarvadharmaśūnyatāparyantānāṃ ...', fixing the term sarvadharmaśūnyatā"
+    },
+    {
+     "seg": "BO_T08_D4119:36b-21 <> SA_K01_bsu058_u:1935",
+     "shows": "... ji lta bu zhe na = kīdṛśam ... (question form)"
+    },
+    {
+     "seg": "BO_K10_D0107:120a-5 <> SA_K10_bsu021_u:2497",
+     "shows": "bar chad med par 'jug pa = nairantaryāt pravṛtti-; only one pair, too weak to replace avyavahita"
+    }
+   ],
+   "quotation": "",
+   "size": "dossier ~27 aks.; supplement 27 (sarvadharmaśūnyatocyate 9, kīdṛśīha vibhāvaneti 9, jñeye jñānasyāvyavahita 9). The previous line (crop: middle line) ends in a damaged right edge after 'pratipadyate tasmā(d vi)bhā...', so 'nocyate | tasya śūnyatā' (8) stands at the broken right end of that line",
+   "rationale": "Fits the Tibetan clause by clause (de'i stong pa nyid ni chos thams cad stong pa nyid ces bya = tasya śūnyatā sarvadharmaśūnyatocyate; 'dir ... ji lta bu = kīdṛśīha; shes bya la shes pa bar chad med par 'jug pa = jñeye jñānasyāvyavahitapravṛttiḥ) and the size exactly. Kept; only the typo 'kīdṛśiha' of the dossier text is written as printed 'kīdṛśīha'. Note: the r14 OCR reads the end of the previous line as 'tasmātsūny', but on the crop the letters after 'tasmā' look like 'd vibhā', which agrees with Tib de'i phyir rnam par bsgom pa zhes bya; not part of this lacuna."
+  },
+  {
+   "id": "I026",
+   "replace": "satyadarśanāt pralīṇavicikitsāyāś cāvetya prasādalābhena ratnatrayaguṇe 'bhiśraddhatte",
+   "reconstruction": "satyadarśanāt prahīṇavicikitso 'vetyaprasādalābhena ratnatrayaguṇān abhiśraddhatte",
+   "aksaras": 31,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bden pa dang mthong ba dang the tshom spang ba'i phyir shes nas dad pa rnyed pas dkon mchog gsum gyi yon tan la mngon par yid ches kyi the tshom ma spangs pa ni ma yin no/ (D4032 224a-17)",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:1525 (preserved, MS e024_2_l5)",
+     "shows": "Sthiramati a few lines later: 'satyadarśanād ratnatraye tadguṇāvabodhād avetya prasādalābhaḥ' (satyadarśanāt + avetyaprasādalābha)"
+    },
+    {
+     "seg": "SA_T07_vakobhau:13049; SA_T06_bsa034:3017",
+     "shows": "avetyaprasādalābha(ī) as a compound"
+    },
+    {
+     "seg": "SA_K05_bsu049_u:2338",
+     "shows": "abhi-śrad-dhā with the accusative ('prajñāpāramitām ... abhiśraddadhate')"
+    },
+    {
+     "seg": "SA_T07_vakobhau:12008",
+     "shows": "prahīṇavicikitsa as bahuvrīhi"
+    }
+   ],
+   "quotation": "",
+   "size": "dossier ~30 aks.; reconstruction 30 before the 'tte', which is on the leaf (bottom line of e024_1 begins 'tte nāprahīṇavicikitsa(ḥ) ity ato vicikitsāsaṃyojanaṃ ratnatrayaparijñāne āvaraṇam')",
+   "rationale": "Leaf: the bottom line of e024_1 (crop l8/l9) starts with 'tte' and then 'nāprahīṇavicikitsa-', so Yamaguchi's 'tte' is preserved and the reconstruction ends with it as the junction. Tib: '... the tshom spang ba'i ... yid ches kyi, the tshom ma spangs pa ni ma yin no' contrasts a person who has given up doubt with one who has not ('nāprahīṇavicikitsaḥ'), so the subject of abhiśraddhatte is a nominative bahuvrīhi 'prahīṇavicikitsaḥ'; Yamaguchi's genitive 'pralīṇavicikitsāyāś ca' (and the misprint pralīṇa) has no construction. 'avetya prasāda-' written as the compound avetyaprasādalābhena (attested; Tib shes nas dad pa rnyed pas). Object: 'ratnatrayaguṇe' -> 'ratnatrayaguṇān': abhiśraddhā- takes the accusative (Aṣṭa), cf. the bhāṣya pratīka 'tadguṇānabhiśraddhānād'; Tib yon tan la marks the object. 'satyadarśanāt' kept (Sthiramati uses the same ablative in the preserved seg 1525)."
+  },
+  {
+   "id": "I027",
+   "replace": "darśanād",
+   "reconstruction": "darśanād",
+   "aksaras": 3,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "bhāṣya (vmvkbh_u:322): taddoṣādarśanāt",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 1 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has."
+  },
+  {
+   "id": "I028",
+   "replace": "īrṣyāsaṃyojanaṃ hi lābhasatkār",
+   "reconstruction": "īrṣyāsaṃyojanaṃ hi lābhasatkār",
+   "aksaras": 11,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 2 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has."
+  },
+  {
+   "id": "I029",
+   "replace": "avas",
+   "reconstruction": "avas",
+   "aksaras": 2,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 3 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has."
+  },
+  {
+   "id": "I030",
+   "replace": "tasya",
+   "reconstruction": "tasya",
+   "aksaras": 2,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 4 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has."
+  },
+  {
+   "id": "I031",
+   "replace": "sampattau dve",
+   "reconstruction": "sampattau dve",
+   "aksaras": 4,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 5 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has. 'sampattau' = saṃpattau (orthography only)."
+  },
+  {
+   "id": "I032",
+   "replace": "āṃśi",
+   "reconstruction": "āṃśi",
+   "aksaras": 2,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir rgyu smos pa/ de'i nyes pa mi mthong ba'i phyir ro zhes bya'o/ phrag dog gi kun du sbyor ba ni rnyed pa dang / bkur sti la chags pa ste/ gzhan gyi phun sum tshogs pa la zhe sdang gi char gtogs pas sems khong nas 'khrug pa'o/ (D4032 224a-20..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:322",
+     "shows": "bhāṣya: 'īrṣyāsaṃyojanaṃ lābhasatkāraparijñāne taddoṣādarśanāt' (pratīka taddoṣādarśanād iti)"
+    },
+    {
+     "seg": "BO_T06_D4049:80b-2 <> SA_T06_asabhs_u:1667",
+     "shows": "Abhidharmasamuccaya: 'īrṣyāsaṃyojanaṃ katamat / lābhasatkārādhyavasitasya parasaṃpattāv amarṣakṛtaś cetaso vyāroṣaḥ' (Tib rnyed pa dang bkur sti la lhag par chags pas pha rol gyi phun sum tshogs pa la ... sems khong nas 'khrug pa)"
+    },
+    {
+     "seg": "BO_T06_D4064:159b-21 <> SA_T06_pskvbhu:1258",
+     "shows": "Sthiramati, Pañcaskandhakavibhāṣā: '... dveṣāṃśikaś cetaso vyāroṣa īrṣyā' = zhe sdang gi char gtogs ... sems khong nas 'khrug pa"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:1524 (same passage, mātsarya)",
+     "shows": "parallel sentence in the ṭīkā: 'mātsaryaṃ pariskāreṣv adhyavasitasya rāgāṃśikaś cetasa upakaraṇeṣv āgrahaḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "The bottom line of e024_1 ends at the broken right corner with '... lābhasatkāraparijñāna āvaraṇam | atraiva kāraṇam āha | taddo(ṣā)'; the first line of e024_2 begins at the left break with '(ka/ki)ś cetaso vyāroṣaḥ sarvānarthāśrayatvāvabodho lābha...'. The whole lost stretch 'darśanād iti | īrṣyāsaṃyojanaṃ hi lābhasatkārādhyavasitasya parasaṃpattau dveṣāṃśi' is ~30 aks. (dossier ~27 for I027), shared between the broken right end of e024_1 and the lost left end of e024_2 l1",
+   "rationale": "Piece 6 of 6 of one lacuna. I027-I032 are the six ⟪ ⟫ pieces of ONE lost stretch; the unbracketed pieces between them in the dossier text ('ādhy', 'i', 'para', 'ṣ') are not on either leaf (the crops show the break after 'taddo' and the next preserved letters are '-kaś cetaso'), but they belong to the right wording. Joined, the stretch reads: taddoṣā[darśanād] iti | [īrṣyāsaṃyojanaṃ hi lābhasatkār]ādhy[avas]i[tasya] para[sampattau dve]ṣ[āṃśi]kaś cetaso vyāroṣaḥ. This is right and kept: 'taddoṣādarśanād iti' is the bhāṣya pratīka (vmvkbh_u:322; Tib de'i nyes pa mi mthong ba'i phyir ro); the definition follows the Abhidharmasamuccaya (lābhasatkārādhyavasitasya parasaṃpattau ... cetaso vyāroṣaḥ) with Sthiramati's own 'dveṣāṃśikaś' (PSkV; Tib zhe sdang gi char gtogs pas, no mi bzod pa, so no amarṣakṛta) and matches the parallel mātsarya sentence of the same passage (adhyavasitasya rāgāṃśikaś cetasaḥ). Yamaguchi's printed 'lābhasatkārarakto 'nyasaṃpatpratighāṃśi' is replaced by this wording, which the dossier text already has."
+  }
+ ],
+ "notes": "Dossier line numbers are one line too low against the leaf in I024 (lacuna at the start of e019_2 l3), I025 (start of e020_2 l5) and I026 (start of the bottom line of e024_1); I027-I032 span the broken right end of e024_1's bottom line and the left end of e024_2 l1. I024 also needs a transposition in the edition: the preserved 'ato vastunānātvena tannānātvaṃ darśayati' follows 'darśayitum iti' on the leaf."
+}

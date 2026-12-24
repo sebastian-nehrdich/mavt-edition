@@ -1,0 +1,236 @@
+{
+ "chunk": "e058_1",
+ "lacunae": [
+  {
+   "id": "L008",
+   "reconstruction": "dabhayāpagamād duḥkhamātrasyocchedān nirodhasatyaṃ śānta",
+   "aksaras": 20,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "bdag chad pa'i 'jigs pa med pas sdug bsngal ba tsam zhig gcod pa'i phyir 'gog pa'i bden pa la zhi ba nyid du (BO_T06_D4032:271b-21)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~21; mine 20; fits",
+   "rationale": "Yamaguchi's supplement matches the Tibetan item by item (ātmocchedabhaya = bdag chad pa'i 'jigs pa, duḥkhamātrasya uccheda = sdug bsngal ba tsam zhig gcod pa, śāntatvena = zhi ba nyid du) and fits the space. 'jigs pa med pas could also be °bhayābhāvād, but there is no evidence against apagama, so kept."
+  },
+  {
+   "id": "L009",
+   "reconstruction": "vyāvadānikās tu kleśopakleśapratipakṣabhūtā aśubhāmai",
+   "aksaras": 21,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "rnam par byang ba rnams ni nye ba'i gnyen por gyur pa rnams te/ mi sdug pa dang byams pa la sogs pa'o (BO_T06_D4032:272a-1, 272a-2)",
+   "attestations": [
+    {
+     "seg": "SA_K10_jnalokau:753",
+     "shows": "compound aśubhāmaitrī° attested in a list of vyavadāna factors"
+    },
+    {
+     "seg": "SA_T04_n1003u:153",
+     "shows": "aśubhāmaitrīpratītyotpāda° as pratipakṣa compound"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~18; mine 21; 3 over, at the edge of the tolerance",
+   "rationale": "The Tibetan has mi sdug pa dang byams pa, i.e. aśubhā and maitrī, the standard antidotes of rāga and dveṣa. Yamaguchi's prema has no basis in the Tibetan, so it is replaced by aśubhā. The leaf's trādayaḥ joins as aśubhāmai|trādayaḥ (maitryādayaḥ). Tibetan nye ba'i gnyen po looks like a shortened rendering of kleśopakleśapratipakṣa, so Yamaguchi's middle part is kept. The end piece changes on purpose (premamai → aśubhāmai), on the evidence of Tib mi sdug pa."
+  },
+  {
+   "id": "L010",
+   "reconstruction": "avatāro 'tra pratyekaṃ satye satyalakṣaṇāvabodhaḥ | tatra kāyasmṛtyupa",
+   "aksaras": 25,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "'jug pa ni 'dir bden pa so so la bden pa'i mtshan nyid du rtogs pa'o// de la lus dran pa nye bar gzhag pa (BO_T06_D4032:272a-5, 272a-6)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:272a-4",
+     "shows": "'de ltar chos dran pa nye bar gzhag pas lam gyi bden pa la 'jug go' (no zhes bya ba)"
+    },
+    {
+     "seg": "BO_T06_D4032:271b-22",
+     "shows": "'de ltar sems dran pa nye bar gzhag pas 'gog pa'i bden pa la 'jug ces bya'o' = SA_T06_sthmavtyg:3434 '... nirodhasatyam avataratīti'"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:3426",
+     "shows": "'evaṃ vedanāsmṛtyupasthānena samudayasatyam avatarati' (the same formula without iti)"
+    },
+    {
+     "seg": "BO_T06_D4032:272a-5",
+     "shows": "''jug pa ni 'dir bden pa so so la bden pa'i mtshan nyid du rtogs pa'o' = avatāro 'tra pratyekaṃ satye satyalakṣaṇāvabodhaḥ"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~25; mine 25 (Yamaguchi 27 with his extra īti); fits exactly",
+   "rationale": "The leaf ends line 2 with a complete avatarati|| (double daṇḍa), and the Tibetan 272a-4 has plain 'jug go without zhes bya ba, unlike 271b-22 ('jug ces bya'o = avataratīti). Yamaguchi's opening īti therefore adds a word the leaf does not have, so I drop it on purpose. Without it the rest of his supplement fits the space exactly and renders the Tibetan faithfully, so it is kept.",
+   "attestations_pre_cite": [],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The Tibetan marks iti where it is present (271b-22 'jug ces bya'o = avataratīti) but has plain ''jug go' here. The same formula occurs without iti (3426). The leaf has 'avatarati||'. Dropping 'īti' is supported, and the rest renders 272a-5 and 272a-6.",
+    "changes": []
+   }
+  },
+  {
+   "id": "L011",
+   "reconstruction": "hetuto 'pi | aśucivikārato 'pi phenapiṇḍavad asārato 'pi gati",
+   "aksaras": 24,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "mi gtsang ba gnas pa'i rgyu dang / mi gtsang bar 'gyur ba dang / dbu ba rdos pa bzhin du snying po med pa dang / 'gro ba (BO_T06_D4032:272a-6)",
+   "attestations": [
+    {
+     "seg": "BO_K05_D0010-3:92a-23<>SA_K03_psp_6-8u:2239",
+     "shows": "dbu ba rdos pa la snying po med pa = phenapiṇḍo 'sāraḥ"
+    },
+    {
+     "seg": "BO_K10_D0176:183a-16<>SA_K10_vimkn_u:377",
+     "shows": "lus ... dbu ba rdos pa lta bu = phenapiṇḍopamo ... kāyaḥ"
+    },
+    {
+     "seg": "BO_K08_D0072:197a-13<>SA_K10_bsu005_u:613",
+     "shows": "dbu ba rdos pa ltar = phenapiṇḍavat"
+    },
+    {
+     "seg": "BO_T04_D3915:38b-16 <> SA_T04_bsa047:766",
+     "shows": "gzugs la dbu ba rdos pa ltar = rūpasya phenapiṇḍavat"
+    },
+    {
+     "seg": "BO_T06_D4032:272a-6",
+     "shows": "dbu ba rdos pa bzhin du snying po med pa dang"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~27; mine 24; fits",
+   "rationale": "dbu ba rdos pa is phenapiṇḍa throughout the canon (dict: 36 counts), and the simile of the body as an essenceless lump of foam is standard (phenapiṇḍo 'sāraḥ). Yamaguchi's phenabhaṅga has no basis in the Tibetan. bzhin du is rendered with °vat, as in the Arthaviniścaya pair. The rest of his supplement (aśucisthitihetuto 'pi, aśucivikārato 'pi, gati|to 'pi) fits the Tibetan and is kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_K05_D0010-3:92a-23<>SA_K03_psp_6-8u:2239",
+     "shows": "dbu ba rdos pa la snying po med pa = phenapiṇḍo 'sāraḥ"
+    },
+    {
+     "seg": "BO_K10_D0176:183a-16<>SA_K10_vimkn_u:377",
+     "shows": "lus ... dbu ba rdos pa lta bu = phenapiṇḍopamo ... kāyaḥ"
+    },
+    {
+     "seg": "BO_K08_D0072:197a-13<>SA_K10_bsu005_u:613",
+     "shows": "dbu ba rdos pa ltar = phenapiṇḍavat"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "dbu ba rdos pa = phenapiṇḍa is attested throughout, and ltar/bzhin du = -vat is attested. Yamaguchi's phenabhaṅga has no basis.",
+    "changes": [
+     {
+      "seg_old": "BO_K08_D0072:197a-13<>SA_K10_bsu005_u:613",
+      "outcome": "ok_as_is",
+      "note": "False alarm: bosa.py shows the pair, and the Sanskrit has 'phenapiṇḍavatprakṛtidurbalaḥ' (no space after -vat)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "L012",
+   "reconstruction": "kuśalato 'py akuśalato 'py avyākṛtato 'pi vipakṣato 'pi pratipakṣato 'pi | bodhisatt",
+   "aksaras": 30,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "dge ba dang / mi dge ba dang / lung du ma bstan pa dang / mi mthun pa'i phyogs dang / gnyen po yin par bsgom mo// byang chub sems dpa' (BO_T06_D4032:272a-18, 272a-34)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:272a-18",
+     "shows": "... khams dang / sa dang / 'gro ba dang / dge ba dang / mi dge ba dang / lung du ma bstan pa dang / mi mthun pa'i phyogs dang / gnyen po yin par bsgom mo (each item listed separately)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:3448",
+     "shows": "Yamaguchi: dhātubhūmigatito 'pi kuśalākuśalāvyākṛtato 'pi vipakṣapratipakṣato 'pi (his 'to 'pi' completes 'gati-', but the leaf already has dhātubhūmigato 'pi|)"
+    },
+    {
+     "seg": "SA_T06_asabhs_u:623",
+     "shows": "Abhidharmasamuccaya: vipakṣapratipakṣato 'pi (compound form attested in a parallel list)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~28; mine 30; Yamaguchi's 26 includes a 'to 'pi' that belongs on line 4 (see readings)",
+   "rationale": "The leaf ends line 4 with a complete dhātubhūmigato 'pi| (to be read gatito 'pi, see readings), so Yamaguchi's opening 'to 'pi' doubles a syllable that is already on the leaf, and I drop it on purpose. Without it his compounded wording is only 23 akṣaras against ~28. The Tibetan gives each item separately with dang, as the preserved list does (hetuto 'pi phalato 'pi). The separate forms fit both the space and the list's style.",
+   "attestations_pre_cite": [],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "Dropping the doubled 'to 'pi' is right, because the leaf already ends dhātubhūmigato 'pi|. The content follows the Tibetan list. The choice of separate forms over compounds is not decided by the Tibetan: the leaf compounds dhātubhūmigati even where the Tibetan has separate dang items, and the Abhidharmasamuccaya has vipakṣapratipakṣato 'pi. It rests on the space measurement, which is acceptable but should be flagged as uncertain.",
+    "changes": []
+   }
+  },
+  {
+   "id": "L013",
+   "reconstruction": "pasthānād vā | ābhiḥ smṛter upasthānād vā smṛtyupasthānāny ucyante | smṛtyupasthāna",
+   "aksaras": 26,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "possible",
+   "tibetan": "dran pa'i stobs kyis nye bar gnas pa'i phyir ram/ 'di dag gis dran pa nye bar gnas pas dran pa nye bar gzhag pa zhes bya'o// dran pa nye bar gzhag pa bsgom pa'i ('og tu) (BO_T06_D4032:272a-35, 272a-36, 272a-37)",
+   "attestations": [
+    {
+     "seg": "SA_T02_Abhayākaragupta_Āmnāyamañjarī-ch2:5",
+     "shows": "yair anudarśanaiḥ ... smṛtir upatiṣṭhate tāni ... prajñāsvabhāvāni smṛtyupasthānāni: same etymology, prajñā as that through which smṛti is established, with an instrumental relative"
+    },
+    {
+     "seg": "SA_T07_vakobhau:11712",
+     "shows": "kasmāt prajñā smṛtyupasthānam ity uktā ... smṛtibalādhānavṛttitvāt: the 'power of smṛti' explanation"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~28; mine 26; Yamaguchi 22 is too short",
+   "rationale": "The Tibetan gives two alternative explanations, marked by ram (vā): (1) because of being established by the power of smṛti, (2) because smṛti is established by them ('di dag gis, instrumental). Yamaguchi turns this into one clause with a genitive etāsāṃ prajñānāṃ, losing the vā and the instrumental, and his text is 6 akṣaras short. The Āmnāyamañjarī shows the instrumental construction (yair ... smṛtir upatiṣṭhate). The plural smṛtyupasthānāni follows the subject smṛtyupasthānānāṃ."
+  },
+  {
+   "id": "L014",
+   "reconstruction": "rmasmṛtyupasthānabhāvanayaiveti veditavyam | dhātubhūmiprahāṇaiḥ sāmānyalakṣaṇādyā",
+   "aksaras": 30,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "chos dran pa nye bar gzhag pa bsgom pa nyid yin par rig par bya'o// khams dang sa'i spangs pa dang / spyi'i mtshan nyid la sogs pa'i rnam pa (BO_T06_D4032:272b-5, 272b-6)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:815",
+     "shows": "bhāṣya: smṛtyupasthānabhāvanayā vipakṣe pratipakṣe ca sarvaprakāraṃ parijñāte: the instrumental of the pratīka, which the ṭīkā glosses"
+    }
+   ],
+   "quotation": "glosses the bhāṣya pratīka smṛtyupasthānabhāvanayā (SA_T06_vmvkbh_u:815)",
+   "size": "image says ~26; mine 30 (= Yamaguchi's); about 4 over, but every element is required by the Tibetan",
+   "rationale": "Only Yamaguchi's punctuation changes: his daṇḍa in '°bhāvanayaiva | iti veditavyam' splits the clause. Tibetan 'bsgom pa nyid yin par rig par bya'o' is a single 'X eva iti veditavyam'. The instrumental, which glosses the bhāṣya's smṛtyupasthānabhāvanayā, and the list dhātubhūmiprahāṇaiḥ sāmānyalakṣaṇādyākāraiḥ (khams dang sa'i spangs pa dang / spyi'i mtshan nyid la sogs pa'i rnam pa) are kept. The stretch is somewhat long for the space, but I found no element the Tibetan lets us drop. The start piece differs only by sandhi with the following iti (bhāvanayaiva + iti); the word itself is unchanged."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e058_1_l2",
+   "yamaguchi": "evaṃ dharmasmṛtyupasthānena mārgasatyam avataratīti |",
+   "ms": "evandharmmasmṛtyupasthanenamārgasatyamavatarati|| (transcription, line end; double daṇḍa)",
+   "proposed": "evaṃ dharmasmṛtyupasthānena mārgasatyam avatarati ||",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "de ltar chos dran pa nye bar gzhag pas lam gyi bden pa la 'jug go// (BO_T06_D4032:272a-4), without zhes bya ba, unlike 271b-22 'jug ces bya'o",
+   "rationale": "The leaf closes the sentence with avatarati|| and the Tibetan has no quotative here. Yamaguchi's īti, placed in the lacuna of line 3, is an addition by analogy with the preceding avataratīti sentences."
+  },
+  {
+   "line": "MAVT_e058_1_l4",
+   "yamaguchi": "phalato 'pi dhātubhūmigati",
+   "ms": "phalatopi|dhātubhūmigatopi| (transcription, line end)",
+   "proposed": "phalato 'pi dhātubhūmigatito 'pi |",
+   "basis": "manuscript+emendation",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "khams dang / sa dang / 'gro ba dang / (BO_T06_D4032:272a-18)",
+   "rationale": "The leaf has a complete gato 'pi| at the line end, so Yamaguchi's 'gati' + 'to 'pi' in the next lacuna misplaces the ending. The Tibetan 'gro ba (gati) and the parallel gatito 'pi in the kāya list require gatito 'pi, so the leaf's gato 'pi is a haplography of ti. I did not check the line end on the image closely: the line-2 full crop shows line 4 only faintly."
+  },
+  {
+   "line": "MAVT_e058_1_l4",
+   "yamaguchi": "anityaduḥkhaśūnyānātmato 'pi svalakṣaṇato 'pi",
+   "ms": "anityaduḥkhaśūnyānātmanopi|svalakṣaṇatopi",
+   "proposed": "anityaduḥkhaśūnyānātmato 'pi sāmānyalakṣaṇato 'pi svalakṣaṇato 'pi",
+   "basis": "emendation",
+   "type": "omission",
+   "confidence": "possible",
+   "tibetan": "... bdag med pa dang / spyi'i mtshan nyid dang / rang gi mtshan nyid dang / (BO_T06_D4032:272a-18)",
+   "rationale": "The Tibetan has spyi'i mtshan nyid (sāmānyalakṣaṇa) next to rang gi mtshan nyid, and the pairing svalakṣaṇa/sāmānyalakṣaṇa is standard. The ṭīkā itself names sāmānyalakṣaṇādyākāraiḥ a few lines later (l6-7). The omission may be the scribe's (homoioteleuton on °lakṣaṇato 'pi), or the Tibetan may have added the term."
+  }
+ ],
+ "notes": "l7: the leaf has an illegible 'xxxx' between vipakṣāpagamāyeti and vipakṣāpagamo, which Yamaguchi passes over. The Tibetan 272b-6 has nothing extra there, so it may be a deletion or a repeated syllable group. Places where Yamaguchi rightly corrects the leaf and nothing needs recording: l1 sāṃkleśā- → sāṃkleśikā, l2 maitrādayaḥ → maitryādayaḥ, l6 bhāvanāntaraṃ → bhāvanānantaraṃ (Tib 'og tu), l7 śaikṣādi → śaikṣāśaikṣādi (Tib slob pa dang mi slob pa), l7 parijñāne → parijñāte (bhāṣya sarvaprakāraṃ parijñāte, Tib yongs su shes na). The leaf writes anātmano 'pi twice (l3, l4) for anātmato 'pi, treated as a t/n slip. L012 and L010 deliberately drop Yamaguchi's opening piece because the leaf already has the ending at the end of the previous line."
+}

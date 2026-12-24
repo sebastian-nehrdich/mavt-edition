@@ -1,0 +1,180 @@
+{
+ "batch": "c10",
+ "items": [
+  {
+   "id": "P0251",
+   "print": "saṃjñāsaṃjñisaṃbandhajñānam",
+   "base_words": "saṃjñāsaṃjñisambandhajñānam",
+   "verdict": "base_wrong",
+   "note": "print saṁbandha (italic)"
+  },
+  {
+   "id": "P0252",
+   "print": "tadvāraṃvāraṃprayogadarśanam",
+   "base_words": "tatra punaḥ punaḥ prayogadarśanam",
+   "verdict": "base_wrong",
+   "note": "print reads tadvāraṃvāraṃ joined to prayogadarśanam (italic)"
+  },
+  {
+   "id": "P0253",
+   "print": "tatrānupraveśayā",
+   "base_words": "tatrāṇupraviṣṭayā",
+   "verdict": "base_wrong",
+   "note": "print tatrānu-|praveçayā, dental n"
+  },
+  {
+   "id": "P0254",
+   "print": "tatrānupraveśayā",
+   "base_words": "tatrāṇupraviṣṭayā",
+   "verdict": "base_wrong",
+   "note": "print praveçayā, not praviṣṭayā"
+  },
+  {
+   "id": "P0255",
+   "print": "yuktiprasiddhatattvam",
+   "base_words": "yuktiprasiddhatattvam",
+   "verdict": "base_ok",
+   "note": "plain m in italic print"
+  },
+  {
+   "id": "P0256",
+   "print": "mārgasaṃgṛhītaṃ",
+   "base_words": "mārgasaṃgṛhitaṃ",
+   "verdict": "base_wrong",
+   "note": "print saṁgrihītaṁ with long ī"
+  },
+  {
+   "id": "P0257",
+   "print": "saṃyagjñānasatattvasya",
+   "base_words": "samyagjñānasatattvasya",
+   "verdict": "base_wrong",
+   "note": "print saṁyag"
+  },
+  {
+   "id": "P0258",
+   "print": "saṃyagjñānam",
+   "base_words": "samyagjñānam",
+   "verdict": "base_wrong",
+   "note": "print saṁyagjñānam (italic), g not j"
+  },
+  {
+   "id": "P0259",
+   "print": "tathatāsamyagjñānayor",
+   "base_words": "tathatāsamyagjñānayor",
+   "verdict": "base_ok",
+   "note": "plain m printed, OCRs misread"
+  },
+  {
+   "id": "P0260",
+   "print": "saṃyakpratipattitathateti",
+   "base_words": "samyakpratipattitathateti",
+   "verdict": "base_wrong",
+   "note": "print saṁyak (italic)"
+  },
+  {
+   "id": "P0261",
+   "print": "saṃyakpratipattitattvaṃ",
+   "base_words": "samyakpratipattitattvaṃ",
+   "verdict": "base_wrong",
+   "note": "print saṁyak- at line end"
+  },
+  {
+   "id": "P0262",
+   "print": "samyakpratipattitattvam",
+   "base_words": "samyakpratipattitattvaṃ",
+   "verdict": "base_wrong",
+   "note": "print pratipattitattvam iti, plain m"
+  },
+  {
+   "id": "P0263",
+   "print": "vijñaptitattvam",
+   "base_words": "vijñaptitattvaṃ",
+   "verdict": "base_wrong",
+   "note": "print ptitattvam ity, plain m"
+  },
+  {
+   "id": "P0264",
+   "print": "grāhyaparataṃtraḥ",
+   "base_words": "grāhyaparatantraḥ",
+   "verdict": "base_wrong",
+   "note": "print grāhyaparataṁtraḥ"
+  },
+  {
+   "id": "P0265",
+   "print": "niścīyate",
+   "base_words": "nicśiyate",
+   "verdict": "base_wrong",
+   "note": "print niçcīyate, long ī"
+  },
+  {
+   "id": "P0266",
+   "print": "ātmavādīnām",
+   "base_words": "ātmavādīnām",
+   "verdict": "base_ok",
+   "note": "print has ī (misprint for vādinām in the print)"
+  },
+  {
+   "id": "P0267",
+   "print": "cakṣurādīnāṃ",
+   "base_words": "cakṣurādināṃ",
+   "verdict": "base_wrong",
+   "note": "print cakṣurādī-|nāṁ across page break p.136/137"
+  },
+  {
+   "id": "P0268",
+   "print": "viṣayasva bhāvaḥ",
+   "base_words": "viṣayasva bhāvaḥ",
+   "verdict": "base_ok",
+   "note": "print viṣayasva(43, a)bhāvaḥ, v clear; folio mark in between"
+  },
+  {
+   "id": "P0269",
+   "print": "dhātvāyatanādiṣv",
+   "base_words": "dhātvāyatanadiṣv",
+   "verdict": "unclear",
+   "note": "vowel sign after n broken/missing in print (only a speck); likely ā as sense requires"
+  },
+  {
+   "id": "P0270",
+   "print": "parikalpitaparataṃtrapariniṣpannasvabhāvo",
+   "base_words": "parikalpitaparatantrapariniṣpannasvabhāvo",
+   "verdict": "base_wrong",
+   "note": "print parikalpitaparataṁtra[pari]niṣpanna-, pari in editor's brackets"
+  },
+  {
+   "id": "P0271",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "print parataṁtraḥ"
+  },
+  {
+   "id": "P0272",
+   "print": "nāmasvarūpāvyatirekād vācyatvaṃ vihīyate niyamahetvabhāvāt | ¶ nāmno 'pi vānyad",
+   "base_words": "nāmasvarūpāvyatirekād vācyatvaṃ vilīyate niyamahetvabhāvāt | ¶ nāmno 'pi vānyad",
+   "verdict": "base_wrong",
+   "note": "italic print vihīyate (h), not vilīyate; rest same"
+  },
+  {
+   "id": "P0273",
+   "print": "vṛkṣajñānāviṣayatvam",
+   "base_words": "vṛkṣajñānāviṣayatvam",
+   "verdict": "unclear",
+   "note": "pencil marks over jñā and the next vowel; printed a/ā cannot be read"
+  },
+  {
+   "id": "P0274",
+   "print": "kuthārajalādayo",
+   "base_words": "kuthārajalādayo",
+   "verdict": "base_ok",
+   "note": "print kuthāra with dental t (misprint for kuṭhāra)"
+  },
+  {
+   "id": "P0275",
+   "print": "skaṃdhādīnām",
+   "base_words": "skandhādīnām",
+   "verdict": "base_wrong",
+   "note": "print skaṁdhādīnām"
+  }
+ ]
+}

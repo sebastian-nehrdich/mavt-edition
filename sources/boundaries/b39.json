@@ -1,0 +1,273 @@
+{
+ "batch": "b39",
+ "items": [
+  {
+   "id": "F1082",
+   "italic_ok": false,
+   "italic_print": "rakāle saṃbhavaḥ | ato 'jñānaprahāṇasya",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "rakāle saṃbhavaḥ | ato 'jñānaprahāṇasya",
+     "reconstruction": "rakāle saṃbhavaḥ | ato 'jñānaprahāṇasya"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.249 l.9: prahāṇavyāpā upright, italic from rakāle through prahāṇasya, niḥsāmarthyam upright (Argon started at kāle). Leaf e087_2 l6 ends …kṣaṇikatvān na prahā at the edge; l7 left is broken off (a loose flake at x 270-640 probably carried ṇavyāpā for Yamaguchi), l7 text resumes niḥsāmarthyam. Our span ate upright ṇavyāpā."
+  },
+  {
+   "id": "F1083",
+   "italic_ok": true,
+   "italic_print": "ahaṃ sarvaṃ andhakāraṃ vidhamāmīti | api tu khalu tailapradyotaṃ",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ahaṃ sarvaṃ andhakāraṃ vidhamāmīti | api tu khalu tailapradyotaṃ",
+     "reconstruction": "ahaṃ sarvaṃ tamo 'ndhakāraṃ vidhamāmīti | api tu khalu tailapradyotaṃ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.249 l.13-15: bhavaty upright, italic ahaṃ … (82,b) tailapradyotaṃ, pratītya upright (pencil 'tamo' is a reader's note). Leaf e087_2 l7 runs to the edge ending …tailapradyotasyaivaṃ bhava(ty); e088_1 l1 upper-left corner broken, text resumes (pratī)tya tamo 'ndhakāraṃ. Our span ate upright ṃ bhavaty and pratīt."
+  },
+  {
+   "id": "F1084",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "unclear",
+   "pieces": [
+    {
+     "replace": "śūnyas tamo 'ndhakāravyudāsābhiprāyarahitaś ca punar yasmin prade",
+     "reconstruction": "śūnyas tamo 'ndhakāravyudāsābhiprāyarahito 'pi yasmin prade"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.249 l.19-20 upright, but notes 3 (Ms. śūnyatamo) and 4 (Ms. rahitaśca……napradeśe) report manuscript readings inside the span. On this photo e088_1 l1 ends …yathā pradīpo vyāpāraśū(nya) at the edge and the upper-left corner of l2 (x<948) is broken off (only a loose flake at x 460-620), so the letters are lost here though Yamaguchi apparently still read them. Span left as is; decide which witness governs."
+  },
+  {
+   "id": "F1085",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "unclear",
+   "pieces": [
+    {
+     "replace": "ā'bhāvārtheti | evaṃ ca jñānasya vyāpāra",
+     "reconstruction": "ā'bhāvāc ca | evaṃ ca jñānasya vyāpāra"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.249 l.24-25 kriyā'bhāvārtheti | evaṃ ca jñānasya vyāpārasāmarthyābhāvāt upright; note 5 gives the MS reading 'na jñānasya vyāpārābhāvāt sāmarthyābhāvāt sāmarthyābhāvaḥ pradīpa', so Yamaguchi read this stretch on the leaf. On this photo l2 ends …nirvikalpatvāt kri at the edge and l3 left (x<914) is broken except faint flakes; l3 resumes (sā)marthyābhāvaḥ pradīpavat. Span left as is; our ā'bhāvāc ca differs from his ā'bhāvārtheti."
+  },
+  {
+   "id": "F1086",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.250 l.3-5 upright. Leaf e088_1 l3 runs to the right edge (…pratipakṣasyānutpatti…, OCR stopped at x 4166), and l4 is written from the intact left edge x~180 (…kālena notpannapūrvaḥ pratipakṣas tathe-, the line cutter only began at x 750); at most 1-2 akṣaras at the very edge are rubbed. OCR gap, not a lacuna."
+  },
+  {
+   "id": "F1087",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.250 l.8-9 upright. Leaf e088_1 l4 runs to the edge (…cirakālavirūḍhatvād), l5 is written from x~180 (…na jñānena tatkṣaṇikena vyudā-); the line cutter began at x 750. Not lost."
+  },
+  {
+   "id": "F1088",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.250 l.12-14 upright. Leaf e088_1 l5 ends …varṣasahasrasyātyayān at the edge, l6 is written from x~180 (na kena cit tailapradyotaḥ kṛto bhavati | a-); line cutter began at x 750. Not lost."
+  },
+  {
+   "id": "F1090",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.250 l.23-24 upright (nidarśane(83,a)na …). Leaf e088_1 l7 ends …nidarśa at the edge; e088_2 l1 is written from the intact left edge x~150 (ne na pratipakṣasyānutpattiṃ pari-), line cutter began at x 750. Not lost."
+  },
+  {
+   "id": "F1095",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.252 l.2 upright (note 1: Ms. ānantaryam at ālambanānuttaryaṃ, so he read it). Leaf e088_2 l5 ends …ity ata āha | ālambanā(n) at the edge; l6 is written from x~220 (…ryaṃ katamad …, partly rubbed in the middle) up to the OCR start (tannirdhā)raṇārthaṃ at x 642. Not a lacuna."
+  },
+  {
+   "id": "F1096",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "s te 'pi",
+     "reconstruction": "s te 'pi"
+    }
+   ],
+   "ms_reading": "leaf 'dharmā -- buddha' (Yamaguchi fn 4)",
+   "basis": "Print p.252 l.8-9 upright; note 4 'Ms. dharmā - - buddha' marks a two-akṣara gap, note 3 says the MS has an extra phrase (anantam evānantarya…) here, which is the end of l6 on the leaf. Leaf l7 left: a flake at x 270-650 with (ye) pāramitādayo dharmā, then a rubbed gap to (bu)ddhair bodhisattvaiś at x 831. Only s te 'pi is lost."
+  },
+  {
+   "id": "F1097",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "leaf tathā for tayā (Yamaguchi fn 5)",
+   "basis": "Print p.252 l.13-14 upright ((83,b) tayā vyavatiṣṭhate …; note 5 Ms. tathā). Leaf e088_2 l7 ends …dharmaprajñaptiḥ | at the edge; e089_1 l1 has a flake at x 300-650 reading tathā vyavatiṣṭhate | sā vātra vya-, main text from x 840 (vya)vasthānam iti dharmaprajñapti-. Not lost."
+  },
+  {
+   "id": "F1098",
+   "italic_ok": true,
+   "italic_print": "pratha",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "pratha",
+     "reconstruction": "pratha",
+     "anchor_before": "te eveti "
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.252 l.18: te eveti upright, italic only pratha, madvitīya eva | yathākramam iti prathamaṃ upright. Leaf e089_1 l1 ends …sādhanālambanam | te' at the edge, l2 is written from x~250 (eveti …madvitīya eva | yathā…), line cutter began at x 749. Only pratha is lost. NB 'pratha' recurs in prathamaṃ right after: the right one directly follows 'te eveti '."
+  },
+  {
+   "id": "F1099",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.253 l.2-3 upright. Leaf e089_1 l2 ends …sādhanālambanam at the edge, l3 is written from x~250 (dvitīyam iti | paṃcamaṃ …) to the OCR start (ta)c chrutamayasya at x 750. Not lost."
+  },
+  {
+   "id": "F1100",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.253 l.6-8 upright. Leaf e089_1 l3 ends …vyavasthānālambanaṃ dharmadhātvāla at the edge (so the first letters of our span are on the leaf), l4 is written from x~230 (…dharmadhātvālambanaṃ ca | ṣaṣṭaṃ …) to the OCR start (dhāraṇā)d iti at x 750. Not lost."
+  },
+  {
+   "id": "F1101",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.253 l.16-17 upright. Leaf e089_1 l5 runs to the edge past the OCR end (…pratyātmam advaya), l6 is written from the intact left edge x~200; line cutter began at x 749. Not lost."
+  },
+  {
+   "id": "F1102",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.253 l.21-22 upright. Leaf e089_1 l6 runs to the edge past the OCR end at x 3999 (…saptamyāṃ bhūmāv it-), l7 is written from x~200 (faint but complete) to the OCR start (ga)tiḥ pratānatā at x 749. Not lost."
+  },
+  {
+   "id": "F1103",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.253 l.26-27 upright (tasyām eva bhūmau (84,a) sarvasūtrādi…). Leaf e089_1 l7 runs to the edge (…iti | tasyām eva bhūmau), e048_2 l1 is written from the intact left edge x~70 (sarvasūtrādidharmanimitta…), line cutter began at x 750. Not lost."
+  },
+  {
+   "id": "F1104",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.254 l.3-4 upright (note 1 Ms. dahana for vahana). Leaf e048_2 l1 ends …sarvanimittābhogamanasikā(ra) at the edge, l2 is written from x~80 up to the OCR start (bhāva)nāmārgaḥ praśaṭha ucyate at x 750 (so the leaf also has praśaṭha ucyate, which Yamaguchi bracketed as from the Tibetan). Not lost.",
+   "print_text": "ravigatasya svarasena praśaṭhavah"
+  },
+  {
+   "id": "F1105",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.254 l.8-10 upright. Leaf e048_2 l2 ends …viśuddhiprakarṣalā at the edge; l3 is written from x~130: (bhāt | evaṃ navamyā), OCR piece at x 315-640 dibhūmitraye jñānakarm, then (viśu)ddhiprakarṣa at x 750. Not lost."
+  },
+  {
+   "id": "F1106",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.254 l.13-15 upright (tat tad ālambananāma pratilabhata). Leaf e048_2 l3 ends …tad eva hi pratha at the edge, l4 is written from x~130 to the OCR start (nā)ma pratilabhata iti at x 750. Not lost.",
+   "print_text": "madvayaṃ tasyāṃ tasyām avasthāyāṃ tat tad ālambananā"
+  },
+  {
+   "id": "F1107",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.254 l.17-20 upright (note 5 Ms. tenajña). Leaf e048_2 l4 ends …śrutamayajñānāvasthāyāṃ at the edge, l5 is written from x~130 (…chrutasya | tena …) and the OCR from x 750 already reads (dhā)raṇājñānaṃ dhāraṇety ucyate | evaṃ yāvat, which our span had swallowed. Not lost."
+  },
+  {
+   "id": "F1108",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "mbanānuttaryam ||",
+     "reconstruction": "mbanānuttaryam ||"
+    },
+    {
+     "replace": "idānīṃ samudāgamānuttaryasyāvasaraprāpta",
+     "reconstruction": "idānīṃ samudāgamānuttaryasyāvasaraprāpta"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.254 last line uktam ālambanānuttaryam || upright, p.255 heading [(4) Samudāgamānuttaryam], then idānīṃ … prāptasyāvadhāraṇārtham upright, no notes. Leaf e048_2 l5 ends …uktam āla at the edge; l6 left (x 130-750) is rubbed, only traces, OCR resumes (prāpta)syāvadhāraṇārtham at x 750. Treated as lost; split so Yamaguchi's section heading '4) Samudāgamānuttaryam' stays outside our supplement (wording unchanged)."
+  },
+  {
+   "id": "F1109",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "ttaryam ucyate | tatpradarśanārtham āha | avaikalyāpratikṣe",
+     "reconstruction": "ttaryam ucyate | tatpradarśanārtham āha | avaikalyāpratikṣe"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.255 l.6-7 upright, no note (Yamaguchi filled silently, the kārikā is from the Bhāṣya). Leaf e048_2 l6 ends …viśiṣṭasyābhāvād ānu (a few blurred akṣaras after the OCR end, up to x~4220), l7 left (x<814) is broken off, text resumes 'vikṣepaś ca prapūraṇā. Span fits both edges."
+  },
+  {
+   "id": "F1110",
+   "italic_ok": false,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "hṛteṣu gotraṃ samudāgacchati | sphītaṃ",
+     "reconstruction": "hṛteṣu gotraṃ samudāgacchati | sphītaṃ"
+    }
+   ],
+   "ms_reading": "leaf 'teṣvāḥ........tadviśiṣṭa' (Yamaguchi fn 2); on this photo the corner is lost back to -taraṃ",
+   "basis": "Print p.255 l.11-12 all upright (Argon's italics are wrong): sāṃnidhyam | te(84,b)ṣv āhṛteṣu … tadviśiṣṭataraṃ, note 2 'Ms. teṣvāḥ........tadviśiṣṭa' (the gap at the broken corner of fol. 84b). Leaf e048_2 l7 ends …samagrāṇāṃ sāṃnidhyam | at the edge; e049_1 l1 upper-left corner broken off, text resumes (tadviśiṣṭa)taraṃ at x 760. Cut to the gap Yamaguchi reports; the MS teṣvā- supports āhṛteṣu, so our 'teṣu samagreṣu' cannot stand next to it and Yamaguchi's letters are used."
+  }
+ ]
+}

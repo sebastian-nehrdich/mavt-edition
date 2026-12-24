@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In numbers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Serif+Tibetan&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1a1a1a;--mute:#6b6b6b;--line:#e6e6e6;--card:#fff;--acc:#972e3a;--acc-d:#75232d;--soft:#fff;--light:#faf4f3;
+--em:#3d6b4f;--emb:transparent;--emb2:transparent;--sup:#44587f;--pri:#6e5a8a;--prib:transparent;--del:#8a3b30;--sel:#f6efe9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.skt,.text,.lem{font-family:"Noto Serif","Noto Serif Devanagari",Georgia,serif}
+.zh{font-family:"Noto Serif SC","Noto Serif",serif}
+.appbar{background:#fff;height:64px;display:flex;align-items:center;gap:14px;padding:8px max(4vw,16px);box-shadow:0 1px 3px -1px rgb(0 0 0/.1),0 1px 2px -2px rgb(0 0 0/.1)}
+.appbar img{width:149px;height:auto;display:block}
+.appbar span{font-size:1.175rem;font-weight:500;padding-left:14px;border-left:1px solid var(--line);white-space:nowrap}
+@media(max-width:600px){.appbar img{width:120px}.appbar span{font-size:1rem}}
+a{color:var(--acc)}
+header.top{padding:28px max(4vw,16px) 8px;max-width:1500px;margin:0 auto}
+.foot{max-width:1500px;margin:24px auto 0;padding:32px max(4vw,16px) 40px;display:flex;gap:18px;align-items:flex-start;border-top:1px solid var(--line);color:#424242;font-size:.9rem}
+.foot p{margin:0;max-width:760px}
+h1{font:500 clamp(26px,3.4vw,36px)/1.2 "Noto Sans",system-ui,sans-serif;margin:0 0 10px}
+.lede{max-width:78ch;margin:0 0 6px}
+.mute{color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1500px;margin:0 auto;padding:8px max(4vw,16px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{min-width:44px;min-height:40px;padding:4px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;font:600 15px "Noto Sans",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tabs button{border-radius:20px}.tabs button:hover{background:var(--light)}
+.tog{display:flex;gap:10px;flex-wrap:wrap;font-size:14px}
+.tog label{display:flex;align-items:center;gap:5px;min-height:40px;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--acc)}
+.bar input[type=number]{width:6.5em;font:15px "Noto Sans";padding:7px 8px;min-height:40px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.bar a.dl{margin-left:auto;font-size:14px;color:var(--acc);font-weight:600}
+.bar a.dl+a.dl{margin-left:14px}
+main{max-width:1500px;margin:0 auto;padding:0 max(4vw,16px) 80px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:32px}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.bar{position:static}.text{font-size:17px}.page{grid-template-columns:2.4em minmax(0,1fr);gap:0 8px}}
+.chead{margin:26px 0 4px}
+.chead h2{font:500 clamp(22px,2.4vw,28px)/1.2 "Noto Sans",sans-serif;margin:0}
+.chead p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.page{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:0 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pno{font:600 13px "Noto Sans";color:var(--mute);padding-top:4px;text-align:right}
+.text{font-size:18px;line-height:1.75;overflow-wrap:anywhere;max-width:72ch}
+.e{color:var(--em);background:var(--emb2);border-bottom:2px solid var(--em);cursor:pointer;border-radius:2px;padding:0 1px}
+.e.c3{background:var(--emb)}
+.e.c1{border-bottom-style:dashed;background:none}
+.e.pr{color:var(--pri);background:var(--prib);border-bottom-color:var(--pri)}
+.e.pr.on{box-shadow:0 0 0 2px var(--pri)}
+.pn{border-bottom:2px dotted var(--pri);cursor:pointer}
+.app .lemp{color:var(--pri);font-weight:600}
+.cred{font-size:13.5px;margin:8px 0;padding:8px 10px;background:var(--prib);border-radius:8px}
+.cred b{color:var(--pri)}.cred .q{display:block;color:var(--mute);font-size:12.8px;margin-top:2px}
+.e:hover,.e:focus-visible{background:var(--sel);outline:none}
+.e.on{background:var(--sel);box-shadow:0 0 0 2px var(--em)}
+.t{border-bottom:1px dotted var(--mute);cursor:pointer}
+.t:hover{background:var(--card)}
+.text p{margin:0 0 .7em}.text p:empty{display:none}
+.text p.vs{font-weight:600;margin:.5em 0 .8em 1.6em;line-height:1.6}
+.j{border-bottom:2px solid var(--sup);cursor:pointer;border-radius:2px;padding:0 1px}
+.j.ag{background:light-dark(#e8edf9,#1b2340)}
+.j:hover,.j:focus-visible{background:var(--sel);outline:none}.j.on{background:var(--sel);box-shadow:0 0 0 2px var(--sup)}
+.app .lemj{color:var(--sup);font-weight:600}
+.syn .text{max-width:none}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:0 18px;padding:6px 0;border-top:1px dashed var(--line)}
+.row:first-child{border-top:none}
+.row.nb{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nz{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.row.nb.nz{grid-template-columns:minmax(0,1fr)}
+.row .bo,.row .zc{font-size:15px;line-height:1.6;color:var(--ink);overflow-wrap:anywhere}
+.row .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif}
+.row .zc{font-family:"Noto Serif SC","Noto Serif",serif}
+.row .w{display:block;font:600 11px "Noto Sans";color:var(--mute);margin-top:2px}
+.row .w:first-child{margin-top:0}
+@media(max-width:1000px){.row,.row.nb,.row.nz{grid-template-columns:minmax(0,1fr)}.row .bo,.row .zc{padding-left:10px;border-left:3px solid var(--line)}}
+details.princ{max-width:78ch;margin:8px 0 0;font-size:14.5px}
+details.princ summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
+details.princ li{margin:4px 0}
+.ipb{font:600 11.5px "Noto Sans";color:var(--mute);vertical-align:super}
+.app{grid-column:2;margin-top:10px;font-size:13.8px;line-height:1.5;color:var(--ink);border-top:1px solid var(--line);padding-top:8px;max-width:80ch}
+.app span.ent{cursor:pointer}
+.app span.ent:hover .lem{text-decoration:underline}
+.app b.n{font:600 11.5px "Noto Sans";color:var(--mute);margin-right:2px}
+.app .lem{color:var(--em);font-weight:600}
+.app .rdg{font-style:italic}
+.app .sig{font-size:12.5px;color:var(--mute)}
+aside.panel{position:sticky;top:64px;border-radius:12px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+@media(max-width:1000px){aside.panel{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:62vh;margin:0;border-radius:14px 14px 0 0;z-index:20;box-shadow:0 -8px 30px rgba(0,0,0,.25);display:none}aside.panel.open{display:block}}
+.panel h3{font:600 13px "Noto Sans";color:var(--acc);margin:0 0 6px;text-transform:none}
+.panel .lemma{font:600 19px/1.4 "Noto Serif",serif;color:var(--em);overflow-wrap:anywhere}
+.panel .prr{font:17px/1.4 "Noto Serif",serif;overflow-wrap:anywhere;margin-top:4px}
+.panel .prr del{color:var(--del)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--line);color:var(--ink)}
+.tag.c-certain{background:var(--em);color:var(--bg)}
+.tag.c-probable{background:var(--emb);color:var(--em)}
+.crop{margin:10px 0 4px}
+.crop .img{width:100%;background-repeat:no-repeat;border-radius:4px;border:1px solid var(--line);filter:light-dark(none,invert(.9) sepia(.2))}
+.crop{cursor:zoom-in}.crop.zoom{cursor:zoom-out;overflow-x:auto}.crop.zoom .img{width:var(--nw);max-width:none}
+.crop figcaption{font-size:12.5px;color:var(--mute)}
+.wit{display:grid;grid-template-columns:5em minmax(0,1fr);gap:6px 10px;font-size:14px;margin:12px 0}
+.wit dt{font-weight:600;color:var(--acc);font-size:13px;padding-top:2px}
+.wit dd{margin:0;overflow-wrap:anywhere}
+.wit .rd{font-family:"Noto Serif","Noto Serif Devanagari",serif;display:block}
+.wit .nt{color:var(--mute);font-size:13.2px}
+.why{font-size:14.5px;border-top:1px solid var(--line);padding-top:8px}
+.close{float:right;min-width:44px;min-height:40px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;font-size:15px}
+@media(min-width:1001px){.close{display:none}}
+.empty{color:var(--mute);font-size:14.5px}
+.help{font-size:14px;color:var(--mute);max-width:78ch;margin:4px 0 0}
+.legend{display:inline-flex;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-top:6px}
+.unpl{margin-top:30px;font-size:14.5px}
+.unpl summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+:focus-visible{outline:2px solid var(--sup);outline-offset:2px}
+
+/* understated overrides */
+body{font-size:16px}
+.e,.e.c3,.e.c2{color:var(--em);background:none;border-bottom:1px solid var(--em);padding:0;border-radius:0}
+.e.c1{border-bottom:1px dashed var(--em)}
+.e.pr{color:var(--pri);background:none;border-bottom:1px solid var(--pri)}
+.j{border-bottom:1px solid var(--sup);padding:0;border-radius:0}.j.ag{background:none;border-bottom:3px double var(--sup)}
+.pn{border-bottom:1px dotted var(--pri)}
+.e:hover,.e:focus-visible,.j:hover,.j:focus-visible,.pn:hover,.e.on,.j.on,.e.pr.on{background:var(--sel);box-shadow:none;outline:none}
+.t{border-bottom:1px dotted #aaa}
+.tabs button{background:#fff;border:1px solid var(--line);border-radius:4px;font-weight:500;min-width:40px}
+.tabs button:hover{background:var(--light)}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--acc);border-color:var(--acc);font-weight:700}
+.bar{background:#fff;backdrop-filter:none}
+aside.panel{background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.tag,.tag.c-certain,.tag.c-probable{background:none;border:1px solid var(--line);color:var(--mute);font-weight:500;border-radius:3px;padding:1px 7px}
+.cred{background:none;border-left:2px solid var(--pri);border-radius:0;padding:2px 0 2px 10px}
+.cred b{color:var(--ink);font-weight:600}
+.app{color:#333}.app .lem,.app .lemj,.app .lemp{font-weight:500}
+.panel .lemma{font-weight:500}
+.legend{gap:16px}
+.text p.vs{font-weight:600}
+.row{border-top:1px solid #f0f0f0}
+.crop .img{border-color:var(--line)}
+details.princ summary{color:var(--ink)}
+.unrev{font:13px/1.45 "Noto Sans",sans-serif;color:#7a4a00;border-left:2px solid #c98a2b;padding:4px 0 4px 10px;margin:6px 0 12px}
+.lede .rp{font-weight:600}
+
+.seg{padding:5px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0 18px}
+.seg.nb{grid-template-columns:minmax(0,1fr)}
+.seg .sid{font:600 11px "Noto Sans";color:var(--mute);display:block}
+.seg .tx{font-family:"Noto Serif",Georgia,serif;font-size:18px;line-height:1.75;overflow-wrap:anywhere}
+.seg .bo{font-family:"Noto Serif Tibetan","Noto Serif",serif;font-size:15px;line-height:1.6;color:#333;overflow-wrap:anywhere}
+.seg .yg{grid-column:1/-1;font:15px/1.5 "Noto Serif",serif;color:var(--mute);margin-top:2px}
+.seg.nm .tx{color:#555}
+.sup{color:var(--em)}
+.rd{color:var(--em);border-bottom:1px solid var(--em)}
+.st{color:var(--pri);border-bottom:1px solid var(--pri)}
+sup.fn a{font:600 11px "Noto Sans";color:var(--acc);text-decoration:none;padding:0 1px;cursor:pointer}
+sup.fn a.on{background:var(--sel)}
+.panel .nt{font-size:14.5px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.panel .tag{display:inline-block;font:600 12px "Noto Sans";color:#fff;background:var(--acc);border-radius:10px;padding:1px 8px;margin-bottom:6px}
+.pmark{font:600 12px "Noto Sans";color:var(--mute);margin:14px 0 2px}
+</style></head><body>
+<div class="appbar"><img src="img/dm-logo-flat.png" alt="DharmaMitra"></div>
+<header class="top"><h1>What this edition contributes, in numbers</h1>
+<table class="lede"><tbody><tr><td>Segments of the text</td><td style='text-align:right'>4884</td></tr><tr><td>Segments with manuscript evidence</td><td style='text-align:right'>4738</td></tr><tr><td>Lacunae reconstructed</td><td style='text-align:right'>1112</td></tr><tr><td>of these, Yamaguchi's supplement kept</td><td style='text-align:right'>437</td></tr><tr><td>of these, small changes to Yamaguchi's supplement</td><td style='text-align:right'>577</td></tr><tr><td>of these, rewritten</td><td style='text-align:right'>98</td></tr><tr><td>Lacuna boundaries recut to Yamaguchi's italics</td><td style='text-align:right'>667</td></tr><tr><td>Stretches taken as lacunae that the leaf preserves</td><td style='text-align:right'>65</td></tr><tr><td>Readings where the manuscript corrects Yamaguchi</td><td style='text-align:right'>323</td></tr><tr><td>Stanley's emendations in the text</td><td style='text-align:right'>743</td></tr><tr><td>Stanley's proposals in the apparatus only</td><td style='text-align:right'>145</td></tr><tr><td>Places where our e-text was corrected to the print</td><td style='text-align:right'>338</td></tr></tbody></table>
+<h2 style="font:500 22px 'Noto Sans';margin-top:24px">Notes by chapter</h2>
+<table class="lede"><thead><tr><th style='text-align:left'>Chapter</th><th>Lacunae</th><th>Readings</th><th>Stanley notes</th></tr></thead><tbody><tr><td>1. Lakṣaṇapariccheda</td><td style='text-align:right'>258</td><td style='text-align:right'>70</td><td style='text-align:right'>258</td></tr><tr><td>2. Āvaraṇapariccheda</td><td style='text-align:right'>189</td><td style='text-align:right'>50</td><td style='text-align:right'>178</td></tr><tr><td>3. Tattvapariccheda</td><td style='text-align:right'>269</td><td style='text-align:right'>69</td><td style='text-align:right'>181</td></tr><tr><td>4. Pratipakṣabhāvanāpariccheda</td><td style='text-align:right'>164</td><td style='text-align:right'>58</td><td style='text-align:right'>110</td></tr><tr><td>5. Yānānuttaryapariccheda</td><td style='text-align:right'>232</td><td style='text-align:right'>76</td><td style='text-align:right'>157</td></tr></tbody></table></header>
+<footer class="foot"><p>Made with MITRA (DharmaMitra). Text and apparatus: work in progress, not reviewed by an editor.</p></footer>
+</body></html>

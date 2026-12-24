@@ -1,0 +1,198 @@
+{
+ "chunk": "m00",
+ "lacunae": [
+  {
+   "id": "I001",
+   "replace": "uttamajanā hi prāyaśo guruṃ śrāddhādevatāṃ cābhyarcya karmasu",
+   "reconstruction": "uttamajanā hi prāyaśo gurum iṣṭadevatāṃ cābhyarcya karmasu",
+   "aksaras": 22,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "ya rabs dag ni phal cher bla ma dang / dad pa'i lha la mchod nas las rnams la 'jug ste (D4032 189b-6/7)",
+   "attestations": [
+    {
+     "seg": "dict.py bo dad pa'i lha",
+     "shows": "MITRA dictionary: dad pa'i lha = iṣṭadevatā (chosen deity); no rendering śraddhā/śrāddhadevatā"
+    },
+    {
+     "seg": "SA_T08_jsphustu:10",
+     "shows": "Jayarakṣita, Sphuṭārthā opening, closely modelled on this passage: 'tatra prāyeṇa hi santo gurviṣṭadevatāṃ pūjayitvā kriyāyāṃ pravartante'"
+    },
+    {
+     "seg": "sa.py śraddhādevat",
+     "shows": "only one Vedic hit (Sāyaṇa); not a Buddhist term"
+    }
+   ],
+   "quotation": "",
+   "size": "~21 on the leaf; 22",
+   "rationale": "Only change: śrāddhādevatāṃ -> iṣṭadevatāṃ. Tibetan dad pa'i lha is the standard rendering of iṣṭadevatā, and the guru + iṣṭadevatā pair in this very opening formula is attested in Jayarakṣita (SA_T08_jsphustu:10), who copies Sthiramati's frame (ahamapi ... pravṛtta iti darśayann āha). uttamajanā (ya rabs, cf. preserved uttamajananayam), prāyaśo (phal cher), abhyarcya (mchod nas) and karmasu (las rnams la, before preserved pravartanta) kept. Junction: ends karmasu before preserved pravartanta as in the dossier."
+  },
+  {
+   "id": "I002",
+   "replace": "kṛtvā tadarthavibhāgāya prayukta iti pratipādayann āha | ¶ śāstrasyāsya praṇetāram ityādi | ¶ evaṃ kṛtvā ko guṇaḥ prāpyata iti | ¶ guṇavadbhyo hitakāribhyaś ca pūjayā",
+   "reconstruction": "kṛtvā tadarthavibhāgāya prayukta iti pratipādayann āha | śāstrasyāsya praṇetāram ityādi | evaṃ kṛtvā ko guṇaḥ prāpyata iti | guṇavata upakāriṇaś ca pūjayamā",
+   "aksaras": 55,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de mdzad pa dang 'chad pa la mchod nas / de'i don rnam par dbye bar zhugs so zhes rab tu bstan pa'i phyir / bstan bcos 'di ni rab mdzad pa / zhes bya ba la sogs pa smos so / de ltar byas na yon tan ci zhig thob ce na / yon tan dang ldan pa dang / phan 'dogs 'dogs pa la mchod na bsod nams 'phel bar 'gyur ro (189b-10..15)",
+   "attestations": [
+    {
+     "seg": "dict.py bo phan 'dogs pa",
+     "shows": "agent sense = upakārin (74), anugrāhaka (27), upakāraka (14); hitakārin not among the renderings"
+    },
+    {
+     "seg": "SA_T06_bsa034:5838",
+     "shows": "Bodhisattvabhūmi pairs the two recipients: 'apakāriṇy upakāriṇi vā guṇavati doṣavati vā'"
+    },
+    {
+     "seg": "SA_T06_bsa034:4520; SA_T07_Vasubandhu_Abhidharmakośabhāṣya:3408",
+     "shows": "guṇakṣetra / upakāri(kṣetra) as the standard pair of merit-fields"
+    },
+    {
+     "seg": "bosa.py zhugs pa / dict",
+     "shows": "zhugs pa renders pravṛt (205) and prayuj (99): prayukta acceptable, kept"
+    }
+   ],
+   "quotation": "bhāṣya maṅgala verse pratīka: śāstrasyāsya praṇetāram (kept)",
+   "size": "~57 on the leaf; 55",
+   "rationale": "Kept Yamaguchi's first three clauses (fit Tibetan: pūjāṃ kṛtvā ... prayukta = mchod nas ... zhugs; ko guṇaḥ prāpyata = yon tan ci zhig thob). Changed hitakāribhyaḥ -> upakāriṇaḥ (phan 'dogs pa = upakārin; guṇavat/upakārin pair attested in BoBh/AKBh). The preserved letters after the lacuna are 'nānām eṣāṃ puṇyam upacīyate': Yamaguchi's 'pūjayā' + nānām gives no word; Tibetan mchod na ('if they worship') needs a participle in the genitive plural agreeing with eṣāṃ, and the only one that joins 'nānām' (dental n) is pūjayamānānām, which in turn takes accusative objects, hence guṇavata upakāriṇaś ca. (pūjāṃ kurvāṇānām would need ṇ.) Junction: my last piece 'pūjayamā' + leaf 'nānām'."
+  },
+  {
+   "id": "I003",
+   "replace": "praṇetṛvaktṛvṛttiṣu gauravotpādanārtham āha | ¶  śāstrasyāsya praṇetāram' iti sarvam | ¶ tatra praṇetroktapradarś",
+   "reconstruction": "praṇetṛvaktṛvṛttiṣu gauravotpādanārtham āha | śāstrasyāsya praṇetāram iti sarvam | tatra praṇetroktapradarś",
+   "aksaras": 38,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "mdzad pa dang / 'chad pa dang / mdo dang 'brel pa la gus pa bskyed par bya ba'i phyir / bstan bcos 'di ni rab mdzad pa / zhes bya ba thams cad smos so / de la mdzad pas bshad par bstan pas (189b-20..25)",
+   "attestations": [
+    {
+     "seg": "bosa.py gus pa bskyed",
+     "shows": "gus pa bskyed = gauravam utpād- (e.g. 'gauravotpādanārtham' in a Vinaya text)"
+    }
+   ],
+   "quotation": "śāstrasyāsya praṇetāram (bhāṣya verse 1), iti sarvam = zhes bya ba thams cad",
+   "size": "~45 on the leaf (rough); 38. Yamaguchi's printed bracket for this place runs on into line 3 ('tatra praṇetrā vaktum upadiṣṭāt sūtre gaurava', = I004), so the measured 45 probably includes part of that",
+   "rationale": "Kept as in the dossier text. gauravotpādanārtham āha = gus pa bskyed par bya ba'i phyir ... smos so; pratīka + iti sarvam = zhes bya ba thams cad. Tibetan lists mdzad pa, 'chad pa, mdo, 'grel pa; the compound must begin with the preserved 'sūtra', so Yamaguchi's sūtra-praṇetṛ-vaktṛ-vṛttiṣu is kept (no attestation to decide the order). For the last clause I keep the dossier's 'tatra praṇetroktapradarś[anāt]' rather than the printed 'praṇetrā vaktum upadiṣṭāt': de la mdzad pas (praṇetrā/praṇetṛ-) bshad par (ukta) bstan pas (pradarśanāt) maps word for word and parallels the preserved praṇetṛpraṇeya-...-pravacanāt just before; 'upadiṣṭāt' as ablative of a participle is unidiomatic. Junction: ends 'pradarś' before preserved 'an'."
+  },
+  {
+   "id": "I004",
+   "replace": "āt sūtre gauravam",
+   "reconstruction": "āt sūtre gauravam",
+   "aksaras": 7,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "... bstan pas mdo la gus pa skye ste (189b-25)",
+   "attestations": [],
+   "quotation": "",
+   "size": "dossier says ~16; this stretch is only 7. The ~16 matches Yamaguchi's printed bracket 'tatra praṇetrā vaktum upadiṣṭāt sūtre gaurava' (16), i.e. the line-3 start of the same supplement; with 'tatra praṇetroktapradarś' (I003) + leaf 'an' + this, the line-3 start is 'tatra praṇetroktapradarśanāt sūtre gaurava' = 15, which fits the 16",
+   "rationale": "mdo la gus pa skye = sūtre gauravam utpadyate (preserved 'utpadyate' follows). Kept; joins preserved 'an' -> pradarśanāt and preserved 'utpadyate'. Printed alternative 'praṇetrā vaktum upadiṣṭāt' rejected (see I003)."
+  },
+  {
+   "id": "I005",
+   "replace": "baddhāt sarvabodhisattvābhijñādhāraṇīpratisaṃvitsamādhīndriyakṣāntivimokṣaiḥ paramampāraṃgataḥ sarvāsu bodhisattvabhūmiṣu niḥśeṣam api pralīṇāvaraṇaḥ",
+   "reconstruction": "baddhatvāt sarvabodhisattvābhijñādhāraṇīpratisaṃvitsamādhivaśitākṣāntivimokṣaparamapāramiprāptaḥ sarvāsu bodhisattvabhūmiṣu niḥśeṣam api prahīṇāvaraṇaḥ",
+   "aksaras": 58,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de yang skye ba gcig gis thogs pa'i phyir / byang chub sems dpa'i mngon par shes pa dang gzungs dang so so yang dag par rig pa dang / ting nge 'dzin dang / dbang dang bzod pa dang / rnam par thar pa thams cad kyi dam pa'i pha rol tu son pa / byang chub sems dpa'i sa thams cad la sgrib pa yang ma lus par spangs pa'o (189b-27..32)",
+   "attestations": [
+    {
+     "seg": "dict.py bo dbang",
+     "shows": "dbang = vaśitā (234)/vaśin (152) in the mastery sense; indriya only as metrical abbreviation of dbang po"
+    },
+    {
+     "seg": "SA_T06_asmahsbu:5493",
+     "shows": "pratisaṃvid next to vaśitā among bodhisattva attainments ('pratisaṃvidvaśitayā')"
+    },
+    {
+     "seg": "bosa.py dam pa'i pha rol tu son pa",
+     "shows": "renders '-paramapāramiprāpta' / '-paramapāramitāprāpta' (sarvacetovaśiparamapāramiprāptaiḥ, several Vinaya/sūtra pairs)"
+    },
+    {
+     "seg": "Tibetan spangs pa",
+     "shows": "standard for prahīṇa; pralīna is not a rendering of spangs pa"
+    }
+   ],
+   "quotation": "",
+   "size": "~58 on the leaf; 58",
+   "rationale": "Three evidence-based changes, rest kept. (1) dbang in a list with abhijñā, dhāraṇī, pratisaṃvid, samādhi, kṣānti, vimokṣa is vaśitā (the bodhisattva masteries), not indriya. (2) Tibetan '... thams cad kyi dam pa'i pha rol tu son pa' is a genitive compound, attested as '-paramapāramiprāpta', so '...vimokṣaparamapāramiprāptaḥ' replaces Yamaguchi's instrumental '...vimokṣaiḥ paramampāraṃgataḥ'. (3) spangs pa = prahīṇa, so prahīṇāvaraṇaḥ for pralīṇāvaraṇaḥ. Also skye ba gcig gis thogs pa'i phyir: 'phyir' marks the reason, so ekajātipratibaddhatvāt (Yamaguchi -baddhāt). sarvāsu bodhisattvabhūmiṣu niḥśeṣam api (sa thams cad la ... yang ma lus par) kept. Junction: leaf 'prati' + 'baddhatvāt'; ends before preserved ' |'. Size matches (58)."
+  },
+  {
+   "id": "I007",
+   "replace": "tvācāryabhadantaVasubandhus tadbhāṣyam akarot | ¶ tāv apy uttamaprajñāva",
+   "reconstruction": "tvācāryabhadantaVasubandhur asya vṛttim akarot | tāv apy uttamaprajñāva",
+   "aksaras": 25,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de las slob dpon btsun pa dbyig gnyen gyis gsan nas 'di'i 'grel pa mdzad de / de gnyis kyang shes rab mchog dang ldan pas (190a-2/3)",
+   "attestations": [
+    {
+     "seg": "D4032 190a-0, 190a-3, 190a-6",
+     "shows": "in this passage 'grel pa consistently = vṛtti ('grel pa la gus pa skye = vṛttyāṃ gauravam utpadyate; mdo dang 'grel pa = sūtravṛtti, preserved 'sūtravṛttigauravotpattiḥ', also legible on the leaf line 5)"
+    }
+   ],
+   "quotation": "",
+   "size": "~25 on the leaf; 25",
+   "rationale": "tasmāc chrutvā (de las ... gsan nas), ācāryabhadanta (slob dpon btsun pa) kept. Changed 'tadbhāṣyam' -> 'asya vṛttim': Tibetan has 'di'i (asya, not de'i = tad-), and the ṭīkā's own term for Vasubandhu's commentary in this whole argument is vṛtti (preserved sūtravṛtti-). Same length. Junction: starts 'tvā' after leaf 'chru' (image line 4 ends '...tasmāc chru'); ends 'prajñāva' before leaf 'n' + ⟪ta⟫ + 'u' (= uttamaprajñāvantau)."
+  },
+  {
+   "id": "I008",
+   "replace": "bhrāntiprativedhadhāraṇopadeśasāmarthyād atra sūtrārtha",
+   "reconstruction": "bhrāntiprativedhadhāraṇopadeśasāmarthyād atra sūtrārtha",
+   "aksaras": 20,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "ma nor bar rtogs pa dang / bzung ba dang ston nus pas 'dir mdo'i don ma nor ba bstan to (190a-3)",
+   "attestations": [
+    {
+     "seg": "dict.py bo ma nor ba",
+     "shows": "avitatha, abhrānta, aviparīta all attested; no ground to replace abhrānti-"
+    }
+   ],
+   "quotation": "",
+   "size": "~20 on the leaf; 20",
+   "rationale": "Fits the Tibetan exactly: rtogs pa / bzung ba / ston = prativedha / dhāraṇa / upadeśa, nus pas = sāmarthyāt, 'dir mdo'i don = atra sūtrārtha[m]. Kept. Junctions: after leaf \"u '\" (prajñāvantau 'bhrānti-); before leaf 'ṃ a' (sūtrārthaṃ abhrāntaṃ)."
+  },
+  {
+   "id": "I009",
+   "replace": "bhrāntaṃ upadiśa",
+   "reconstruction": "bhrāntaṃ upadiśa",
+   "aksaras": 6,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "'dir mdo'i don ma nor ba bstan to (190a-3)",
+   "attestations": [],
+   "quotation": "",
+   "size": "~6 on the leaf; 6",
+   "rationale": "ma nor ba bstan = abhrāntam upadiśataḥ (present 3rd dual, subject tāv); with leaf 't' and the following 'a iti' it gives 'upadiśata iti'. The printed variant 'sūtrārtho 'bhrāntam upadiṣṭa' has a gender mismatch and does not fit the leaf letters 'ṃ a' and 't'. Kept."
+  },
+  {
+   "id": "I010",
+   "replace": "a iti vṛttyāṃ gauravam utpadyate | ¶ evaṃ ye pudgalaprāmāṇikās",
+   "reconstruction": "a iti vṛttyāṃ gauravam utpadyate | evaṃ ye pudgalaprāmāṇikās",
+   "aksaras": 22,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "zhes 'grel pa la gus pa skye ste / de ltar gang dag gang zag tshad mar byed pa de dag ni (190a-3..5)",
+   "attestations": [],
+   "quotation": "",
+   "size": "~23 on the leaf; 22",
+   "rationale": "Fits the Tibetan (zhes = iti, 'grel pa la gus pa skye = vṛttyāṃ gauravam utpadyate, gang zag tshad mar byed pa = pudgalaprāmāṇika). Leaf check: the first legible letters of image line 5 (x ~1800) read 'kās teṣāṃ sū-', which confirms -prāmāṇikās and rules out the printed 'pudgalaṃ pramāṇīkurvanti'. Kept; joins leaf 't' (upadiśat-a) and preserved 'teṣāṃ'."
+  },
+  {
+   "id": "I011",
+   "replace": "ye ca dharmānusāriṇas teṣāṃ sūtravṛttyoḥ śubhārthe 'vabodhaḥ | ¶ niścayaś c",
+   "reconstruction": "ye ca dharmānusāriṇas teṣāṃ sūtravṛttyoḥ śubhārthe 'vabodhaḥ | niścayaś c",
+   "aksaras": 24,
+   "vs_yamaguchi": "same",
+   "confidence": "possible",
+   "tibetan": "gang yang chos la ston [read rton] pa de dag ni mdo dang 'grel pa'i don bzang po khong du chud de / nges pa skyes na (190a-7/8)",
+   "attestations": [],
+   "quotation": "",
+   "size": "~26 on the leaf; 24",
+   "rationale": "dharmānusārin is the counterpart of the preceding pudgalaprāmāṇika (chos la rton pa); sūtravṛttyoḥ = mdo dang 'grel pa'i; śubhārtha = don bzang po; avabodha = khong du chud. nges pa skyes na = niścayaś ced utpadyate, which the leaf letters 'ed utp.d.at' after the lacuna support (against the printed 'jāte ca niścaye'). No attestation found that would improve the wording; kept. Junction: ends 'c' before leaf 'ed'."
+  }
+ ],
+ "notes": "Leaf MAVT_e004_1 (opening of the ṭīkā): only the middle fragment is legible on the photo (8 lines); left fragments are blackened. Legible line starts checked: L2 '...kair anupahatā alpena prayāsena samāpayantīti | atha vā pra', L3 'kārikāśāstrasyāryamaitreyaḥ praṇetā | sa caika', L4 'ṃ gauravam utpadyate | vaktā hy atrāryāsaṅgas tasmāc chru', L5 'kās teṣāṃ sū[...]gauravotpattiḥ'. L1 preserved start looks like '...ti mayāpi uttamajana...' rather than Yamaguchi's 'ity ayam apy aham', not part of any lacuna here. replace fields are the dossier's ⟪⟫ stretches (the dossier text), which differ from Yamaguchi's printed supplements for I003/I004/I007-I011; I003 and I004 are two pieces of one printed bracket."
+}

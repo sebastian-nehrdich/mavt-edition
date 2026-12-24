@@ -1,0 +1,271 @@
+{
+ "batch": "b38",
+ "items": [
+  {
+   "id": "F1040",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.239 l.22: 'trividhaḥ saṃkleśa iti tatra (79,a) kleśaḥ' upright, no footnote. Leaf 78b l7 runs on past the OCR'd part to the right edge: '...etad advaidhīkāram | trividhaḥ saṃkleśa iti tatra', and 79a l1 begins 'kleśaḥ karmajanma'. Nothing lost; the line cutter missed the end of l7."
+  },
+  {
+   "id": "F1045",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 79a l5 ends 'jñānān'; l6 left is flaked (faint remnants x230-650, blank to x860) before 'nābhisaṃskaroti'",
+   "basis": "Print p.240 l.18-19: 'jñānānabhisaṃskāraḥ | yena jñānena karma punarbhavam asya nābhisaṃskaroti' upright, no footnote, so Yamaguchi read it. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1046",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "ndhaś iti kleśasahito mara",
+     "reconstruction": "ndha iti sakleśo mara"
+    }
+   ],
+   "ms_reading": "current image: 79a l6 ends 'punarbhavapra(ba)', next row broken until 'nantaram'; 'ṇabhavaḥ | tasmād a' no longer visible",
+   "print_text": "punarbhavaprabandhaś iti kleśasahito maraṇabhavaḥ | tasmād anaṃtaram",
+   "basis": "Print p.240 l.24-p.241 l.1 upright, fn 6: 'Ms. praba........ṇa'. So the lost stretch is between praba and ṇa(bhavaḥ); 'ṇabhavaḥ | tasmād a' was read by Yamaguchi. Cut our span to that gap."
+  },
+  {
+   "id": "F1047",
+   "italic_ok": false,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "rmāḥ parikalpitātmakatve",
+     "reconstruction": "rmāḥ parikalpitenātma"
+    }
+   ],
+   "ms_reading": "current image: 79a l8 ends 'tatrājātāḥ sarva' (dha not visible); 79b l1 broken at left, first legible '(viṣa)yaṃ vā taj jñānājātiḥ'",
+   "basis": "Print p.241 l.4-5: 'sarvadharmāḥ parikalpitātmakatve(79,b)neti yāj jñānaṃ' all upright (Argon's italics wrong), fn 1: 'Ms. dha........neti'. Lost stretch = between dha and neti; recon cut so that 'parikalpitenātma' + upright 'neti' gives our parikalpitenātmaneti."
+  },
+  {
+   "id": "F1048",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 79b l1 ends 'saptavidhajñānaṃ ya'; l2 broken at left, resumes '(pa)kṣaḥ | etasyaiva' at x840",
+   "basis": "Print p.241 l.9-11: 'saptavidhajñānaṃ yathoktasya saptavidhasya dṛṣṭyādivipakṣasya pratipakṣaḥ' upright, no footnote. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read. (fn 1 'neti' sits in the same broken corner of 79b)."
+  },
+  {
+   "id": "F1049",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 79b l2 ends 'tathatādayo vya'; l3 broken at left, faint '(bhi)r i' then 'ti | ādiśabdāj'",
+   "basis": "Print p.241 l.14-16: 'vyavadānam iti | tatra jñānaśūnyatādibhir iti' upright, no footnote. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1054",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.243 l.1-2: 'nāsvabhāvaḥ kriyate | yato 'nutpanne 'pi pratipakṣe' upright. Leaf 80a l4 ends 'nāsvabhāvaḥ |'; l5 left (missed by the line cutter, which starts at x750) reads 'kriyate | yato 'nutpanne 'pi prati(pa)kṣe'. On the leaf."
+  },
+  {
+   "id": "F1055",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.243 l.5-6: 'etasyāntasya parivarjanārthaṃ madhyamā pratipad yan' upright. Leaf 80a l5 ends 'iti | eta'; l6 left (before the cutter's x750) has faint but legible 'syāntasya parivarjanārthaṃ madhyamā prati(pa)d', then 't | yan na'. On the leaf."
+  },
+  {
+   "id": "F1056",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 80a l6 ends 'svabhāvena dṛṣṭ(i)'; l7 left only faint traces (…nāni?) before 'na dharmān animittān'",
+   "basis": "Print p.243 l.10-11: 'dṛṣṭisvarūpeṇa dharmā eva śūnyāḥ | evaṃ yan nānimittena' upright, no footnote, so read by Yamaguchi. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1057",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "kṣāstitvaṃ ca parikalpitasva",
+     "reconstruction": "kṣāstitvaṃ ca parikalpitasva"
+    },
+    {
+     "replace": "vigataṃ",
+     "reconstruction": "rahitaṃ"
+    }
+   ],
+   "ms_reading": "current image: 80a l7 ends 'tadvipa'; 80b l1 broken at left, first legible '(paridīpi)tādhyāropāpavāda', so 'bhāva' and 'paridīpa' no longer visible",
+   "print_text": "tadvipakṣāstitvaṃ (80,b) ca parikalpitasvabhāvavigataṃ paridīpayann adhyāropāpavādāntapratikṣepaḥ",
+   "basis": "Print p.243 l.15-16 upright, fn 3: 'Ms. tadvipa......bhāva......paridīpa'. Two lost pieces with the island 'bhāva' read; 'paridīpitam iti' is not lost (e-text wording; leaf shows ...tādhyāropa), so our 'darśitam it' drops out."
+  },
+  {
+   "id": "F1058",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "fn 4: Ms. reads 'ity avikalpo 'nta ityaravateti' for 'iti' (cf. our 'ity anuvartate'); current image: 80b l1 ends ''nta itya', l2 broken at left until '(pudga)lo 'sti'",
+   "basis": "Print p.243 l.21: ''nta iti(4) | katham ity ato bravīti pudgalo 'sti' upright; fn 4 gives the manuscript's wording here, so Yamaguchi read the leaf (his 'iti' is an emendation). In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1059",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 80b l2 ends 'na hi'; l3 broken at left, legible from '(ta)smād avaśyaṃ pudgalāstitvaṃ'",
+   "basis": "Print p.244 l.1-2: 'na hi pratipakṣo nirvipakṣo 'sti | tasmād avaśyaṃ' upright, no footnote. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1060",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.244 l.5-6: 'api tu śūnyataiva śūnyeti vistareṇa' upright (fn 2 only a citation note). Leaf 80b l3 ends 'pudgalavināśāya śūnyatā'; l4 left (before cutter's x632) reads 'api tu śūnyataiva śūnyeti vista', then 'reṇa sūtrapāṭhaḥ'. On the leaf."
+  },
+  {
+   "id": "F1062",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 80b l7 left (before x750) only faint traces before 'sātratvād iti'",
+   "print_text": "nirvikalpajñānaviṣayatvāt | na pudgalam ity abhidhānamātratvād iti",
+   "basis": "Print p.244 l.18-19: 'nirvikalpajñānaviṣayatvāt | na pudgalam ity abhidhānamātratvād' upright, fn 5 'Ms. pudgalam iti': Yamaguchi read this on the leaf. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1063",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "śūnyatāṃ ca prahāṇatvena",
+     "reconstruction": "śūnyatāṃ ca prahāṇatvena"
+    }
+   ],
+   "ms_reading": "leaf reads continuously 'dharmān praheyatvena kalpayitvā śūnyatā' (80b l8, to the leaf end) + 'yām uttrāso' (81a l1): 'śūnyatāṃ ca prahāṇatvena' is omitted by the scribe",
+   "basis": "Print p.245 l.3-4 upright, no footnote. Nothing is physically lost: 'kalpayitvā śūnyatā' is on the leaf, so our span ate MS text; the only non-MS words are 'śūnyatāṃ ca prahāṇatvena' (scribal omission, supplied by Yamaguchi silently). Cut to those."
+  },
+  {
+   "id": "F1067",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "na ca dharmāprahāṇena śūnyatā vyavasthānād apanetuṃ śakyate",
+     "reconstruction": "na ca dharmāprahāṇena śūnyatā vyavasthānād apanetuṃ śakyate"
+    }
+   ],
+   "ms_reading": "",
+   "print_text": "[na ca dharme 'prahāṇe śūnyatāvyavasthitād apanetuṃ śakyate]",
+   "basis": "Print p.245 l.22-23 prints the stretch in brackets, fn 7: not in the manuscript, added from the Tibetan. Leaf 81a l4 ends 'apanetuṃ na śakyate |', l5 begins 'na ca dharmaprahāṇena': an omission, not a physical gap. Our span matches the bracketed supplement exactly."
+  },
+  {
+   "id": "F1068",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "tasmiṃs trāsye tasmiṃś ca bhaye yo vikalpayati",
+     "reconstruction": "tasmiṃs trāsye tasmiṃś ca bhaye yo vikalpaḥ"
+    }
+   ],
+   "ms_reading": "fn 1: the Ms. has here 'kalpayanti | tataś ca duḥkhabhīrutayā tebhyo......so 'ntaḥ' (anticipation of the next lines); leaf 81a l6 left shows 'ṣṭaphalaṃ ka(lpa)…', then broken until 'so 'ntaḥ'",
+   "basis": "Print p.246 l.4-6: upright 'aniṣṭaphalam |', fn 1 range 'tasmiṃs … vikalpayati' (Tibet-based in place of the Ms. text), upright 'so 'ntaḥ'. 'ṣṭaphalam' is on the leaf: trim our span to the fn-1 stretch."
+  },
+  {
+   "id": "F1069",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "rūpādibhyas tannimittebhyaś ca",
+     "reconstruction": "rūpādibhyas tannimittebhyaś ca"
+    }
+   ],
+   "ms_reading": "current image: 81a l6 ends 'tebhyo'; l7 broken at left until '(eta)sya vikalpadvayāntasya', so 'bhayāt trasantīti | eta' no longer visible",
+   "basis": "Print p.246 l.9-10 upright, fn 2: 'Ms. tebhyo......bhayāt'. Lost stretch = between tebhyo and bhayāt; 'bhayāt trasantīti | eta' was read by Yamaguchi, so our 'bhayabhītāḥ' drops out."
+  },
+  {
+   "id": "F1070",
+   "italic_ok": false,
+   "italic_print": "svayam eva rūpaśabdagandharasasparśān kṛtvā te",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "svayam eva rūpaśabdagandharasasparśān kṛtvā te",
+     "reconstruction": "svayaṃkṛtai rūpaśabdagandharasasparśais te"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.246 l.14-15: upright 'sarvabālapṛthagjanāḥ (81,b)', italic 'svayam eva … kṛtvā te' (Argon missed 'te'), upright 'bhyaḥ saṃsāre bhrāmyanti'. Leaf 81a l7 ends 'pṛthagjanā(ḥ)'; 81b l1 broken at left. Span ate upright janāḥ and bhyaḥ saṃsāre bhrām; added Yamaguchi's 'te'."
+  },
+  {
+   "id": "F1071",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 81b l1 ends 'mithyāvikalpa'; l2 has a detached fragment '(pra)sṛtāḥ svaya(ṃ)…' at x220-470, then broken until '(bh)rāmyante'",
+   "print_text": "mithyāvikalpaprasṛtāḥ svayaṃ kṛtair iti vikalpitaiḥ saṃsāre bhrāmyante",
+   "basis": "Print p.246 l.19-20 upright, no footnote (print has no second 'svayaṃ'). In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1072",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "current image: 81b l2 ends 'parikalpitav(i)'; l3 left shows '(vi)kalpena saṃkliśyate', then damaged until 'nānayor'",
+   "basis": "Print p.247 l.1-2: 'parikalpitadharmavikalpena saṃkliśyate vikalpakleśatvād ity eke' upright, no footnote. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  },
+  {
+   "id": "F1075",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "print_text": "tam eva māyākāraṃ khādeta | evam eva Kāśyapa yogācāro bhikṣur yad yad evālambanaṃ manaskaroti … parivarjayaṃtīti",
+   "basis": "Print p.247 l.14-19 upright (fn 4 'Ms. ārambaṇa'). Leaf 81b l6 (skipped by the pipeline, which went from l5 to l7) carries the whole stretch: '(kh)ādeta | evam eva Kāśyapa yogācāro … tac cārthābhāvajñānam', l7 begins '(ta)d eva vijñapti'. Nothing lost."
+  },
+  {
+   "id": "F1076",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "81b l7 ends 'bhakṣayed evam' (blank after), 82a l1 begins 'rthābhāvajñānaṃ': the 'a' is not written",
+   "basis": "Print p.247 l.23: 'evam a(82,a)rthābhāvajñānaṃ' upright. Both edges are on the leaf at the folio change; nothing lost."
+  },
+  {
+   "id": "F1081",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "leaf 82a l6 left fragment reads '(vikalp)o 'nta ityādi', not Yamaguchi's 'ity adhikṛtam'; then broken (x510-843) before 'āha'",
+   "basis": "Print p.249 l.4-5: 'avyāpṛtāv api vikalpo 'nta ity adhikṛtam | katham ity ata āha' upright, no footnote. In this part of the print Yamaguchi uses no italics and marks lacunae by footnotes 'Ms. X......Y'; those footnotes show he read letters at edges that are now broken off (e.g. 'neti' at 79b l1, 'ṇa' at 79a l7), so the leaves were more complete for him and his silent upright text counts as read."
+  }
+ ]
+}

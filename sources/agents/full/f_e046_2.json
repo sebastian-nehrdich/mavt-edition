@@ -1,0 +1,307 @@
+{
+ "chunk": "f_e046_2",
+ "lacunae": [
+  {
+   "id": "F0562",
+   "reconstruction": "am | lakṣaṇavijñaptitattvābhyāṃ dharmasāmyam | viśuddhitattvena bodhisāmyam | samyakpratipattita ttv",
+   "aksaras": 32,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "mtshan nyid dang rnam par rig pa'i de kho na gnyis kyis ni chos mnyam pa'o / rnam par dag pa'i de kho nas ni byang chub mnyam pa'o / yang dag par sgrub pa'i de kho nas ni (shes rab mnyam par bstan to) (BO_T06_D4032:255a-1..3)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~67 (margin estimated); Yamaguchi 32, mine 32. The previous line ends on the recto, so the real loss here is the lost left end of line 1 only; 32 is plausible.",
+   "rationale": "Yamaguchi's supplement renders D4032 255a-1..3 term for term (mtshan nyid dang rnam par rig pa'i de kho na = lakṣaṇavijñaptitattva, rnam par dag pa = viśuddhi, yang dag par sgrub pa = samyakpratipatti) and continues the triad pattern of the preserved 'tattvais tribhiḥ sattvasāmyaṃ darśitam'. Kept."
+  },
+  {
+   "id": "F0563",
+   "reconstruction": "tu | bodhiprajñāsāmyam evam ekaikatra pradarśitam iti || prabhedatattvānantaraṃ kauśalyatattvam uddiṣṭam | atas tat pradarśayann āha | kauśalyatattvaṃ darśanapratipakṣeṇety uktam | tat",
+   "aksaras": 61,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "chos rnams mnyam pa gnyis kyis te / de ltar byang chub blo mnyam par / re re rab tu bstan pa yin / rab tu dbye ba'i de kho na'i 'og tu mkhas pa'i de kho na bshad de / de bas na de bstan pa'i phyir / mkhas de kho na ... zhes gsungs zhes bya ba smos so (BO_T06_D4032:255a-6..13)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:674",
+     "shows": "bhāṣya: 'kauśalyatatvaṃ darśanapratipakṣeṇety uktaṃ' (quoted pratīka)"
+    }
+   ],
+   "quotation": "bhāṣya SA_T06_vmvkbh_u:674",
+   "size": "image says ~66 (margin estimated); Yamaguchi 66; mine 61. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Looked at MAVT_e045_2 l1 (x 370-1260): the leaf reads '…ta pradarśitam iti || (circle ornament) || prabhedatattvānantaraṃ kauśalyatattvam uddiṣṭa', so the verse ends 'pradarśitam iti ||' followed by a section mark; Yamaguchi's 'pradarśitam || iti ||' and his heading 'Kauśalyatattvam' are not on the leaf. The akṣara before 'pra' looks like 'ta'/'tra', not 'śaḥ', so I read 'ekaikatra' (metre 8 syllables either way; re re = ekaika); 'dvayena tu' kept for Tibetan 'gnyis kyis te'. The rest (atas tat pradarśayann āha = de bas na de bstan pa'i phyir ... smos so; bhāṣya pratīka exact) as Yamaguchi."
+  },
+  {
+   "id": "F0564",
+   "reconstruction": "ṣu skandhādiṣu daśavidham ātmadarśanam ity ata āha | ekahetutvabhoktṛtvakartṛtvavaśavartane | ādhipatyārthanityatve kleśaśuddhyāśraye 'pi ca || yogitvāmuktamuktatve ātmadarśanam eṣu hi | iti | skandhā",
+   "aksaras": 71,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de'i phyir phung po la sogs pa la bdag tu lta ba rnam pa bcu po de dag ji lta zhe na ... de'i phyir / gcig dang rgyu ... de dag la ni bdag tu lta / zhes bya ba gsungs te / phung po la sogs pa la (BO_T06_D4032:255a-15..24)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:675",
+     "shows": "bhāṣya question 'katham eṣu skandhādiṣu daśavidham ātmadarśanam'"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:676-678",
+     "shows": "kārikā III.15-16ab, with 'ātmadarśanam eṣu hi' (not ātmādarśanam)"
+    }
+   ],
+   "quotation": "bhāṣya SA_T06_vmvkbh_u:675 and kārikā III.15 (vmvkbh_u:676-678)",
+   "size": "image says ~58 (margin estimated); mine 71. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss. The kārikā accounts for most of it, so the length is fixed by the quotation.",
+   "rationale": "The question quotes the bhāṣya, which reads 'katham eṣu skandhādiṣu daśavidham ātmadarśanam', and the Tibetan of this sentence (255a-15) also has 'phung po la sogs pa la'; Yamaguchi dropped 'skandhādiṣu'. In the kārikā Yamaguchi prints 'ātmādarśanam', a misprint against the bhāṣya's 'ātmadarśanam' (metre also requires short a). On MAVT_e045_2 l2 a detached bit at x 105-230 seems to read '…śavidham', supporting 'daśavidham' here."
+  },
+  {
+   "id": "F0565",
+   "reconstruction": "bhāvād asadgrāha ity āha | yady ātmā nāsti kathaṃ grāhyaparatantraḥ san nirviṣayo grāhaḥ pravartata iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt tatpratipakṣeṇa daśavid",
+   "aksaras": 60,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bdag med pa'i phyir med pa la 'dzin pa zhes bya ba smos so / gal te bdag med na gzung ba'i gzhan gyi dbang du gyur pa'i 'dzin pa ji ltar yul med pa la 'jug ce na / 'di ni yul med pa ma yin te / phung po la sogs pa la 'jug go / de'i phyir de dag gi gnyen por phung po la sogs pa la mkhas pa rnam pa bcu bshad do (BO_T06_D4032:255a-25..29)",
+   "attestations": [
+    {
+     "seg": "MAVT_e046_2_l6 (preserved)",
+     "shows": "the ṭīkā's own idiom 'tatpratipakṣeṇa skandhakauśalyam'"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~61 (margin estimated); mine 60. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Only change: Yamaguchi's 'tasmāt yasya pratipakṣeṇa' has a relative without correlative (taken over from the bhāṣya's 'yasya pratipakṣeṇa daśavidhaṃ kauśalyam', vmvkbh_u:680); the Tibetan 'de'i phyir de dag gi gnyen por' = 'tasmāt tatpratipakṣeṇa', the form the ṭīkā uses on the preserved line e046_2 l6. 'yady ātmā nāsti ... pravartata' is preserved on e045_2 l3."
+  },
+  {
+   "id": "F0566",
+   "reconstruction": "tv ātmā san niścīyate | yataḥ skaṃdhādivyatirikta ātmā yuktyā parīkṣyamāṇo nopalabhyate | yad ātmavādinām ātmakriyāsvarūpaṃ tat sarvam api pravartate skandhādiṣv e",
+   "aksaras": 56,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bdag ni yod pa ma yin par nges she na / 'di ltar phung po la sogs pa ma gtogs par bdag ces bya ba rigs pas yongs su brtags na dmigs su med do / bdag tu smra ba dag bdag gi bya ba dang rang bzhin gang yin pa de dag thams cad kyang phung po la sogs pa la 'jug ste (BO_T06_D4032:255a-30..32)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:255a-30",
+     "shows": "ji ltar na 'di phung po la sogs pa la bdag tu 'dzin gyi bdag ni yod pa ma yin par nges she na (nges = niścīyate)"
+    },
+    {
+     "seg": "BO_T06_D4032:255a-32",
+     "shows": "bdag tu smra ba dag bdag gi bya ba dang rang bzhin gang yin pa de dag thams cad kyang phung po la sogs pa la 'jug ste"
+    },
+    {
+     "seg": "BO_T02_D1654:212a-26<>SA_T02_Abhayākaragupta_Buddhakapālatantra-Abhayapaddhati_Chog_2009:1622",
+     "shows": "legs par nges par bya ba = suṣṭhu niścīyate"
+    },
+    {
+     "seg": "SA_T11_Jñānaśrīmitra_Nibandhāvalī:7337",
+     "shows": "citratvād ātmavādinām (genitive plural of the stem ātmavādin, short i)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~61 (margin estimated); mine 56. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "'(ni)ścīyate | yataḥ ... parīkṣyamāṇo no(pa)' is preserved on MAVT_e045_2 l4 (looked: '…ścīyate'), so Yamaguchi's 'nicśiyate' is a misprint for 'niścīyate' (nges). 'ātmavādīnām' corrected to 'ātmavādinām' (stem ātmavādin). Otherwise Yamaguchi kept: it matches the Tibetan clause by clause; 'kriyāsvarūpa' for 'bya ba dang rang bzhin' could be '-svabhāva', but I found no attestation to decide.",
+   "attestations_pre_cite": [],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The only departures are spelling corrections. Tib nges and the pair nges = niścīyate support niścīyate for Yamaguchi's misprint nicśiyate. ātmavādinām is the correct and attested genitive of ātmavādin. Everything else is Yamaguchi's text and follows the Tibetan clause by clause.",
+    "changes": []
+   }
+  },
+  {
+   "id": "F0567",
+   "reconstruction": "r ākārair daśabhir ātmābhiniveśinām ātmagrāhaḥ pravartate nānyair ity ataḥ skandhādikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | yad uta | ekatvagrāha iti pañcopā",
+   "aksaras": 60,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "bdag tu mngon par zhen pa rnams ni rnam pa 'di bcus bdag tu 'dzin pa 'byung gi gzhan dag gis ni ma yin te / de'i phyir phung po la sogs pa la mkhas pa ni bdag tu 'dzin pa thams cad kyi gnyen por rig par bya'o / 'di lta ste / gcig pur 'dzin pa zhes bya ba ni nye bar len pa'i (BO_T06_D4032:255a-34..255b-3)",
+   "attestations": [
+    {
+     "seg": "dict.py rnam pa",
+     "shows": "rnam pa = ākāra (5994), prakāra (1680); vidhi only 73, 'vidha' as independent noun not attested"
+    },
+    {
+     "seg": "SA_T04_sanssr:2158; SA_T06_Asaṅga_Bodhisattvabhūmi:2374",
+     "shows": "'daśabhir ākārair' as an idiom"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~54 (margin estimated); mine 60. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Yamaguchi's 'ebhir vidhair daśabhir' uses 'vidha' as a free noun, which is not Sanskrit; 'rnam pa 'di bcus' is normally 'ebhir daśabhir ākāraiḥ', and 'ebhir ākārair daśabhir' keeps both fixed junctions (e046_2 l5 '…ebhi', e045_2 l5 '…bhir ātmā'). The first akṣara on e045_2 l5 is unclear on the image (OCR 'nn'), so 'possible'. Rest as Yamaguchi, matching 255a-34-255b-3; 'ātmābhiniveśinām ... skandhā' is preserved on e045_2 l5."
+  },
+  {
+   "id": "F0568",
+   "reconstruction": "m | hetutvagrāha iti cakṣurādīnāṃ prayojakatvād ātmani hetutvagrāhaḥ | tatpratipakṣeṇa dhātukauśalyam | evam anyeṣv api vipakṣapratipakṣaṃ vaktavyam | atha vātmataḥ sarvaṃ pravartata ity ayaṃ he",
+   "aksaras": 65,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "rgyur 'dzin pa zhes bya ba ni mig la sogs pas bsgo ba'i phyir bdag la rgyur 'dzin pa ste / de'i gnyen por khams la mkhas pa'o / de bzhin du gzhan dag la yang mi mthun pa'i phyogs dang gnyen po brjod par bya'o / yang na bdag nyid las thams cad 'byung ngo snyam pa 'di ni rgyu(r) 'dzin pa ste (BO_T06_D4032:255b-5..8)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4026:162a-36<>SA_T06_asmahsbu:1353",
+     "shows": "'bdag nyid las' = 'svātmataḥ' (ablative -taḥ)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~56 (margin estimated); mine 65. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Yamaguchi's 'ātmatvāt' ('because of being the self') does not render 'bdag nyid las ... 'byung' ('everything arises from the self'); ablative 'ātmataḥ' does, and it is the smallest change to his text. 'cakṣurādināṃ' corrected to 'cakṣurādīnāṃ'. e046_2 l6 ends '…kauśalyaṃ | h' (looked), compatible with 'hetutvagrāha'; '…ṃ prayojakatvād ... tatpratipakṣeṇa dhāt' is preserved on e045_2 l6."
+  },
+  {
+   "id": "F0569",
+   "reconstruction": "m | atas tat pradarśayann āha | kauśalyatattvaṃ darśanapratipakṣeṇety uktam | tat punaḥ skandhādiṣu kathaṃ daśavidham ātmadarśanam iti na jñāyata ity ataḥ pṛcchati | katham eṣu skandhādiṣu daśavidham ātmadarśanam",
+   "aksaras": 71,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de bas na de bstan pa'i phyir / mkhas de kho na rnam bcu ni / bdag tu lta ba'i gnyen po'o / zhes gsungs zhes bya ba smos so / phung po la sogs pa la bdag tu lta ba rnam pa bcu po de yang ji lta bu yin pa de mi shes nas / de'i phyir phung po la sogs pa la bdag tu lta ba rnam pa bcu po de dag ji lta zhe na (BO_T06_D4032:255a-10..15)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:674",
+     "shows": "pratīka 'kauśalyatatvaṃ darśanapratipakṣeṇety uktaṃ'"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:675",
+     "shows": "'katham eṣu skandhādiṣu daśavidham ātmadarśanam'"
+    }
+   ],
+   "quotation": "bhāṣya SA_T06_vmvkbh_u:674-675",
+   "size": "image says ~62 (margin estimated); mine 71. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Same text as F0563/F0564 (overlap). 'punaḥ skandhādiṣu ... katham e' is preserved on e046_2 l2. Added 'skandhādiṣu' in the bhāṣya question as there (bhāṣya and Tibetan 255a-15). Detached bit on e045_2 l2 at x 105-230 reads like '…śavidham', then rubbed surface, then '…m ity ata āha'."
+  },
+  {
+   "id": "F0570",
+   "reconstruction": "e | ādhipatyārthanityatve kleśaśuddhyāśraye 'pi ca || yogitvāmuktamuktatve ātmadarśanam eṣu hi | iti | skandhādiṣv iti saṃbadhyate | eṣa tu daśavidha ātmāsadgrāha ity ātmano 'bhāvād asadgrāha ity ā",
+   "aksaras": 66,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "bdag po'i don dang rtag pa dang / nyon mongs pa dang dag pa'i gnas / rnal 'byor can dang ma grol grol / de dag la ni bdag tu lta / zhes bya ba gsungs te / phung po la sogs pa la zhes bya bar sbyar ro / bdag med pa la 'dzin pa rnam pa 'di bcu ni zhes bya ba ni bdag med pa'i phyir med pa la 'dzin pa zhes bya ba smos so (BO_T06_D4032:255a-19..25)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:677-679",
+     "shows": "kārikā 'ātmadarśanam eṣu hi'; bhāṣya 'eṣa daśavidha ātmāsadgrāhaḥ' (masculine)"
+    }
+   ],
+   "quotation": "kārikā III.15-16ab and bhāṣya vmvkbh_u:679",
+   "size": "image says ~59 (margin estimated); mine 66. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "'diṣv iti saṃbadhyate | eṣa tu daśavidhātmāsadgrāha ity ātmano 'bhā(v…)' is preserved on e046_2 l3; I looked: the leaf has 'eṣa tu daśavidhātmāsadgrāha', masculine as in the bhāṣya (grāha is masculine), against Yamaguchi's 'eṣā tu daśavidhā'. 'ātmādarśanam' corrected to the kārikā's 'ātmadarśanam'."
+  },
+  {
+   "id": "F0571",
+   "reconstruction": "a iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt tatpratipakṣeṇa daśavidhaṃ skaṃdhādikauśalyam uktam | kathaṃ punaḥ skandhādiṣv evāyam ātmagrāho | na tv ātmā san niśc",
+   "aksaras": 57,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "'di ni yul med pa ma yin te / phung po la sogs pa la 'jug go / de'i phyir de dag gi gnyen por phung po la sogs pa la mkhas pa rnam pa bcu bshad do / ji ltar na 'di phung po la sogs pa la bdag tu 'dzin gyi bdag ni yod pa ma yin par nges she na (BO_T06_D4032:255a-27..30)",
+   "attestations": [
+    {
+     "seg": "MAVT_e046_2_l6 (preserved)",
+     "shows": "'tatpratipakṣeṇa skaṃdhakauśalyam'"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~58 (margin estimated); mine 57. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "Same overlap as F0565/F0566: 'tasmāt tatpratipakṣeṇa' for Tibetan 'de'i phyir de dag gi gnyen por' instead of Yamaguchi's ungrammatical 'tasmāt yasya'. The last piece is 'niś' instead of Yamaguchi's 'nicś' on purpose: the leaf (e045_2 l4, looked) reads '…ścīyate', i.e. niścīyate; Yamaguchi's 'nicśiyate' is a misprint. 'daśavidhaṃ skaṃdhādikauśalyam uktam | kathaṃ punaḥ … na' is preserved on e046_2 l4.",
+   "reconstruction_pre_repair": "a iti | na tv eṣa nirviṣayaḥ | skandhādiṣu pravartate | tasmāt tatpratipakṣeṇa daśavidhaṃ skaṃdhādikauśalyam uktam | kathaṃ punaḥ skandhādiṣv evāyam ātmagrāho | na tv ātmā san niś",
+   "repair_note": "The preserved text after the gap starts 'iyate', so ending 'niś' gives the non-word 'niśiyate'. The leaf has 'ścīyate', so the end must be 'niśc' (niścīyate), which drops Yamaguchi's misprint 'nicś' without losing the 'c'."
+  },
+  {
+   "id": "F0572",
+   "reconstruction": "opalabhyate | yad ātmavādinām ātmakriyāsvarūpaṃ tat sarvam api pravartate skandhādiṣv evety ataḥ skandhādaya evātmagrāhanibandhanam iti pratīyate | ebhir ākārair daśa",
+   "aksaras": 60,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "dmigs su med do / bdag tu smra ba dag bdag gi bya ba dang rang bzhin gang yin pa de dag thams cad kyang phung po la sogs pa la 'jug ste / de'i phyir phung po la sogs pa nyid bdag tu 'dzin pa'i gzhi yin par mngon no / bdag tu mngon par zhen pa rnams ni rnam pa 'di bcus (BO_T06_D4032:255a-31..34)",
+   "attestations": [
+    {
+     "seg": "dict.py rnam pa",
+     "shows": "rnam pa = ākāra/prakāra; 'vidha' not a free noun"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~59 (margin estimated); mine 60. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "'vety ataḥ ... pratīyate | ebhi' is preserved on e046_2 l5. Changes as in F0566/F0567: 'ātmavādinām' (in-stem) for 'ātmavādīnām', 'ebhir ākārair daśa|bhir' for the non-Sanskrit 'ebhir vidhair daśabhir' (rnam pa = ākāra). A possible visarga after 'ebhi' on e046_2 l5 is too unclear to use."
+  },
+  {
+   "id": "F0573",
+   "reconstruction": "dikauśalyaṃ sarvātmagrāhasya pratipakṣatvena veditavyam | yad uta | ekatvagrāha iti pañcopādānaskaṃdheṣu piṇḍātmagrāhataḥ | tatpratipakṣeṇa skaṃdhakauśalyam | hetutvagrāha iti cakṣurādīnā",
+   "aksaras": 65,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "de'i phyir phung po la sogs pa la mkhas pa ni bdag tu 'dzin pa thams cad kyi gnyen por rig par bya'o / 'di lta ste / gcig pur 'dzin pa zhes bya ba ni nye bar len pa'i phung po lnga po dag la ril po'i bdag tu 'dzin pa ste / de'i gnyen por phung po la mkhas pa'o / rgyur 'dzin pa zhes bya ba ni mig la sogs pas (BO_T06_D4032:255b-1..5)",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:2805",
+     "shows": "Yamaguchi: hetutvagrāha iti cakṣurādināṃ (short i)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2806",
+     "shows": "prayojakatvād ātmani hetutvagrāhaḥ"
+    },
+    {
+     "seg": "BO_T06_D4032:255b-5",
+     "shows": "rgyur 'dzin pa zhes bya ba ni mig la sogs pas bsgo ba'i phyir bdag la rgyur 'dzin pa ste"
+    },
+    {
+     "seg": "SA_GK16_andhvc3u:1385",
+     "shows": "cakṣurādīnāṃ viṣayā: genitive plural with long ī"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~65 (margin estimated); mine 65. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss.",
+   "rationale": "'dānaskaṃdheṣu ... skaṃdhakauśalya' is preserved on e046_2 l6. Only change: the last piece 'cakṣurādinā' is corrected to 'cakṣurādīnā(ṃ)' (genitive plural of cakṣurādi has ī); the first visible akṣara on e045_2 l6 is unclear (OCR 'āśaṃ'), so I cannot confirm 'nāṃ' on the leaf.",
+   "attestations_pre_cite": [],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The only change is a spelling correction. Yamaguchi's own text reads 'cakṣurādināṃ', and the correct genitive plural is cakṣurādīnāṃ. Joined with the preserved 'ṃ prayojakatvād' it gives a real word. Rest is Yamaguchi, matching Tibetan 255b-1..5.",
+    "changes": []
+   }
+  },
+  {
+   "id": "F0574",
+   "reconstruction": "hātukauśalyam | evam anyeṣv api vipakṣapratipakṣaṃ vaktavyam | atha vātmataḥ sarvaṃ pravartata ity ayaṃ hetutvagrāhaḥ | yasya ceṣṭam aniṣṭaṃ ceha janmani phalaṃ tasya śubhāśubhasya karmaṇa ātmā hetur iti cetanā hetu",
+   "aksaras": 74,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "de'i gnyen por khams la mkhas pa'o / de bzhin du gzhan dag la yang mi mthun pa'i phyogs dang gnyen po brjod par bya'o / yang na bdag nyid las thams cad 'byung ngo snyam pa 'di ni rgyu(r) 'dzin pa ste / las dge ba dang mi dge ba gang yin pa de'i 'bras bu tshe 'di la 'dod pa dang mi 'dod pa'i rgyu bdag yin par sems pa ni rgyur 'dzin pa'o (BO_T06_D4032:255b-6..9)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4026:162a-36<>SA_T06_asmahsbu:1353",
+     "shows": "'bdag nyid las' = 'svātmataḥ'"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~56 (margin estimated); mine 74. Note: MAVT_e046_2 and MAVT_e045_2 are two pieces of the same verso, side by side on each line (e046_2 left, e045_2 right, a narrow tear between). This dossier lacuna therefore contains text that is preserved on the other piece; the image size is measured from an estimated margin and does not describe the real loss. About 34 of these akṣaras are the preserved e046_2 l7 piece.",
+   "rationale": "'tutvagrāhaḥ | yasya ceṣṭam … śubhāśubhasya' is preserved on e046_2 l7; after it about 10 faint akṣaras run to the edge, which I cannot read (OCR 'phalam | aneka' is not reliable). Change 'ātmatvāt' to 'ātmataḥ' as in F0568. 'iti cetanā' is kept with doubt: 'yin par sems pa' usually renders 'manyate' (e.g. SA_T07_vakobhau:15791), so 'ātmā hetur iti manyate sa hetutvagrāhaḥ' or similar is possible, but the leaf here is unreadable."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e045_2_l1",
+   "yamaguchi": "ekaikaśaḥ pradarśitam || iti ||",
+   "ms": "looked at the image (x 370-820): '…ta pradarśitam iti || (circle ornament) || prabhedatattvānantaraṃ'",
+   "proposed": "ekaikatra pradarśitam iti ||",
+   "basis": "manuscript",
+   "type": "punctuation",
+   "confidence": "probable",
+   "tibetan": "re re rab tu bstan pa yin (255a-8)",
+   "rationale": "The leaf has 'pradarśitam iti ||' with a section ornament, not Yamaguchi's 'pradarśitam || iti ||'; the akṣara before 'pra' looks like 'ta/tra', not 'śaḥ'. Yamaguchi's heading 'Kauśalyatattvam' is editorial and not on the leaf."
+  },
+  {
+   "line": "MAVT_e046_2_l3",
+   "yamaguchi": "eṣā tu daśavidhā ātmāsadgrāha",
+   "ms": "looked at the image: 'eṣa tu daśavidhātmāsadgrāha' (no ā-stroke on ṣa)",
+   "proposed": "eṣa tu daśavidha ātmāsadgrāha",
+   "basis": "manuscript",
+   "type": "form",
+   "confidence": "certain",
+   "tibetan": "bdag med pa la 'dzin pa rnam pa 'di bcu ni (255a-25)",
+   "rationale": "Masculine agreeing with grāha, as the leaf has and as the bhāṣya reads ('eṣa daśavidha ātmāsadgrāhaḥ', SA_T06_vmvkbh_u:679); Yamaguchi's feminine is wrong."
+  },
+  {
+   "line": "MAVT_e045_2_l4",
+   "yamaguchi": "san nicśiyate",
+   "ms": "looked at the image: '…ścīyate' at the left edge",
+   "proposed": "san niścīyate",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "certain",
+   "tibetan": "nges (255a-30)",
+   "rationale": "Yamaguchi's 'nicśiyate' is a misprint; the leaf has 'ścīyate' with long ī, i.e. niścīyate."
+  }
+ ],
+ "notes": "MAVT_e046_2 and MAVT_e045_2 are the left and right pieces of the same verso (each line runs e046_2 piece, narrow tear of ~2-10 akṣaras, e045_2 piece, then the lost right end; line ~97 akṣaras). The dossier treats them as separate sides, so every lacuna here overlaps text preserved on the other piece; I made the overlapping reconstructions identical (F0563/F0569, F0564/F0570, F0565/F0571, F0566/F0572, F0567/F0573, F0568/F0574). The margin-based size estimates are not meaningful for this leaf. The real losses are the tear gaps and the outer ends only. The end of e046_2 l7 (about 10 faint akṣaras after 'śubhāśubhasya') could not be read."
+}

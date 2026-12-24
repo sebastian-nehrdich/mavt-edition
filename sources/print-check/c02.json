@@ -1,0 +1,180 @@
+{
+ "batch": "c02",
+ "items": [
+  {
+   "id": "P0051",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra (paratamtraḥ)"
+  },
+  {
+   "id": "P0052",
+   "print": "taṃtryate",
+   "base_words": "tantryate",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra"
+  },
+  {
+   "id": "P0053",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra"
+  },
+  {
+   "id": "P0054",
+   "print": "hetupratyayapārataṃtryāt",
+   "base_words": "hetupratyayapāratantryāt",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra"
+  },
+  {
+   "id": "P0055",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra"
+  },
+  {
+   "id": "P0056",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "italic evam abhūtaparikalpe, plain m"
+  },
+  {
+   "id": "P0057",
+   "print": "vijñaptimātratopalabdhim āśrityārthānupalabdhir",
+   "base_words": "vijñaptimātratopalabdhiṃ āśrityārthānupalabdhir",
+   "verdict": "base_wrong",
+   "note": "plain m before āśritya; MITRA ācṛ misread of āçri"
+  },
+  {
+   "id": "P0058",
+   "print": "viṣayaṃ",
+   "base_words": "viṣayaṃ",
+   "verdict": "base_ok",
+   "note": "anusvāra clearly printed; Argon wrong"
+  },
+  {
+   "id": "P0059",
+   "print": "viṣayam",
+   "base_words": "viṣayaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m"
+  },
+  {
+   "id": "P0060",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "evam apy, plain m"
+  },
+  {
+   "id": "P0061",
+   "print": "svākārapratibhāsavijñānakāraṇatvena",
+   "base_words": "svākāratratibhāsavijñānakāraṇatvena",
+   "verdict": "base_wrong",
+   "note": "italic p (slightly broken) read as t in base"
+  },
+  {
+   "id": "P0062",
+   "print": "ālambanapratyayo'pīṣyate",
+   "base_words": "ālambanapratyayo'piṣyate",
+   "verdict": "base_wrong",
+   "note": "long ī printed"
+  },
+  {
+   "id": "P0063",
+   "print": "pratītatvād",
+   "base_words": "pratitatvād",
+   "verdict": "base_wrong",
+   "note": "long ī printed"
+  },
+  {
+   "id": "P0064",
+   "print": "pravartaṃte",
+   "base_words": "pravartante",
+   "verdict": "base_wrong",
+   "note": "print has anusvāra"
+  },
+  {
+   "id": "P0065",
+   "print": "tatrāhlādakaparitāpakatvaviśeṣo",
+   "base_words": "tatrāhlādakaparitāpakatvaviśeṣo",
+   "verdict": "base_ok",
+   "note": "ka printed; Argon dropped it"
+  },
+  {
+   "id": "P0066",
+   "print": "tādṛśasvarūpādinā",
+   "base_words": "tādṛśasvarūpādinā",
+   "verdict": "base_ok",
+   "note": "printed tādṛça; OCR noise"
+  },
+  {
+   "id": "P0067",
+   "print": "katham",
+   "base_words": "kathaṃ",
+   "verdict": "base_wrong",
+   "note": "katham ekaṃ, plain m"
+  },
+  {
+   "id": "P0068",
+   "print": "Pravṛttilakṣaṇam",
+   "base_words": "Pravṛttilakṣaṇam",
+   "verdict": "base_ok",
+   "note": "OCR 'g' is the section label (g) of the heading"
+  },
+  {
+   "id": "P0069",
+   "print": "saṃbandhaḥ",
+   "base_words": "sambandhaḥ",
+   "verdict": "base_wrong",
+   "note": "italic saṁbandhaḥ, anusvāra printed"
+  },
+  {
+   "id": "P0070",
+   "print": "sāsravadharmāṇāṃ",
+   "base_words": "sāsravadharmāṇāṃ",
+   "verdict": "base_ok",
+   "note": "a carries a stray acute-like mark before the line-end hyphen, not a macron"
+  },
+  {
+   "id": "P0071",
+   "print": "[ahetupratyayatvāt |] upabhogo",
+   "base_words": "upabhogo",
+   "verdict": "base_wrong",
+   "note": "print has editor's bracketed supplement [ahetupratyayatvāt |] (fn 3, from Tib.) before upabhogo; base omits it"
+  },
+  {
+   "id": "P0072",
+   "print": "śrutacintābhāvanā",
+   "base_words": "aśrutacintābhāvanā",
+   "verdict": "base_wrong",
+   "note": "print: tatprayoga[Tib. 36, a]çrutacintābhāvanā-, no a"
+  },
+  {
+   "id": "P0073",
+   "print": "puṇyānām",
+   "base_words": "puṇyānāṃ",
+   "verdict": "base_wrong",
+   "note": "printed in brackets [puṇyānām] (editor's supplement, fn 5), plain m"
+  },
+  {
+   "id": "P0074",
+   "print": "bījam",
+   "base_words": "bījaṃ",
+   "verdict": "base_wrong",
+   "note": "bījam ādhīyate, plain m"
+  },
+  {
+   "id": "P0075",
+   "print": "ṣaḍāyatanāvasthāyām evāśrayaparipūritāt",
+   "base_words": "ṣaḍāyatanāvasthāyāṃ evāśrayaparipūritāt",
+   "verdict": "base_wrong",
+   "note": "plain m; MITRA ṣṛ misread"
+  }
+ ]
+}

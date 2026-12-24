@@ -1,0 +1,267 @@
+{
+ "batch": "b00",
+ "items": [
+  {
+   "id": "I001",
+   "italic_ok": false,
+   "italic_print": "uttamajanā hi prāyaśo guruṃ śraddhādevatāṃ cābhyarcya karma",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l1",
+   "aksaras": 21,
+   "basis": "Print: italic to karma, 'su pravartanta' upright (Argon took 'su'). MAVT_e004_1 is a fragment of folio 1b (8 lines, only a central piece legible; the pipeline excludes this side). It is the opening of l1, left of the legible piece (which reads madhyāntavibhāgasūtrabhāṣyaṃ cikīrṣus tatpraṇetur vaktuś ca pūjāṃ); the leaf there is dark, illegible patches."
+  },
+  {
+   "id": "I002",
+   "italic_ok": false,
+   "italic_print": "kṛtvā tadarthavibhāgāya prayukta iti pratipādayann āha | śāstrasyāsya praṇetāram ityādi | evaṃ kṛtvā ko guṇaḥ prāpyata iti | guṇavadbhyo hitakāribhyaś ca pūjayānānā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l1",
+   "aksaras": 57,
+   "basis": "Print: italic from kṛtvā to pūjayānānā, 'm eṣāṃ' upright (Argon ends at pūjayā). The legible piece of e004_1 l1 breaks off right after 'vaktuś ca pūjāṃ'; the stretch runs over the lost end of l1 into the start of l2 (Yamaguchi n.4 Ms. ....yeṣāṃ)."
+  },
+  {
+   "id": "I003",
+   "italic_ok": false,
+   "italic_print": "praṇetṛvaktṛvṛttiṣu gauravotpādanārtham āha | śāstrasyāsya praṇetāram iti sarvam | tatra praṇetrā vaktum upadiṣṭāt sūtre gaurava",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l2",
+   "aksaras": 45,
+   "basis": "Print: one italic stretch from praṇetṛvaktṛ° (after upright 'pravacanāt sūtra') to 'sūtre gaurava', 'm utpadyate' upright; Argon split it because the e-text has Stanley's 'praṇetroktapradarśanāt'. On e004_1 the l2 piece (…anupahatān alpena prayāsena samāpayantīti atha vā…) breaks off about here (n.6 Ms. praṇeyapravacanāt); the stretch is in the lost end of l2 / start of l3.",
+   "print_text": "praṇetṛvaktṛvṛttiṣu gauravotpādanārtham āha | śāstrasyāsya praṇetāram iti sarvam | tatra praṇetrā vaktum upadiṣṭāt sūtre gauravam"
+  },
+  {
+   "id": "I004",
+   "italic_ok": false,
+   "italic_print": "tatra praṇetrā vaktum upadiṣṭāt sūtre gaurava",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l3",
+   "aksaras": 16,
+   "basis": "Same print stretch as I003: 'tatra praṇetrā vaktum upadiṣṭāt sūtre gaurava' all italic, final 'm' upright; Argon's upright 'an' is an e-text mismatch. Lost before the legible l3 piece, which begins at 'kārikāśāstrasyāryamaitreya praṇetā sa caika'.",
+   "print_text": "tatra praṇetrā vaktum upadiṣṭāt sūtre gauravam"
+  },
+  {
+   "id": "I005",
+   "italic_ok": false,
+   "italic_print": "tipratibaddhāt sarvabodhisattvābhijñādhāraṇīpratisaṃvitsamādhīndriyakṣāntivimokṣaiḥ paramampāraṃgataḥ sarvāsu bodhisattvabhūmiṣu niḥśeṣam api pralīṇāvaraṇaḥ",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l3",
+   "aksaras": 58,
+   "basis": "Print: 'jā' upright, italic from 'tipratibaddhāt' (Argon starts at baddhāt) to pralīṇāvaraṇaḥ. The legible l3 piece ends at 'sa caika(jā)' at the break; the stretch is in the lost end of l3 / start of l4."
+  },
+  {
+   "id": "I006",
+   "italic_ok": false,
+   "italic_print": "vaktṛsamādānadvāreṇa vṛttyāṃ",
+   "status": "unclear",
+   "ms_place": "MAVT_e004_1_l4",
+   "aksaras": 0,
+   "basis": "Print: 'vaktṛsamādānadvāreṇa vṛttyāṃ' all italic (Argon missed vaktṛsamādāna); 'gauravam utpadyate | vaktā punar atrācārya Asaṅgas' upright though n.2 says Ms. vaktra......śayāsaṅgas. It falls at or just left of the legible l4 piece (which ends …saṅgas tasmāc chu); the photo is too blurred to say whether any of its letters survive.",
+   "print_text": "vaktṛsamādānadvāreṇa vṛttyāṃ"
+  },
+  {
+   "id": "I007",
+   "italic_ok": true,
+   "italic_print": "tvācāryabhadantaVasubandhus tadbhāṣyam akarot | tāv apy uttamaprajñāvato",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l4",
+   "aksaras": 25,
+   "basis": "Print: 'tasmāc chru' upright, italic from 'tvācārya'; the italic runs on without a break through I010. The legible l4 piece ends '…saṅgas tasmāc chu' at the break (n.3 Ms. chu......): lost end of l4.",
+   "print_text": "tvācāryabhadantaVasubandhus tadbhāṣyam akarot | tāv apy uttamaprajñāvato"
+  },
+  {
+   "id": "I008",
+   "italic_ok": false,
+   "italic_print": "'bhrāntiprativedhadhāraṇopadeśasāmarthyād atra sūtrārtho",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l5",
+   "aksaras": 20,
+   "basis": "Print: continuous italic from tvācārya (I007) to pramāṇīkurvanti (I010); Argon's upright 'n', 'u', 'ṃ a', 't' come from the e-text's different wording. Lost part of the leaf between the l4 break (chu) and the legible l5 piece (…bhās teṣāṃ sūtra).",
+   "print_text": "'bhrāntiprativedhadhāraṇopadeśasāmarthyād atra sūtrārtho"
+  },
+  {
+   "id": "I009",
+   "italic_ok": false,
+   "italic_print": "'bhrāntam upadiṣṭa",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l5",
+   "aksaras": 6,
+   "basis": "Print: 'atra sūtrārtho 'bhrāntam upadiṣṭa iti' all italic, part of the I007-I010 stretch. In the lost part of the leaf before the legible l5 piece.",
+   "print_text": "'bhrāntam upadiṣṭa"
+  },
+  {
+   "id": "I010",
+   "italic_ok": false,
+   "italic_print": "iti vṛttyāṃ gauravam utpadyate | evaṃ ye pudgalaṃ pramāṇīkurvanti",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l5",
+   "aksaras": 23,
+   "basis": "Print: italic to 'pramāṇīkurvanti', 'teṣāṃ' upright. Lost before the legible l5 piece, which starts '…bhās teṣāṃ sūtra' (= n.4 Ms. ......bhās teṣāṃ): the leaf reads '-bhās' where Yamaguchi prints the end of pramāṇīkurvanti.",
+   "print_text": "iti vṛttyāṃ gauravam utpadyate | evaṃ ye pudgalaṃ pramāṇīkurvanti"
+  },
+  {
+   "id": "I011",
+   "italic_ok": true,
+   "italic_print": "ye ca dharmānusāriṇas teṣāṃ sūtravṛttyoḥ śubhārthe 'vabodhaḥ | jāte ca niścaye",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l5",
+   "aksaras": 26,
+   "basis": "Print: 'pattiḥ |' upright, italic from 'ye ca' and on without a break to the 'i' of 'idam' (I012-I016 are the same stretch). The legible l5 piece ends at about '…gauravotpattiḥ |'; lost end of l5 / start of l6.",
+   "print_text": "ye ca dharmānusāriṇas teṣāṃ sūtravṛttyoḥ śubhārthe 'vabodhaḥ | jāte ca niścaye"
+  },
+  {
+   "id": "I012",
+   "italic_ok": false,
+   "italic_print": "iyaṃ praṇetur vaktuś ca pratītya",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 11,
+   "basis": "Print: 'jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti praṇetṛvaktṛgauravotpattiḥ' is one italic stretch; Argon's upright bits come from the e-text's different (Stanley) wording. It is in the lost part of the leaf between the l5 break and the legible l6 piece, which begins '(i)dam idānī(ṃ)'.",
+   "print_text": "jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti"
+  },
+  {
+   "id": "I013",
+   "italic_ok": false,
+   "italic_print": "prabhāvanā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 4,
+   "basis": "Print: 'jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti praṇetṛvaktṛgauravotpattiḥ' is one italic stretch; Argon's upright bits come from the e-text's different (Stanley) wording. It is in the lost part of the leaf between the l5 break and the legible l6 piece, which begins '(i)dam idānī(ṃ)'.",
+   "print_text": "jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti"
+  },
+  {
+   "id": "I014",
+   "italic_ok": false,
+   "italic_print": "na tu tarkāgamamātreṇa prabhāvaneti",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 14,
+   "basis": "Print: 'jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti praṇetṛvaktṛgauravotpattiḥ' is one italic stretch; Argon's upright bits come from the e-text's different (Stanley) wording. It is in the lost part of the leaf between the l5 break and the legible l6 piece, which begins '(i)dam idānī(ṃ)'.",
+   "print_text": "jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti"
+  },
+  {
+   "id": "I015",
+   "italic_ok": false,
+   "italic_print": "prabhāvaneti",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 5,
+   "basis": "Print: 'jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti praṇetṛvaktṛgauravotpattiḥ' is one italic stretch; Argon's upright bits come from the e-text's different (Stanley) wording. It is in the lost part of the leaf between the l5 break and the legible l6 piece, which begins '(i)dam idānī(ṃ)'.",
+   "print_text": "jāte ca niścaye iyaṃ praṇetur vaktuś ca pratītya prabhāvanā na tu tarkāgamamātreṇa prabhāvaneti"
+  },
+  {
+   "id": "I016",
+   "italic_ok": false,
+   "italic_print": "praṇetṛvaktṛgauravotpattiḥ | i",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 11,
+   "basis": "Print: italic to the end of 'gauravotpattiḥ |' plus the initial 'i' of 'idam' ('dam idānīṃ' upright). The legible l6 piece starts with 'damidānī', so the edge matches the print exactly.",
+   "print_text": "praṇetṛvaktṛgauravotpattiḥ | idam"
+  },
+  {
+   "id": "I017",
+   "italic_ok": true,
+   "italic_print": "ceti nāmapadavyañjanakāyaprabhāsā vijñaptayaḥ śāstram | atha vā lokottarajñānaprāpakaśabdaviśeṣaprabhāsā vijñaptayaḥ śāstram | kathaṃ vi",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l6",
+   "aksaras": 49,
+   "basis": "Print: 'śāstraṃ kiṃ' upright, italic 'ceti … kathaṃ vi', 'jñaptayaḥ' upright (n.7 Ms. ......jñaptayā). The legible l6 piece ends '…śāstraṃ ki(ṃ)' at the break; lost end of l6 / start of l7."
+  },
+  {
+   "id": "I018",
+   "italic_ok": false,
+   "italic_print": "tra doṣaḥ | śiṣyadhārmiko hi śīlasamādhiprajñāviśeṣotpāditatvāt kāyavāṅmanasāṃ saṃbhārānutpattikarmaṇo nivartate saṃbhārotpattikarmaṇi ca pravartate | atha vā",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l7",
+   "aksaras": 58,
+   "basis": "Print: 'prajñaptīnāṃ nā' upright, italic from 'tra doṣaḥ' (Argon missed it) to 'atha vā', then 'śāstralakṣaṇasya' upright. Position by line spacing: lost end of l7 / start of l8 after the legible l7 piece; the edge letters of that piece cannot be read on this photo.",
+   "print_text": "nātra doṣaḥ | śiṣyadhārmiko hi śīlasamādhiprajñāviśeṣotpāditatvāt kāyavāṅmanasāṃ saṃbhārānutpattikarmaṇo nivartate saṃbhārotpattikarmaṇi ca pravartate | atha vā śāstralakṣaṇasya śāsanāc chāstram"
+  },
+  {
+   "id": "I019",
+   "italic_ok": true,
+   "italic_print": "vidhatīvraduḥkhabhītāyāś ca durgater bhavāc ca saṃtrāyate | tasmāt kleśāripuśāsanād bhavadurgatisaṃtārāc ca",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e004_1_l8",
+   "aksaras": 38,
+   "basis": "Print: 'nirantaradīrghavi' upright, italic to 'saṃtārāc ca', then '(2,a)': folio 2a = MAVT_e005_1, which begins 'stulakṣaṇam'. This is the lost end of the last line of 1b, after the legible l8 piece (…nirantaradīrgha…)."
+  },
+  {
+   "id": "F0001",
+   "italic_ok": true,
+   "italic_print": "etad dvayaṃ cānyamateṣu nāsti || asyeti triyānadvāreṇa saptavastusaṃ",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "t trāṇaguṇāc ca śāstram etad dvayaṃ cānyamateṣu nāsti || asyeti triyānadvāreṇa saptavastusaṃ",
+     "reconstruction": "t trāṇaguṇāc ca śāstram etad dvayaṃ cānyamateṣu nāsti || asyeti triyānadvāreṇa saptavastusaṃ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Yamaguchi prints 'tac chāsanāt [trāṇa]guṇāc ca śāstram' upright, but MS l1 plainly ends 'tac chāsanā' at the broken right edge, so the upright 'guṇāc ca śāstram' is lost too. l2 starts 'grahasya', matching the end of the italic at 'saptavastusaṃ'. Our span already fits the leaf."
+  },
+  {
+   "id": "F0002",
+   "italic_ok": false,
+   "italic_print": "rvāṇam iti sugataḥ",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "s tathāpi \"pra\"śabdasaṃyogād karaṇe draṣṭavyaḥ | uktaṃ hi upasargeṇa dhātvartho balād anyatra nīyate |",
+     "reconstruction": "s tathāpi praśabdasaṃyogāt karaṇe draṣṭavyaḥ | uktaṃ hi | upasargeṇa dhātvartho balād anyatra nīyate |"
+    },
+    {
+     "replace": "gataḥ savāsanākleśāvaraṇāj jñeyāvaranāc cāpratiṣṭhitaṃ nirvāṇam iti sugataḥ | sa ca sa",
+     "reconstruction": "gataḥ savāsanakleśāvaraṇāj jñeyāvaraṇāc cāpratiṣṭhitaṃ nirvāṇam iti sugataḥ | sa ca sa"
+    }
+   ],
+   "ms_reading": "MS l3 (pieces p04 + p03, the latter filed by the pipeline as l9) reads 'gaṅgāsalilamādhuryaṃ sāgareṇa yathāmbhasā | abhyarhyety abhyarcyābhitaḥ purataḥ sākṣād iva sthitam arhitvā arcayitvā kāyavāṅmanobhiḥ | sugatātmajam iti suṣṭhu' (Yamaguchi n.6 moves the abhyarhyeti phrase to p.5). l4 begins 'rthaṃ savāsanāvaraṇaprahīṇaḥ' where Yamaguchi has '(sa)rvavāsanā°' (his n.2).",
+   "print_text": "s tathāpi \"pra\"śabdasaṃyogād viśeṣārthako draṣṭavyaḥ | uktaṃ hi upasargeṇa dhātvartho balād anyatra nīyate | … gataḥ savāsanākleśāvaraṇāj jñeyāvaraṇāc cāpratiṣṭhitaṃ nirvāṇam iti sugataḥ | sa ca sa",
+   "basis": "The 217-letter span wrongly takes in MS line 3, which survives (left 'gaṅgāsalila…purataḥ', right 'sākṣād iva…suṣṭhu'). Lost: the broken end of l2 after 'prāpaṇārtha' up to the verse's 'nīyate |', and the end of l3 after 'suṣṭhu' up to l4 'rthaṃ'. The print's italic is only 'rvāṇam iti sugataḥ' ('ni' upright). Yamaguchi prints the rest upright with Ms. readings in nn.5, 7, 1, but on this photo it is beyond the break."
+  },
+  {
+   "id": "F0003",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "rvārthacaraṇasamartho nirvikalpakajñānaviśeṣātmakaḥ sugataḥ | tadātmatvaṃ viśuddhitathatā |  tatprabhā",
+     "reconstruction": "rvārthakaraṇasamartho nirvikalpajñānaviśeṣātmakaḥ sugataḥ | tadātmā viśuddhā tathatā | tatprabhā"
+    }
+   ],
+   "ms_reading": "",
+   "print_text": "rvārtha[ca]raṇasamartho nirvikalpakajñānaviśeṣātmakaḥ sugataḥ | [tadātmatvaṃ viśuddhitathatā |] tajjani",
+   "basis": "No italics in the print: Yamaguchi prints it upright, with [ca] and the Tibetan-based [tadātmatvaṃ viśuddhitathatā |] in brackets, and 'tajjanitatvān'. On the leaf l4 breaks off after 'anābhogena sa' and l5 begins 'vitatvān' (which supports the e-text's tatprabhāvitatvān), so the whole stretch is lost and our span fits both edges."
+  },
+  {
+   "id": "F0004",
+   "italic_ok": true,
+   "italic_print": "pratilābhād iti | evaṃ sati bodhisattvasya daśamabhūmau pratiṣṭhitasya",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "gatavaṃśe tadātmakavastupratilābhād iti | evaṃ sati bodhisattvasya daśamabhūmau pratiṣṭhitasya",
+     "reconstruction": "gatakule tadātmakadharmapratilambhād iti | tasmād bodhisattvasya daśamyāṃ bhūmau pratiṣṭhitasya"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: 'tathāgatavaṃśe tadātmakavastu' upright inside the n.4 range (Ms. tathā......), with the italic from 'pratilābhād' to 'pratiṣṭhitasya'. On the leaf l5 ends 'ta' plus a faint 'thā' at the broken edge, so 'tathā' is on the leaf and 'gatavaṃśe tadātmakavastu' is lost although printed upright. l6 begins 'sarvākāraṃ', matching the end of the italic."
+  },
+  {
+   "id": "F0005",
+   "italic_ok": false,
+   "italic_print": "tasyaiva śāstrapraṇayanasyāvabodhasaṃpat pradarśitā lābhasatkāranirape",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "| atra sugatātmaja iti śāstrapraṇetus tattvāvabodhasampan nirdiṣṭā lābhasatkāranirape",
+     "reconstruction": "| atra sugatātmaja iti śāstrapraṇetus tattvāvabodhasampan nirdiṣṭā lābhasatkāranirape"
+    }
+   ],
+   "ms_reading": "",
+   "print_text": "| atra hi sugatātmajas tasyaiva śāstrapraṇayanasyāvabodhasaṃpat pradarśitā lābhasatkāranirape",
+   "basis": "Print: 'viśeṣaḥ |' upright (n.6 Ms. viśeṣaḥ...), 'atra hi sugatātmajas' upright inside the n.6 range, italic 'tasyaiva … lābhasatkāranirape', then 'kṣasya śāstrapraṇetṛtvena' upright. On the leaf l6 ends 'viśeṣa(ḥ)' at the break and l7 begins 'kṣasya śāstrapraṇetṛtvena', so our span wrongly ate 'ḥ' and 'kṣasya śāstra'."
+  }
+ ]
+}

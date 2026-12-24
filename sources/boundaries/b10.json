@@ -1,0 +1,351 @@
+{
+ "batch": "b10",
+ "items": [
+  {
+   "id": "F0301",
+   "italic_ok": false,
+   "italic_print": "vipākāvaraṇam apāyādayaḥ | tatrotpannasyāryadharmotpattibhāgo nāsti | teṣāṃ kle",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "vipākāvaraṇam apāyādayaḥ | tatrotpannasyāryadharmotpattibhāgo nāsti | teṣāṃ kle",
+     "reconstruction": "vipākāvaraṇam apāyādayaḥ | tatrotpannasyāryadharmotpattibhāgo nāsti | teṣāṃ kle"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright apāyaniyamanam |, italic vipā...teṣāṃ kle (Argon missed kle), upright śakarmajanmanām. Leaf e027_2_l1 ends apāyaniyamanaṃ, e026_2_l2 begins śakarmajanmanām."
+  },
+  {
+   "id": "F0296",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "kṛtsnam | vimuktiparipācinyāḥ prajñā",
+     "reconstruction": "kṛtsnam | vimuktiparipācinyāḥ prajñā"
+    }
+   ],
+   "ms_reading": "e026_2_l2 shows after na punaḥ, past a gap, the letters nyeviti (Yamaguchi n.3, OCR 'anyatreti'), not in the Tibetan; e027_2_l2 begins yāḥ |",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print has no italics here: upright na punaḥ kṛtsnam | vimuktiparipācanaparijñāyā inside note 3 (Ms. na punaḥ......nyeviti......yāḥ). Leaf e026_2_l2 ends na punaḥ, e027_2_l2 begins (prajñ)āyāḥ.",
+   "print_text": "kṛtsnam | vimuktiparipācanaparijñā"
+  },
+  {
+   "id": "F0302",
+   "italic_ok": false,
+   "italic_print": "akarmaṇyatā | nirvedhabhāgīyāvasthāyā 'prāptatvād iti ke cit | anye",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "akarmaṇyatā | nirvedhabhāgīyāvasthāyā 'prāptatvād iti ke cit | anye",
+     "reconstruction": "akarmaṇyatā | nirvedhabhāgīyāvasthāyā 'prāptatvād ity eke | anye"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright prajñāyā, italic akarmaṇyatā ... anye (Argon missed akarma), upright tv āhuḥ. Leaf e027_2_l2 ends prajñāyā, e026_2_l3 begins tv āhuḥ."
+  },
+  {
+   "id": "F0297",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "yor aparipakvatā tattvād",
+     "reconstruction": "yor aparipakvatā tattvād"
+    }
+   ],
+   "ms_reading": "e027_2_l3 begins with an akṣara Yamaguchi read vi (vigama) for dhi",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright, inside note 4 (Ms. ta........vigama). Leaf e026_2_l3 ends dvitīyā | and, right of the string hole, ta; e027_2_l3 begins (dh/v)igamāyogyatā."
+  },
+  {
+   "id": "F0303",
+   "italic_ok": false,
+   "italic_print": "bhāratvād yathākramam iti | kim atrāvaraṇam | darśanaheyakleśasya puṣṭavāsanā kleśāvara",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "bhāratvād yathākramam iti | kim atrāvaraṇam | darśanaheyakleśavāsanāparipuṣṭiḥ kleśāvara",
+     "reconstruction": "bhāratvād yathākramam iti | kim atrāvaraṇam | darśanaheyakleśavāsanāpuṣṭiḥ kleśāvara"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright cāparipūrṇasaṃ, italic bhāratvād ... kleśāvara, upright ṇādīnām; Argon pieces are off because the e-text has Stanley's wording. Leaf e027_2_l3 ends pūrṇasaṃ, e026_2_l4 begins ṇādīnām.",
+   "print_text": "bhāratvād yathākramam iti | kim atrāvaraṇam | darśanaheyakleśasya puṣṭavāsanā kleśāvara"
+  },
+  {
+   "id": "F0298",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "tā ca | ā",
+     "reconstruction": "tā ca | ā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright, inside note 5 (Ms. °pūrṇa......varaṇa°). Leaf e026_2_l4 ends sambhārāpa + (past the string hole) ripūrṇa; e027_2_l4 begins varaṇaprahāṇam."
+  },
+  {
+   "id": "F0304",
+   "italic_ok": false,
+   "italic_print": "prahāṇam | āvaraṇapratipakṣād anāvaraṇaṃ bhāvanāmārgaḥ | tasya trīṇi | saha",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "varaṇaprahāṇam | āvaraṇapratipakṣād anāvaraṇaṃ bhāvanāmārgaḥ | tasya trīṇi | saha",
+     "reconstruction": "varaṇaprahāṇam | āvaraṇapratipakṣād anāvaraṇaṃ bhāvanāmārgaḥ | tasya trīṇi | saha"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: italic prahāṇam ... tasya trīṇi | saha (Argon stopped at trī), upright jadauṣṭhulyaṃ. Leaf e027_2_l4 ends 'nenetyā at the broken edge, so Yamaguchi's upright varaṇa is plainly lost and stays in the span; e026_2_l5 begins jadauṣṭhulyaṃ. The e-text after saha has the running head 'Āvaraṇaparicchedo dvitīyaḥ' spliced into bhāvanāheya (OCR error, outside the span)."
+  },
+  {
+   "id": "F0299",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "or utkarṣā",
+     "reconstruction": "or agrā"
+    }
+   ],
+   "ms_reading": "leaf has dharmadhātu (Yamaguchi n.1), not dharmadhātor",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright dharmadhātuprasthārthādi with note 1 (Ms. °dhātu.......rtha°), no italics; the e-text has Stanley's dhātor utkarṣārthādi. Leaf e026_2_l5 ends ādīnāṃ + (past the hole) dharmadhā(tu); e027_2_l5 begins rthaprativedha. Our span ate upright ṃ dharmadhāt and rthād.",
+   "print_text": "dharmadhātuprasthārthādi"
+  },
+  {
+   "id": "F0305",
+   "italic_ok": false,
+   "italic_print": "ripuṣṭabījam | kausīdyaṃ mohāṃśikād ālasyāc cittaṃ nābhyutsahate | pramādo hi vi",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "bījaparipoṣaḥ | kausīdyaṃ ālasyo mohāṃśikaś cetaso 'nabhyutsāhaḥ | pramādaś ca vi",
+     "reconstruction": "bījaparipoṣaḥ | kausīdyam ālasyaṃ mohāṃśikaś cetaso 'nabhyutsāhaḥ | pramādaś ca vi"
+    }
+   ],
+   "ms_reading": "leaf ends sanniviṣṭaṃ pa (as Yamaguchi's upright), not sanniviṣṭa-bīja",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright saṃniviṣṭaṃ pa, italic ripuṣṭabījam ... pramādo hi vi, upright ṣayavyāsaṅgaḥ; the e-text has Stanley's rewording, so the cut is after sanniviṣṭa. Leaf e027_2_l5 ends sanniviṣṭaṃ pa, e026_2_l6 begins ṣayavyāsaṅgaḥ.",
+   "print_text": "ripuṣṭabījam | kausīdyaṃ mohāṃśikād ālasyāc cittaṃ nābhyutsahate | pramādo hi vi"
+  },
+  {
+   "id": "F0300",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "usīdyāc ca mārgaṃ",
+     "reconstruction": "usīdyāc ca mārgaṃ"
+    }
+   ],
+   "ms_reading": "leaf: lyāt kā (Yamaguchi reads kā) before the break",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright kausīdyāc ca mārgaṃ inside note 4 (Ms. kā......na), no italics. Leaf e026_2_l6 ends tatra dauṣṭhulyāt kā(u), e027_2_l6 begins (ṃ) na bhāvayati."
+  },
+  {
+   "id": "F0306",
+   "italic_ok": false,
+   "italic_print": "trayam | pariṇates trīṇy āvaraṇāni yaiś cittam anyatra pariṇāmayatīti | tatra pariṇatir hy utpannā",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "trayam | pariṇates trīṇy āvaraṇāni yaiś cittaṃ anyatra pariṇāmayatīti | tatra pariṇatir hy utpannā",
+     "reconstruction": "trayam | pariṇates trīṇi yair anyatra cittaṃ pariṇāmayati nānuttarasyāṃ samyaksaṃbodhāv iti | tatra pariṇatir utpannā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright etad eva, italic trayam ... utpannā (Argon stopped at utpann), upright nāṃ kuśala. Leaf e027_2_l6 ends eta(d eva under a stain), e026_2_l7 begins nāṃ kuśalamūlānāṃ."
+  },
+  {
+   "id": "F0308",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "racittatā",
+     "reconstruction": "racittatā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright 'nudāracittatā inside note 6 (Ms. °nuda........kva), no italics. Leaf e027_1_l1 ends līnacittatā 'nuda, e028_1_l1 begins | kva buddhatvaṃ."
+  },
+  {
+   "id": "F0314",
+   "italic_ok": false,
+   "italic_print": "sugatau cittaṃ pariṇāmayati | līnacittatayā śrāvakādiyāne pariṇāmayati | kim atrāvaraṇam | bhavabhogatṛṣṇā",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "sugatau cittaṃ pariṇāmayati | līnacittatayā śrāvakādiyāne pariṇāmayati | kim atrāvaraṇam | bhavabhogatṛṣṇā",
+     "reconstruction": "sugatau cittaṃ pariṇāmayati | līnacittatayā śrāvakayāne pariṇāmayati | kim atrāvaraṇam | bhavabhogatṛṣṇā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright bhogasaktyā ca, italic sugatau ... bhavabhogatṛṣṇā, upright kausīdyam. Leaf e028_1_l1 ends bhogasaktyā ca, then a dark stain with no readable akṣaras, so the span starts at su (added sugatau cittaṃ pa from Yamaguchi); e027_1_l2 begins kausīdyam."
+  },
+  {
+   "id": "F0309",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "bodhisattvadha",
+     "reconstruction": "bodhisattvadha"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright buddhabodhisattvadharmeṣv (notes 8, 9), no italics. Leaf e027_1_l2 ends gambhīrodāreṣu ca buddha, e028_1_l2 begins rmeṣv adhimuktir."
+  },
+  {
+   "id": "F0315",
+   "italic_ok": false,
+   "italic_print": "dgalasya bhrāntyāvagamo vacanaṃ ca | śīlasamādhiprajñādiguṇasya vāsaṃpratyayaḥ | anadhimuktir",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "dgalasya bhrāntyāvagamo vacanaṃ ca | śīlasamādhiprajñādiguṇasya vāsaṃpratyayaḥ | anadhimuktir",
+     "reconstruction": "dgalasyāviparītāvagame vacane ca śīlasamādhiprajñādiguṇe cāsaṃpratyayaḥ | anadhimuktir"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright pu, italic dgalasya ... anadhimuktir, upright dharme. Leaf e028_1_l2 ends abhidhāyinaḥ pu, e027_1_l3 begins (dha)rme gambhīrodāra. Our span ate the u of pu."
+  },
+  {
+   "id": "F0310",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "thāśabdaṃ v",
+     "reconstruction": "thārutav"
+    }
+   ],
+   "ms_reading": "leaf: vā 'saṃpratya (not cā-); after the hole yaḥ | ya; next fragment line ni/vi-cāraṇā",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright yathāśabdaṃ vicāraṇā inside note 1 (Ms. ya......nivāraṇā), no italics. Leaf e027_1_l3 ends vā 'saṃpratya; right of the string hole (R piece listed under l4) stand yaḥ | ya; e028_1_l3 begins (vi)cāraṇā, read nivāraṇā by Yamaguchi."
+  },
+  {
+   "id": "F0316",
+   "italic_ok": false,
+   "italic_print": "ādayati na ābhiprāyikārthatattvam avagacchati | tasmād anutpannādyartha anadhimuktiḥ",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "ādayati na tv ābhiprāyikārthatattvam avagacchati | tasmād anutpannādyartha anadhimuktiḥ",
+     "reconstruction": "ādayati na tv ābhiprāyikārthatattvam avagacchati | tasmād anutpannādyarthe 'nadhimuktiḥ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright pratip, italic ādayati ... anadhimuktiḥ (Argon split it and left tiḥ out), upright | kim. Leaf e028_1_l3 ends pratipa, e027_1_l4 begins kim atrāvaraṇam.",
+   "print_text": "ādayati na cābhiprāyikārthatattvam avagacchati | tasmād anutpannādyartha anadhimuktiḥ"
+  },
+  {
+   "id": "F0311",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "shift",
+   "pieces": [
+    {
+     "replace": "ṇavipakṣabhū",
+     "reconstruction": "ṇavipakṣabhū"
+    }
+   ],
+   "ms_reading": "after the hole the leaf has vicāra (read nitīru by Yamaguchi)",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright, inside note 2 (Ms. arthanitīru......taṃ), no italics. Leaf e027_1_l4 ends ābhiprāyikārtha and right of the hole has vicāra (Yamaguchi's nitīru; R piece listed under l5); e028_1_l4 begins taṃ ceti. So vicāra is on the leaf and bhū is lost."
+  },
+  {
+   "id": "F0317",
+   "italic_ok": false,
+   "italic_print": "tikārtham anyasyānugrahārthaṃ vā dharmaṃ deśayati | agauravaṃ saddharme | acitrīkāraḥ",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "tikārtham anyānugrahārthaṃ vā dharmaṃ deśayati | agauravaṃ saddharme | acitrīkāraḥ",
+     "reconstruction": "tikārtham anyānugrahārthaṃ vā dharmaṃ deśayati | saddharme 'gauravam acitrīkāraḥ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright saddharmasthi, italic tikārtham ... acitrīkāraḥ (Argon missed ti), upright tenānya. Leaf e028_1_l4 ends saddharmmasthi, e027_1_l5 begins tenānyasantānā. Our span ate the upright thi.",
+   "print_text": "tikārtham anyasyānugrahārthaṃ vā dharmaṃ deśayati | agauravaṃ saddharme | acitrīkāraḥ"
+  },
+  {
+   "id": "F0312",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "citrīkār",
+     "reconstruction": "citrīkār",
+     "anchor_before": "lābhasatkārapūjāyāṃ gauravaṃ "
+    }
+   ],
+   "ms_reading": "after the hole the leaf has ravaṃ",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright gauravaṃ citrīkāraḥ, note 3 (citrīkāraḥ is broken off in the MS), no italics. Leaf e027_1_l5 ends pūjāyāṃ gau and right of the hole has ravaṃ (R piece listed under l6, OCR '26'); e028_1_l5 begins (kār)aḥ saddharma. NB 'citrīkār' also occurs in acitrīkāraḥ about 70 letters before: the right occurrence directly follows 'lābhasatkārapūjāyāṃ gauravaṃ '."
+  },
+  {
+   "id": "F0318",
+   "italic_ok": false,
+   "italic_print": "āśaṅkā | tasmāl lābhādivyavadhānaṃ bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārādhyavasāne 'py avidyamā",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "āśāṅkā | tasmāl lābhādikṣyavadhānaṃ bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārā dhyavasāne 'py avidyamā",
+     "reconstruction": "āśaṅkā | tasmāl lābhādyantarāyo bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārādhyavasāne 'py avidyamā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright bhaviṣyatīty, italic āśaṅkā ... avidyamā, upright ne sattveṣv. Leaf e028_1_l5 ends bhaviṣyat(ī) under a stain (Yamaguchi upright, kept), e027_1_l6 begins ne sattveṣu. The e-text has OCR errors (āśāṅkā, lābhādikṣyavadhānaṃ, lābhasatkārā dhyavasāne).",
+   "print_text": "āśaṅkā | tasmāl lābhādivyavadhānaṃ bhaviṣyatīti bhītito dharmaṃ na deśayati | lābhasatkārādhyavasāne 'py avidyamā"
+  },
+  {
+   "id": "F0313",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "khenāpakriyate | kim atrāvaraṇa",
+     "reconstruction": "khenāpakriyate | kim atrāvaraṇa"
+    }
+   ],
+   "ms_reading": "leaf has sa(ttva)duḥ (Yamaguchi: savuddhaḥ) before the break",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright sattvaduḥkhenāpakriyate | kim atrāvaraṇam inside note 5 (Ms. savuddhaḥ......ma), no italics. Leaf e027_1_l6 runs on past nahyakāru(ṇikaḥ) with damaged traces to sa(ttva)duḥ (R piece listed under l7, OCR 'sakṛtaḥśatai'); e028_1_l6 begins m agauravaṃ."
+  },
+  {
+   "id": "F0319",
+   "italic_ok": false,
+   "italic_print": "ṇy āvaraṇānīti vaśitvaṃ hi sarveṣāṃ cittavaśitvānāṃ prāptir buddhatvaṃ vaśitvam | tasya trīṇy āvaraṇā",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "ṇy āvaraṇānīti vaśitvasya cittasarvākāravaśitvaprāptitvād buddhatvaṃ vaśitvaṃ | tasya trīṇy āvaraṇā",
+     "reconstruction": "ṇi | cittasarvākāravaśitvaprāpter buddhatvaṃ vaśitvam | tasya trīṇy āvaraṇā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Leaf 23 is two fragments (e026_2/e027_2 or e027_1/e028_1) whose lines alternate in the text; our span ran from one fragment line to the next line of the same fragment and so swallowed the other fragment's line. Cut to the gap right after the previous line only (the other gap belongs to the paired item). Print: upright vaśitvasya trī, italic ṇy āvaraṇānīti ... trīṇy āvaraṇā, upright ni punar. Leaf e028_1_l6 ends vaśitvasya trī, e027_1_l7 begins ni punar. Our span ate upright a trī.",
+   "print_text": "ṇy āvaraṇānīti vaśitvaṃ hi sarveṣāṃ cittavaśitvānāṃ prāptir buddhatvaṃ vaśitvam | tasya trīṇy āvaraṇā"
+  },
+  {
+   "id": "F0321",
+   "italic_ok": false,
+   "italic_print": "rmotpannād bhavati | svadarśanaparāmarśasthitatvād akalyāṇamitrāśritatvād vā yair aviprati",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "rmaprabhavanāt | svadarśanaparāmarśasthitatvād akalyāṇamitrāśritatvād vā yair aviprati",
+     "reconstruction": "rmaprabhavanāt | svayaṃdṛṣṭiparāmarśasthitatvād akalyāṇamitrāśritatvād vā yair aviprati"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: upright saṃvartanīyaka, italic rmotpannād bhavati ... yair aviprati, upright sārair; Argon is fragmented because the e-text has Stanley's karmaprabhavanāt. Leaf e028_2_l1 ends saṃvartanīyaka, e028_2_l2 begins sārair mahāyāna. Span extended by r.",
+   "print_text": "rmotpannād bhavati | svadarśanaparāmarśasthitatvād akalyāṇamitrāśritatvād vā yair aviprati"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "chunk": "m01",
+ "lacunae": [
+  {
+   "id": "I012",
+   "replace": "e sa praṇetṛvaktrāvabodhād ap",
+   "reconstruction": "e sa praṇetṛvaktravabodhād ap",
+   "aksaras": 11,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-8 nges pa skyes na 'di mdzad pa dang 'chad pa yang rtogs pas rab tu phye ba yin gyi/",
+   "attestations": [
+    {
+     "seg": "BO_K05_D0010:249a-11 <> SA_K03_psp_2-3u:177",
+     "shows": "rab tu phye ba = prabhāvita (asaṃskṛtaprabhāvitam), so the verb that follows is right"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:13",
+     "shows": "śubhārthe 'vabodhaḥ renders khong du chud (190a-7), so avabodha for rtogs pa fits Sthiramati's wording in the same passage"
+    }
+   ],
+   "quotation": "",
+   "size": "Dossier gives 11 akṣaras. e sa pra ṇe tṛ va ktra vo dhā dap comes to 11.",
+   "rationale": "Leaf MAVT_e004_1 is badly damaged: only a right-hand fragment is legible. Its lines 5-7 read '(prāmāṇi)kās teṣāṃ sūtra...' (line 5), '(i)dam idānīṃ ... śāstraṃ ki' (line 6, the right end), '...(vijña)ptīnāṃ nā[hole]...ṣyaśāsanāc chāstra(m) |' (line 7, the right end). The left fragments are too dark to read, so the whole sentence niścayaś ced ... gauravotpattiḥ has to be rebuilt from the Tibetan. The Tibetan 'di (sa, the niścaya) mdzad pa dang 'chad pa (praṇetṛvaktṛ) yang rtogs pas (avabodhād api) is matched by Yamaguchi's wording, which I keep. The only change is sandhi: inside a compound vaktṛ + avabodha gives vaktravabodha, not vaktrāvabodha. The junctions utpadyat|e and ap|i are unchanged."
+  },
+  {
+   "id": "I013",
+   "replace": "prabhāv",
+   "reconstruction": "prabhāv",
+   "aksaras": 3,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-8 nges pa skyes na 'di mdzad pa dang 'chad pa yang rtogs pas rab tu phye ba yin gyi/",
+   "attestations": [
+    {
+     "seg": "BO_K05_D0010:249a-11 <> SA_K03_psp_2-3u:177",
+     "shows": "rab tu phye ba = prabhāvita"
+    }
+   ],
+   "quotation": "",
+   "size": "Dossier gives about 4 akṣaras. pra bhā (+v of vito) is about 3, which fits.",
+   "rationale": "rab tu phye ba yin = prabhāvito bhavati. The same verb comes back in the parallel clause na tu ... prabhāvito bhavati (I014), so I keep Yamaguchi's supplement. The leaf is unreadable here (dark left fragment)."
+  },
+  {
+   "id": "I014",
+   "replace": "na tu tarkāgamamātreṇa prabhāv",
+   "reconstruction": "na tu tarkāgamamātreṇa prabhāv",
+   "aksaras": 11,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-9 rtog ge dang lung tsam gyis rab tu phye bar ni zad do zhes mdzad pa dang / 'chad pa la gus pa skye'o/",
+   "attestations": [
+    {
+     "seg": "SA_GK23_ilx_hh_kalhana_rajatarangini:4668",
+     "shows": "tarkāgama is an attested pair (tarkāgamaparīkṣaṇam)"
+    },
+    {
+     "seg": "BO_K05_D0010:249a-11 <> SA_K03_psp_2-3u:177",
+     "shows": "rab tu phye ba = prabhāvita"
+    }
+   ],
+   "quotation": "",
+   "size": "Dossier gives about 14 akṣaras, rough. My count is 11.",
+   "rationale": "rtog ge dang lung tsam gyis = tarkāgamamātreṇa, and rab tu phye bar = prabhāvito. The Tibetan ni zad do (for the negation) is odd, but the contrast with ...yin gyi demands na tu. I keep Yamaguchi's text and the junction prabhāv|ito."
+  },
+  {
+   "id": "I015",
+   "replace": "avat",
+   "reconstruction": "avat",
+   "aksaras": 2,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-9 rtog ge dang lung tsam gyis rab tu phye bar ni zad do zhes mdzad pa dang / 'chad pa la gus pa skye'o/",
+   "attestations": [],
+   "quotation": "",
+   "size": "Dossier gives about 5 akṣaras (rough). The text needs only 2 (va-ta of bhavatīti).",
+   "rationale": "The junctions bh|avat|īt fix this as bhavatīti: Tibetan rab tu phye bar ... zad do zhes, a finite verb followed by iti. No other wording fits the preserved letters. The measured space is probably too large because the left fragment is distorted."
+  },
+  {
+   "id": "I016",
+   "replace": "i praṇetṛvaktṛgauravotpattiḥ | ¶ ida",
+   "reconstruction": "i praṇetṛvaktṛgauravotpattiḥ | ¶ ida",
+   "aksaras": 12,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-9 ... zhes mdzad pa dang / 'chad pa la gus pa skye'o/ / | 190a-11 da ni bstan bcos kyi rang bzhin ci 'dra ba ...",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:12",
+     "shows": "the preserved parallel conclusion teṣāṃ sūtravṛttigauravotpattiḥ (gus pa skye'o) has the same structure"
+    }
+   ],
+   "quotation": "",
+   "size": "Dossier gives about 11 akṣaras. My count is 12.",
+   "rationale": "zhes = iti, mdzad pa dang 'chad pa la gus pa skye'o = praṇetṛvaktṛgauravotpattiḥ, built like the preserved sūtravṛttigauravotpattiḥ. Then da ni = idam idānīṃ. On the leaf the right fragment of line 6 starts with '-dam idānīṃ', so the end of the supplement (ida + ṃ idānīṃ) is consistent. I keep the junction 'ida'."
+  },
+  {
+   "id": "I017",
+   "replace": "ceti nāmapadavyañjanakāyaprabhāsā vijñaptayaḥ śāstram | ¶ atha vā lokottarajñānaprāpakaśabdaviśeṣaprabhāsā vijñaptayaḥ śāstram | ¶ kathaṃ vi",
+   "reconstruction": "ceti nāmapadavyañjanakāyaprabhāsā vijñaptayaḥ śāstram | ¶ atha vā lokottarajñānaprāpakaśabdaviśeṣaprabhāsā vijñaptayaḥ śāstram | ¶ kathaṃ vi",
+   "aksaras": 50,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-11 ... ci'i phyir bstan bcos zhes bya ba 'di bshad par bya'o/ / 190a-13 ming dang tshig dang yi ge'i tshogs su snang ba'i rnam par rig pa rnams ni bstan bcos so/ / 190a-14 yang na 'jig rten las 'das pa'i ye shes thob par byed pa'i sgra'i khyad par du snang ba'i rnam par rig pa rnams bstan bcos so/ / 190a-15 rnam par rig pa rnams ji ltar mdzad cing brjod ce na/",
+   "attestations": [],
+   "quotation": "",
+   "size": "Dossier gives about 49 akṣaras. My count is 50.",
+   "rationale": "The right end of line 6 on the leaf reads 'śāstraṃ ki', which matches the preserved 'śāstraṃ kiṃ' + ceti (ci'i phyir bstan bcos zhes bya ba). Each Tibetan clause maps onto Yamaguchi's text: ming dang tshig dang yi ge'i tshogs = nāmapadavyañjanakāya, snang ba'i rnam par rig pa rnams = prabhāsā vijñaptayaḥ, 'jig rten las 'das pa'i ye shes thob par byed pa'i sgra'i khyad par = lokottarajñānaprāpakaśabdaviśeṣa, and ji ltar = kathaṃ before the preserved vijñaptayaḥ praṇīyanta ucyante vā. The length fits exactly. No change."
+  },
+  {
+   "id": "I018",
+   "replace": "śiṣyaśāsano hi śīlasamādhiprajñāviśeṣotpāditatvāt kāyavāṅmanasāṃ  ¶ saṃbhārānutpattikarmaṇo nivartate saṃbhār otpattikarmaṇi ca pravartate | ¶ atha vā",
+   "reconstruction": "śiṣyaśāsanāc chāstram | ¶ śiṣyaśāsanaṃ hi śīlasamādhiprajñāviśeṣotpādanāt kāyavāṅmanasām asabhyāt karmaṇo nivartanaṃ sabhye ca karmaṇi pravartanam | ¶ atha vā",
+   "aksaras": 55,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-17 slob ma 'chos pa'i phyir bstan bcos te/ 190a-18 slob ma 'chos pa ni tshul khrims dang / ting nge 'dzin dang / shes rab kyi khyad par bskyed pa'i phyir/ 190a-21 lus dang ngag dang yid tshogs par mi 'byung ba'i las las bzlog pa dang / tshogs par 'byung ba'i las la 'jug pa'o/ / 190a-23 yang na ...",
+   "attestations": [
+    {
+     "seg": "BO_T07_D4091:96a-2 <> SA_T07_vakobhau1:27",
+     "shows": "slob ma 'chos pa'i phyir bstan bcos so = śiṣyaśāsanāc chāstram (AKBh 1.1, the standard etymology of śāstra)"
+    },
+    {
+     "seg": "SA_T07_yabhkvyu:341",
+     "shows": "Yaśomitra quotes 'śiṣyaśāsanāc chāstram iti'"
+    },
+    {
+     "seg": "BO_T06_D4053:114b-13 <> SA_T06_abhsubhu:4435",
+     "shows": "tshogs par 'byung ba ma yin pa = asabhya (ASBh)"
+    },
+    {
+     "seg": "BO_K01_D0002:4a-22 <> SA_K01_prmosu_u:72",
+     "shows": "tshogs par mi dbyung ba = asabhya (Prātimokṣa)"
+    },
+    {
+     "seg": "BO_T08_D4117:90a-18 <> SA_K01_vinsutru:5776",
+     "shows": "tshogs par dbyung ba = sabhya"
+    }
+   ],
+   "quotation": "śiṣyaśāsanāc chāstram (AKBh ad 1.1)",
+   "size": "Dossier gives about 58 akṣaras (the line 7 hole plus the lost left end of line 8). My count is 55.",
+   "rationale": "(1) The missing sentence: Tibetan 190a-17 slob ma 'chos pa'i phyir bstan bcos te is the AKBh etymology śiṣyaśāsanāc chāstram, and Yamaguchi leaves it out. On the leaf, the right end of line 7 (after the hole that follows 'ptīnāṃ nā') reads '...ṣyaśāsanāc chāstra(m) |'. So this sentence is physically attested, and only 'śi' may be lost. (2) slob ma 'chos pa ni = śiṣyaśāsanaṃ (neuter, the topic being defined), not Yamaguchi's 'śiṣyaśāsano'. I keep his 'hi', since nothing argues against it. (3) bskyed pa'i phyir = utpādanāt (active, 'because it produces'), not utpāditatvāt. (4) tshogs par (mi) 'byung ba is the Tibetan calque for (a)sabhya, 'fit for an assembly, proper' (ASBh, Prātimokṣa, Vinayasūtra pairs). So the contrast is asabhyāt karmaṇaḥ / sabhye karmaṇi, not saṃbhārānutpatti-/saṃbhārotpatti-karman. The MITRA dictionary's 'sambhāra-utpatti-karman (2)' for this phrase probably derives from Yamaguchi's own retranslation and is not independent evidence. (5) bzlog pa dang ... 'jug pa'o is nominal, so: nivartanaṃ ... pravartanam, with kāyavāṅmanasām as the genitive (lus dang ngag dang yid). Junctions: nātra doṣaḥ | before and 'atha vā' before the preserved śāstralakṣaṇayogāc are unchanged."
+  },
+  {
+   "id": "I019",
+   "replace": "vidhatīvraduḥkhabhītāyāś ca durgater bhavāc ca saṃtrāyate | ¶ tasmāt kleśāripuśāsanād bhavadurgatisaṃtārāc ca",
+   "reconstruction": "vidhatīvraduḥkhabhīṣaṇāyāś ca durgater bhavāc ca saṃtrāyate | ¶ tasmāt kleśaripuśāsanād durgatibhavatrāṇāc ca",
+   "aksaras": 38,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:190a-24 ... bar chad med pa yun ring ba'i sdug bsngal drag po sna tshogs kyis 'jigs pa'i ngan song rnams dang / srid pa las skyob pa gang yin pa de ni bstan bcos kyi mtshan nyid do/ / 190a-27 de'i phyir nyon mongs pa'i dgra 'chos pa dang / ngan 'gro dang srid 190b-0 pa las skyob pas bstan bcos kyi mtshan nyid de/ ; verse 190b-4..6 nyon mongs dgra rnams ma lus 'chos pa dang / ngan 'gro srid las skyob pa gang yin pa/ chos skyob yon tan phyir na bstan bcos te/",
+   "attestations": [
+    {
+     "seg": "SA_T04_canprasu1:10",
+     "shows": "the verse quoted next in the ṭīkā: yac chāsti ca kleśaripūn aśeṣān santrāyate durgatito bhavāc ca (kleśaripu, not kleśāripu; durgati before bhava; saṃtrāyate)"
+    },
+    {
+     "seg": "SA_T04_canprasu1:11",
+     "shows": "tac chāsanāt trāṇaguṇāc ca śāstram: the noun for skyob pa is trāṇa"
+    },
+    {
+     "seg": "SA_T07_Sthiramati_Tattvartha-ch1a-Odani2024:12",
+     "shows": "Sthiramati's own explanation of the same etymology: kleśaśāsanād durgatibhayatrāṇāc śāstraṃ (trāṇa, durgati first)"
+    }
+   ],
+   "quotation": "verse yac chāsti kleśaripūn aśeṣān saṃtrāyate durgatito bhavāc ca | tac chāsanāt trāṇaguṇāc ca śāstram (190b-4..7), on which this sentence is built",
+   "size": "Dossier gives about 38 akṣaras. My count is 38.",
+   "rationale": "I keep Yamaguchi's structure and saṃtrāyate (verse). I make three changes. (1) 'jigs pa'i ngan song: the durgati is frightening (sdug bsngal ... kyis 'jigs pa, 'fearsome through suffering'), not frightened. MITRA dictionary 'jigs pa sense 3 gives bhīṣaṇa (10) and bhayānaka (2), so -duḥkhabhīṣaṇāyāḥ replaces -duḥkhabhītāyāḥ. (2) nyon mongs pa'i dgra = kleśaripu (verse kleśaripūn). Yamaguchi's kleśāripu doubles ari+ripu. (3) ngan 'gro dang srid pa las skyob pas = durgatibhavatrāṇāt. The order follows the Tibetan, the preceding clause and the verse, and trāṇa follows the verse trāṇaguṇāt and Sthiramati's Tattvārthā durgatibhayatrāṇāt. Yamaguchi's saṃtāra (from tṝ, 'crossing') is a different root. The junctions nirantaradīrghavi|vidha... and 'ca' before the preserved śāstralakṣaṇam are unchanged."
+  },
+  {
+   "id": "I020",
+   "replace": "ṇātmakatvāt | ¶ upabhoge saṃjñāyāṃ ca prerakāḥ saṃskārā v",
+   "reconstruction": "ṇātmakatvāt | ¶ upabhoge saṃjñāyāṃ ca prerakāḥ saṃskārā v",
+   "aksaras": 18,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "BO_T06_D4032:206a-9 bde ba la sogs pa'i bye brag 'dzin pa'i bdag nyid kyi phyir tshor ba yongs su spyod pa ni 'du shes / nye bar spyod pa dang / 'du shes la rnam par shes pa 'jug par byed pa dag ni 'du byed rnams te/ 206a-11 sems pa dang yid la byed pa la sogs pa'o/",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:94",
+     "shows": "the bhāṣya on MAV 1.9: prerakāḥ saṃskārā vijñānasya cetanāmanaskārādayaḥ"
+    },
+    {
+     "seg": "BO_T06_D4027:3a-42 <> SA_T06_vmvkbh_u:94",
+     "shows": "the bhāṣya's Tibetan rnam par shes pa 'jug par byed pa dag ni 'du byed rnams te / sems pa dang yid la byed pa la sogs pa'o is identical with the ṭīkā's, so the ṭīkā quotes the bhāṣya wording"
+    }
+   ],
+   "quotation": "prerakāḥ saṃskārā vijñānasya (MAVBh ad 1.9)",
+   "size": "Dossier gives about 38 akṣaras. The text has 18. The leaf is not broken here (see rationale).",
+   "rationale": "Leaf intact here. Lines 4 and 5 of MAVT_e014_2 both begin at the normal left margin (x≈220). The end of line 4 reads '...paricchedaḥ saṃjñā | sukhādiviśeṣodgra(ha)'. Line 5 begins at the margin with an abraded but present text, of which I can make out '-ṇātmakatvā(t) |'. So this is not a physical lacuna. The 38-akṣara estimate came from the line cutter not placing the start of line 5. The wording is what the Tibetan and the bhāṣya require: 'du shes la = saṃjñāyāṃ, and prerakāḥ saṃskārā v|ijñānasya is the bhāṣya quotation, with 'v' joining the preserved 'ijñānasya'. Yamaguchi's printed variant 'vijñānapravartakāḥ saṃskārāḥ' is not the bhāṣya wording. I keep the text unchanged. Confidence is 'probable' rather than 'certain' because I could not read line 5 letter by letter."
+  },
+  {
+   "id": "I021",
+   "replace": "yā iti | ¶  tatra saṃskārā yat kāyikaṃ karma vācikaṃ mānasaṃ ca puṇyāpuṇyāniñjyasvarūpam | ¶ tat punarbhavam abhisaṃskarotīti saṃskāraḥ | ¶ aropitaṃ ropayatīty arthaḥ",
+   "reconstruction": "yā iti | ¶ tatra saṃskārā yat kāyavāṅmanaḥkarma puṇyāpuṇyāniñjyasvabhāvam | ¶ tat punarbhavam abhisaṃskarotīti saṃskāraḥ | ¶ aropitaṃ ropayatīty arthaḥ",
+   "aksaras": 51,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "BO_T06_D4032:206b-17 de'i phyir 'du byed rnams kyis rnam par shes pa la las kyi bag chags zhes bya ba smos so/ / 206b-18 de la 'du byed rnams ni lus dang ngag dang yid kyi las bsod nams dang / bsod nams ma yin pa dang / mi g.yo ba'i ngo bo nyid gang yin pa'o/ / 206b-21 de ni yang srid pa mngon par 'du byed pas 'du byed de/ 206b-22 ma btab pa 'debs zhes bya ba'i tha tshig go/",
+   "attestations": [
+    {
+     "seg": "SA_T06_n1394u:4669",
+     "shows": "YBh: puṇyāpuṇyāniñjyaṃ kāyavāṅmanaḥkarma kṛtaṃ (a single compound for lus dang ngag dang yid kyi las, with the same triad)"
+    },
+    {
+     "seg": "SA_T06_pskvbhu:1036",
+     "shows": "Sthiramati (PSkV) spells puṇyāpuṇyāniñjya-"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:101",
+     "shows": "bhāṣya: ropaṇāt saṃskārair vijñāne karmavāsanāyāḥ pratiṣṭhāpanāt (the pratīka ending karmavāsanāyā iti and the gloss ropayati)"
+    }
+   ],
+   "quotation": "pratīka of MAVBh ad 1.10: saṃskārair vijñāne karmavāsanāyā(ḥ)",
+   "size": "Dossier gives about 55 akṣaras. My count is 51 (Yamaguchi's is about 57). Both fit.",
+   "rationale": "Line 2 of MAVT_e015_1 is not broken. It is heavily abraded and dark from the margin to about the middle, so the text is physically there but I cannot read it letter by letter. The reconstruction therefore rests on the Tibetan. I keep 'yā iti' (junction with karmavāsanā-), the gloss tat punarbhavam abhisaṃskarotīti saṃskāraḥ (yang srid pa mngon par 'du byed pas 'du byed) and aropitaṃ ropayatīty arthaḥ (ma btab pa 'debs zhes bya ba'i tha tshig). I make two changes, each backed by the Tibetan. (1) lus dang ngag dang yid kyi las is one compound with a single genitive, as in the YBh's puṇyāpuṇyāniñjyaṃ kāyavāṅmanaḥkarma. Yamaguchi's kāyikaṃ karma vācikaṃ mānasaṃ ca would be lus kyi las dang ngag gi ... (2) ngo bo nyid is the standard rendering of svabhāva, while svarūpa is usually rang gi ngo bo, so the word becomes -svabhāvam. The second change is less certain than the first. The junction arthaḥ + preserved '| tad eva ca' is unchanged."
+  }
+ ],
+ "notes": "I012-I017 lie on MAVT_e004_1, of which only a right-hand fragment is legible. The left fragments are too dark to read. The right ends of lines 5-7 confirm the line breaks and add one reading: line 7 ends '...ṣyaśāsanāc chāstra(m) |', the AKBh etymology śiṣyaśāsanāc chāstram, which Yamaguchi leaves out (now restored in I018). The right end of line 5 shows a group I read roughly as '...tyādi 4 |', which I could not fit to the text. I020 (MAVT_e014_2) and I021 (MAVT_e015_1) are not physical breaks: the lines start at the normal margin. I020 is legible enough to confirm the start of line 5. I021's line is abraded and could not be read."
+}

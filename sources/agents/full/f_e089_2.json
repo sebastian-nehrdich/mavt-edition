@@ -1,0 +1,76 @@
+{
+  "chunk": "f_e089_2",
+  "lacunae": [
+    {
+      "id": "F1117",
+      "reconstruction": "manaskārāviparyāsena viparyāsanidānam ālayavijñānāhitaṃ dvay",
+      "aksaras": 25,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "yid la byed pa la phyin ci ma log pas phyin ci log gi gzhi kun gzhi rnam par shes pa la gnyis su mngon par zhen pa'i sa bon bsags pa (BO_T06_D4032:318a-2)",
+      "attestations": [
+        {"seg": "SA_T06_vmvkbh_u:1385", "shows": "bhāṣya: manaskārāviparyāsena viparyāsanidānaṃ parivarjayati (the ṭīkā repeats this, adding ālayavijñānāhitaṃ dvayābhiniveśabījaṃ as gloss of nidāna)"},
+        {"seg": "SA_T06_sthtvbh:773", "shows": "Sthiramati's own idiom: ālayavijñāne sāmarthyam āhitaṃ, supporting āhita for 'bsags pa' with ālayavijñāna"},
+        {"seg": "BO_T06_D4049:45b-25<>SA_T06_asabhs_u:57", "shows": "'de'i sa bon bsags pa ... kun gzhi rnam par shes pa' = bījam upacitam ālayavijñānaṃ (upacita is the alternative; not adopted, Sthiramati's āhita kept)"}
+      ],
+      "quotation": "Madhyāntavibhāgabhāṣya ad MAV V (SA_T06_vmvkbh_u:1385): manaskārāviparyāsena viparyāsanidānaṃ",
+      "size": "image says ~38 (dossier); my own measure from the leaf is ~25 (row 1 begins x~760, the margin implied by row 2 lies near x -240 at ~40 px/akṣara); mine 25. One to eight more akṣaras (the end of the arthāviparyāsa sentence on the lost preceding folio) may stand before manaskārā",
+      "rationale": "The dossier's 'before' (…buddhakṣetra, = 316a, prev. line MAVT_e049_1_l8) is a misalignment: Yamaguchi's text jumps from seg 5044 to 5190, and the text between (D4032 316b-318a) is on lost folios, so his opening pieces 'ṃ darśayatīti | ataś cittakarmaṇyatā kṣetrapariśuddhisamudāgamaḥ | mdo' do not belong to this line and are dropped deliberately (check.py first-piece warning is therefore expected). The stretch on this line is the bhāṣya pratīka plus gloss as in Yamaguchi; only the sandhi nidānaṃ ālaya- is corrected to nidānam ālaya-. On the image a faint akṣara like 'taṃ' is legible just before dvayā (x~750), compatible with -āhitaṃ (or -upacitaṃ)."
+    },
+    {
+      "id": "F1118",
+      "reconstruction": "lāparahitaṃ dharmasvalakṣaṇaviṣayaṃ mārgaṃ bhāvayati | sāmānyalakṣaṇāviparyāsena vyavadānaprakṛtiṃ sarvadharmasāmānya",
+      "aksaras": 45,
+      "vs_yamaguchi": "same",
+      "confidence": "certain",
+      "tibetan": "brjod pa dang bral ba chos kyi rang gi mtshan nyid kyi yul la lam bsgom pa dang / spyi'i mtshan nyid la phyin ci ma log pas chos thams cad spyir rnam par byang ba'i rang bzhin du rtogs pa (BO_T06_D4032:318a-2)",
+      "attestations": [
+        {"seg": "SA_T06_vmvkbh_u:1387", "shows": "bhāṣya: svalakṣaṇāviparyāsena tatpratipakṣeṇāvikalpaṃ mārgaṃ bhāvayati"},
+        {"seg": "SA_T06_vmvkbh_u:1388", "shows": "bhāṣya: sāmānyalakṣaṇāviparyāsena vyavadānaprakṛtiṃ pratividhyati"}
+      ],
+      "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:1387-1388): mārgaṃ bhāvayati | sāmānyalakṣaṇāviparyāsena vyavadānaprakṛtiṃ",
+      "size": "image says ~59 (dossier, wrong: it takes the line end at 'abhi'); actually lost only 'ṣayaṃ mārgaṃ bhāvayati | sāmānyalakṣaṇāviparyāsena vyavadā' (~22 akṣaras). On the leaf: row 1 runs on to '…abhilāparahitaṃ dharma(sva?)lakṣaṇavi' (x~3500-3960), and row 2 begins legibly at x~640 with '(dā)naprakṛtiṃ sarvadharmasāmānya-'",
+      "rationale": "Yamaguchi's text agrees with the bhāṣya quotation and the Tibetan, and his hyphen 'vi-ṣayaṃ' shows he read the line end on the leaf. Most of what the dossier treats as lost is preserved: 'lāparahitaṃ dharma…lakṣaṇavi' at the end of row 1 and 'naprakṛtiṃ sarvadharmasāmānya' at the start of row 2. No change; the ~22 lost akṣaras fit the space."
+    },
+    {
+      "id": "F1119",
+      "reconstruction": "",
+      "aksaras": 0,
+      "vs_yamaguchi": "same",
+      "confidence": "certain",
+      "tibetan": "ma dag pa dang dag pa'i yid la byed pa la phyin ci ma log pas (BO_T06_D4032:318a-2)",
+      "attestations": [],
+      "quotation": "",
+      "size": "image says ~130 (artefact); mine 0",
+      "rationale": "Leaf intact here: no lacuna. The dossier's lines 2 and 3 are two segments of the same written row 2 (x 640 to ~3990), which reads continuously 'aśuddhiśuddhimanaskārāviparyāsena tadāvaraṇa…' (the OCR of line 2 ends 'manaskārāvipary', the OCR of line 3 starts 'manaskārāviparyāsena': the same word counted twice). Yamaguchi rightly supplies nothing."
+    },
+    {
+      "id": "F1120",
+      "reconstruction": "ryāsena saṃkleśavyavadānaṃ yathābhūtaṃ prajānātīti | prakṛtiprabhāsvarasyānyathā saṃkleśasya vyavadānasya cāsamb",
+      "aksaras": 41,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "de'i glo bur du byung ba la phyin ci ma log pas kun nas nyon mongs pa dang rnam par byang ba yang dag pa ji lta ba bzhin rab tu shes pa zhes bya ba ni/ rang bzhin gyis 'od gsal ba la gzhan du na kun nas nyon mongs pa dang rnam par byang bar 'gyur mi srid pa'i phyir ro (BO_T06_D4032:318a-11, 318a-12)",
+      "attestations": [
+        {"seg": "SA_T06_vmvkbh_u:1390", "shows": "bhāṣya: tadāgantukatvāviparyāsena saṃkleśavyavadānaṃ yathābhūtaṃ prajānāti ('yang dag pa ji lta ba bzhin' = yathābhūtaṃ)"}
+      ],
+      "quotation": "Madhyāntavibhāgabhāṣya (SA_T06_vmvkbh_u:1390): tadāgantukatvāviparyāsena saṃkleśavyavadānaṃ yathābhūtaṃ prajānāti",
+      "size": "image says ~61 (dossier, too large: the string hole at x~1040-1170 is counted as loss and the start of row 3 is legible from x~420); 'saṃkleśasya vyavadānasya cāsaṃbha' is clearly on the leaf (x~600-1040) and faint traces before it (x~420-600) fit '…(svara)syānyathā'. Really lost ~16-25 akṣaras: 'ryāsena saṃkleśavyavadānaṃ yathābhūtaṃ prajānātīti | prakṛtiprabhā(svara)'; with yathābhūtaṃ this is at the upper end of the space",
+      "rationale": "Yamaguchi's supplement drops 'yathābhūtaṃ' from the bhāṣya quotation, which both the bhāṣya (vmvkbh_u:1390) and the Tibetan of the ṭīkā ('yang dag pa ji lta ba bzhin rab tu shes pa zhes bya ba ni') have; restored. 'iti' after the pratīka is confirmed by 'zhes bya ba ni'. The rest of Yamaguchi's wording fits the Tibetan and is partly preserved on the leaf."
+    }
+  ],
+  "readings": [
+    {
+      "line": "MAVT_e089_2_l4",
+      "yamaguchi": "nirāvaraṇe niryātīti ||",
+      "ms": "nirāvaraṇo niryātīti || ○ || (looked at the image, row 3 x~2000-2550: the akṣara is clearly ṇo)",
+      "proposed": "nirāvaraṇe niryātīti ||",
+      "basis": "emendation",
+      "type": "form",
+      "confidence": "probable",
+      "tibetan": "sgrib pa med par nges par 'byung ba'o (BO_T06_D4032:318a-16)",
+      "rationale": "The leaf reads nirāvaraṇo; Yamaguchi prints nirāvaraṇe without notice. The ṭīkā is repeating the bhāṣya (SA_T06_vmvkbh_u:1391: atrāsānunnatyaviparyāsena nirāvaraṇe niryāti) with iti, so -e is right and -o is an e/o scribal slip; the reading should be recorded as an emendation."
+    }
+  ],
+  "notes": "This side is the last of the work: three written rows plus a colophon row at the far left ('…ṭīkā … samāptā …'). The dossier's line division is wrong: dossier l1 = row 1, dossier l2+l3 = row 2 (one continuous row; F1119 is no lacuna), dossier l4 = row 3 (its 'lost' stretch is mostly preserved left of the string hole). The 'previous line' for F1117 (MAVT_e049_1_l8, ending buddhakṣetra) is a false link: the text between Yamaguchi segs 5044 and 5190 (D4032 316b-318a) is on lost folios. Row 1 end, image: '…abhilāparahitaṃ dha?lakṣaṇavi' shows only one akṣara between dha and la, so the leaf may read dharmalakṣaṇa- (scribal omission of sva); Tibetan 'chos kyi rang gi mtshan nyid' supports Yamaguchi's dharmasvalakṣaṇa-; not certain at this resolution. Row 1: the leaf appears to read 'avisārāviparyāsenāviparyāsanimittaṃ' (both OCRs agree, the image shows the ā stroke after na); Yamaguchi's viparyāsanimittaṃ is correct ('phyin ci log gi mtshan ma'), the leaf's ā is a dittography-type slip, so no change. Row 2 'āgantuko?akleśopakliṣṭa': image too blurred to decide p/s; Yamaguchi's āgantukopakleśa- is supported by RGV 'glo bur gyi nyon mongs pas nye bar nyon mongs' = āgantukair upakleśair upakliśyate (BO_K10_D0148:321a-17<>SA_T06_bsa073_u:821) and MSABh āgantukopakleśa (SA_T06_asmahsbu:624). Line-width estimates on this side are rough (~38-45 px per akṣara)."
+}

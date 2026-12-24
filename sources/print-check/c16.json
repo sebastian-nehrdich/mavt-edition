@@ -1,0 +1,180 @@
+{
+ "batch": "c16",
+ "items": [
+  {
+   "id": "P0401",
+   "print": "madhyabhāvanī",
+   "base_words": "madhyabhāvanī",
+   "verdict": "base_ok",
+   "note": "print has madhyabhāvanī (misprint for -ā, cf. anukūlī in line above)"
+  },
+  {
+   "id": "P0402",
+   "print": "paṃca",
+   "base_words": "pañca",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed (italic paṁca)"
+  },
+  {
+   "id": "P0403",
+   "print": "paṃcānāṃ",
+   "base_words": "pañcānāṃ",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0404",
+   "print": "catvāriti",
+   "base_words": "catvāriti",
+   "verdict": "base_ok",
+   "note": "short i printed"
+  },
+  {
+   "id": "P0405",
+   "print": "ūttarottaranirhṛtatvam",
+   "base_words": "ūttarottaranirhṛtatvam",
+   "verdict": "base_ok",
+   "note": "print has ū (misprint)"
+  },
+  {
+   "id": "P0406",
+   "print": "anuttaraphalan",
+   "base_words": "anuttaraphalaṃ",
+   "verdict": "base_wrong",
+   "note": "print has -n before tu"
+  },
+  {
+   "id": "P0407",
+   "print": "śrāvakādīnāṃ",
+   "base_words": "śrāvakādināṃ",
+   "verdict": "base_wrong",
+   "note": "italic kādīnāṁ, long ī printed"
+  },
+  {
+   "id": "P0408",
+   "print": "nīsmād",
+   "base_words": "nīsmād",
+   "verdict": "base_ok",
+   "note": "glyph reads ī (misprint for nāsmād; possibly broken ā, as idīnīṁ in same line)"
+  },
+  {
+   "id": "P0409",
+   "print": "astity",
+   "base_words": "astity",
+   "verdict": "base_ok",
+   "note": "short i printed"
+  },
+  {
+   "id": "P0410",
+   "print": "sarvavikalpaprapaṃcavigataṃ",
+   "base_words": "sarvavikalpaprapañcavigataṃ",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0411",
+   "print": "sasamprayogaṃ",
+   "base_words": "sasamprayogam",
+   "verdict": "base_wrong",
+   "note": "italic sasamprayogaṁ"
+  },
+  {
+   "id": "P0412",
+   "print": "katham",
+   "base_words": "kathaṃ",
+   "verdict": "base_wrong",
+   "note": "print katham aviśiṣṭety; pencil underline only"
+  },
+  {
+   "id": "P0413",
+   "print": "śrāvakādibodhipariṇāmanāyām",
+   "base_words": "śrāvakādibodhipariṇāmanāyām",
+   "verdict": "base_ok",
+   "note": "çrāva printed clearly"
+  },
+  {
+   "id": "P0414",
+   "print": "bhavantity",
+   "base_words": "bhavantity",
+   "verdict": "base_ok",
+   "note": "short i printed"
+  },
+  {
+   "id": "P0415",
+   "print": "ātmaparasamatām",
+   "base_words": "ātmaparasamatāṃ",
+   "verdict": "base_wrong",
+   "note": "print ātmaparasamatām adhimucyate"
+  },
+  {
+   "id": "P0416",
+   "print": "pratilaṃbhaparamatā",
+   "base_words": "pratilambhaparamatā",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0417",
+   "print": "pratilabhante",
+   "base_words": "pratilabhante",
+   "verdict": "base_ok",
+   "note": "italic h; Argon misread as ya"
+  },
+  {
+   "id": "P0418",
+   "print": "pūrvaṃ",
+   "base_words": "pūrvam",
+   "verdict": "base_wrong",
+   "note": "italic pūrvaṁ"
+  },
+  {
+   "id": "P0419",
+   "print": "bhavatīty",
+   "base_words": "bhavatity",
+   "verdict": "base_wrong",
+   "note": "long ī printed"
+  },
+  {
+   "id": "P0420",
+   "print": "ekeṣāṃ",
+   "base_words": "ekeṣāṃ",
+   "verdict": "base_ok",
+   "note": "ekeṣāṁ printed"
+  },
+  {
+   "id": "P0421",
+   "print": "ājīvaśāstrakalānipuṇānāṃ",
+   "base_words": "ājīvaśāstrakalānipuṇānām",
+   "verdict": "base_wrong",
+   "note": "italic -nipuṇānāṁ"
+  },
+  {
+   "id": "P0422",
+   "print": "ajīvikādurgatisaṃsāraduḥkhāpanayanāt",
+   "base_words": "ajīvikādurgatisaṃsāraduḥkhāpanayanāt",
+   "verdict": "base_ok",
+   "note": "short a printed"
+  },
+  {
+   "id": "P0423",
+   "print": "chīle",
+   "base_words": "chīle",
+   "verdict": "base_ok",
+   "note": "italic ch"
+  },
+  {
+   "id": "P0424",
+   "print": "sattveṣv",
+   "base_words": "sattveṣu",
+   "verdict": "base_wrong",
+   "note": "print sattveṣv apakāra"
+  },
+  {
+   "id": "P0425",
+   "print": "avataritum",
+   "base_words": "avatāritum",
+   "verdict": "base_wrong",
+   "note": "print avataritum (short a, misprint)"
+  }
+ ]
+}

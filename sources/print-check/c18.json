@@ -1,0 +1,180 @@
+{
+ "batch": "c18",
+ "items": [
+  {
+   "id": "P0451",
+   "print": "bhāvābhāvavikalparahitāc",
+   "base_words": "bhāvābhāvavikalparahitaś",
+   "verdict": "base_wrong",
+   "note": "print rahitāc chūnyatālambane (p.220 l.19, italic)"
+  },
+  {
+   "id": "P0452",
+   "print": "ahà | ¶ paramārthe",
+   "base_words": "ahà | ¶ paramārthe",
+   "verdict": "base_ok",
+   "note": "print 'ata ahà' with grave accent, misprint for āha; kept as printed"
+  },
+  {
+   "id": "P0453",
+   "print": "idānīṃ",
+   "base_words": "idānīm",
+   "verdict": "base_wrong",
+   "note": "printed idānīṁ (italic, l.14)"
+  },
+  {
+   "id": "P0454",
+   "print": "prahīṇaṃ",
+   "base_words": "pralīṇaṃ",
+   "verdict": "base_wrong",
+   "note": "italic h (looks like li); print prahīṇaṁ"
+  },
+  {
+   "id": "P0455",
+   "print": "nāstī",
+   "base_words": "nāstī",
+   "verdict": "base_ok",
+   "note": "print nāstī with long ī, misprint for nāsti"
+  },
+  {
+   "id": "P0456",
+   "print": "saṃkleśaparihāravyavadānaprāptiyatnavaiyarthyaṃ",
+   "base_words": "saṃkleśaparihāravyavadānaprāptiyatnavaiyarthyaṃ",
+   "verdict": "base_ok",
+   "note": "printed vaiyarthyaṁ"
+  },
+  {
+   "id": "P0457",
+   "print": "paratantrasvabhāvam",
+   "base_words": "paratantrasvabhāvaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0458",
+   "print": "ete",
+   "base_words": "etc",
+   "verdict": "base_wrong",
+   "note": "italic e with closed eye, same glyph as e of evam"
+  },
+  {
+   "id": "P0459",
+   "print": "daśāviparyāsā",
+   "base_words": "dṛśāviparyāsā",
+   "verdict": "base_wrong",
+   "note": "italic a faintly printed, print daçāviparyāsā"
+  },
+  {
+   "id": "P0460",
+   "print": "pariniṣpannaparikalpitaparataṃtrākhyāḥ",
+   "base_words": "pariniṣpannaparikalpitaparatantrākhyāḥ",
+   "verdict": "base_wrong",
+   "note": "printed parataṁtrā- across line break"
+  },
+  {
+   "id": "P0461",
+   "print": "parataṃtra",
+   "base_words": "paratantra",
+   "verdict": "base_wrong",
+   "note": "printed parataṁtra (italic)"
+  },
+  {
+   "id": "P0462",
+   "print": "codyaparihārata",
+   "base_words": "codyaparihārāta",
+   "verdict": "base_wrong",
+   "note": "printed codyaparihārata"
+  },
+  {
+   "id": "P0463",
+   "print": "sārthakatvanirarthakatvalakṣaṇāyām",
+   "base_words": "sārthakatvanirarthakatvalakṣaṇāyāṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0464",
+   "print": "sūtritānity",
+   "base_words": "sūtritānity",
+   "verdict": "base_ok",
+   "note": "printed sūtritānity, short i"
+  },
+  {
+   "id": "P0465",
+   "print": "kalpitasvabhāvānāṃ",
+   "base_words": "kalpitasvabhāvānāṃ",
+   "verdict": "base_ok",
+   "note": "printed svabhāvānāṁ (line end)"
+  },
+  {
+   "id": "P0466",
+   "print": "vedanāsaṃjñāsaṃskāravijñānaskandhānāṃ",
+   "base_words": "vedanāsaṃjñāsaṃskāravijñānaskandhānāṃ",
+   "verdict": "base_ok",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0467",
+   "print": "pṛthivyaptejovāyvākāśadhātūnāṃ",
+   "base_words": "pṛthivyaptejovāyvākāśadhātūnāṃ",
+   "verdict": "base_ok",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0468",
+   "print": "cakṣuḥśrotraghrāṇajihvākāyamānaāyatanānāṃ",
+   "base_words": "cakṣuḥśrotraghrāṇajihvākāyamanāāyatanānāṃ",
+   "verdict": "base_wrong",
+   "note": "print kāyamānaāyatana (macron on a after m, misprint for mana-; small pencil mark above)"
+  },
+  {
+   "id": "P0469",
+   "print": "cittam",
+   "base_words": "cittaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0470",
+   "print": "tacchabdenābhisaṃbandhaḥ",
+   "base_words": "tacchabdenābhisambandhaḥ",
+   "verdict": "base_wrong",
+   "note": "printed abhisaṁbandhaḥ"
+  },
+  {
+   "id": "P0471",
+   "print": "samāropāntam",
+   "base_words": "samāropāntaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0472",
+   "print": "saṃskārāṇāṃ jñānam",
+   "base_words": "saṃskārānāṃ jñānam",
+   "verdict": "base_wrong",
+   "note": "printed saṁskārā-ṇāṁ [Tib.150,b] across line break"
+  },
+  {
+   "id": "P0473",
+   "print": "advaidhīkāram",
+   "base_words": "advaidhikāram",
+   "verdict": "base_wrong",
+   "note": "printed advāidhīkāram, long ī"
+  },
+  {
+   "id": "P0474",
+   "print": "grāhyagrāhakāntaparivarjanārthaṃ",
+   "base_words": "grāhyagrāhakāntaparivarjanārtham",
+   "verdict": "base_wrong",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0475",
+   "print": "advaidhīkāram",
+   "base_words": "advaidhikāram",
+   "verdict": "base_wrong",
+   "note": "printed advāidhīkāram, long ī"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "batch": "b30",
+ "items": [
+  {
+   "id": "F0835",
+   "italic_ok": true,
+   "italic_print": "t | etad eva mahāyānam anuttaram | tadanyasya viśiṣṭa",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "t | etad eva mahāyānam anuttaram | tadanyasya viśiṣṭa",
+     "reconstruction": "t | etad eva mahāyānam anuttaram | tadanyasya viśiṣṭa"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.201 l.2-3: upright buddhakāryānuṣṭhānā, italic from final t through viśiṣṭa, upright yānasyābhāvāt. Leaf l5 ends ...kāryānuṣṭhā at the edge, l6 begins (b)hāvāt tadbhāva after damage. Our span ate upright nā and yānasyāb; cut to the italic."
+  },
+  {
+   "id": "F0836",
+   "italic_ok": false,
+   "italic_print": "nuttaryaṃ samudāgamānuttaryaṃ ca veditavyam | etad ānuttaryaṃ … rvanirdeśayuktau pratipattiḥ pūrvam uktā",
+   "decision": "split",
+   "pieces": [
+    {
+     "replace": "nuttaryaṃ samudāgamānuttaryaṃ ca veditavyam | etad ānuttaryaṃ",
+     "reconstruction": "nuttaryaṃ samudāgamānuttaryaṃ ca veditavyam | etad ānuttaryaṃ"
+    },
+    {
+     "replace": "rvanirdeśayuktau pratipattiḥ pūrvam uktā",
+     "reconstruction": "rvanirdeśayuktau pratipattiḥ pūrvam uktā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.201: ālambanā upright, italic nuttaryaṃ ... ānuttaryaṃ (Argon wrongly put ya in italic; ya-thākramaṃ is upright), long upright island yathākramaṃ ... ālambanapū incl. heading, italic rvanirdeśayuktau pratipattiḥ pūrvam uktā, upright bodhisattvānāṃ pratipattisāratā. Leaf l6 ends ...evam ālamba(n), l7 begins (pa)ttisāratā. Two pieces; upright island and heading stay."
+  },
+  {
+   "id": "F0837",
+   "italic_ok": true,
+   "italic_print": "nuṣṭhānam | sā ca pāramitāpratipattir mahāyāna eva nirdiṣṭā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "nuṣṭhānam | sā ca pāramitāpratipattir mahāyāna eva nirdiṣṭā",
+     "reconstruction": "nuṣṭhānam | sā ca pāramitāpratipattir mahāyāna eva nirdiṣṭā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.201 l.16-17: upright pāramitā, italic nuṣṭhānam ... nirdiṣṭā (final ā italic), upright (64,a) nānyatra. Leaf l7 ends ...pāramitāpratipattiḥ pāra at the edge, l1 begins (ā) nānyatra yāna. Our span ate upright mitā and left out the final ā."
+  },
+  {
+   "id": "F0838",
+   "italic_ok": true,
+   "italic_print": "tāpratipattir na vijñāyate kathaṃ paramā yāvat katham",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tāpratipattir na vijñāyate kathaṃ paramā yāvat kathaṃ",
+     "reconstruction": "tāpratipattir na vijñāyate kathaṃ paramā yāvat katham"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.201 l.24-25: heading Paramāpratipattiḥ, then upright sā ca pārami, italic tāpratipattir ... katham, upright aviśiṣṭety. Leaf l1 ends ...iti | sā ca pārami, l2 begins (vi)śiṣṭety ata āha. Our span ate part of the heading, upright sā ca pārami and avi."
+  },
+  {
+   "id": "I085",
+   "italic_ok": false,
+   "italic_print": "tety eṣā dvādaśaprakārā paramatā | tatra audāryaparamatā sarvaloka",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e069_2_l3",
+   "aksaras": 22,
+   "basis": "Print p.202 l.5-6: one continuous italic stretch from tety to sarvaloka, upright sampatty...; Argon broke it into pieces. Leaf e069_2 l2 ends ...yāvan niṣpattiparama at the right edge, l3 begins (lauki)kasaṃpattyanartha after a damaged left edge: the stretch (about 22 akṣaras) is lost between l2 and l3 and our pipeline has no lacuna there.",
+   "print_text": "tety eṣā dvādaśaprakārā paramatā | tatra audāryaparamatā sarvalokasampatty"
+  },
+  {
+   "id": "F0840",
+   "italic_ok": true,
+   "italic_print": "duḥkhāpanayaprayuktatvāt | yathoktaṃ yat puṇyaṃ puṇyaphalaṃ ca",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "duḥkhāpanayaprayuktatvāt | yathoktaṃ puṇyaṃ ca yat puṇyaphalaṃ ca",
+     "reconstruction": "duḥkhāpanayaprayuktatvāt | yathoktaṃ puṇyaṃ ca yat puṇyaphalaṃ ca"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.202 l.10-11: italic duḥkhāpanaya ... puṇyaphalaṃ ca, upright sādho sarvaṃ. Leaf l3 ends ...svasukhanirapekṣapara, l4 begins with damaged traces then sādho sarvaṃ parārthaṃ. Our span ate upright sādho.",
+   "print_text": "duḥkhāpanayaprayuktatvāt | yathoktaṃ yat puṇyaṃ puṇyaphalaṃ ca"
+  },
+  {
+   "id": "F0843",
+   "italic_ok": false,
+   "italic_print": "rthakriyoddeśād iti bodhisattvānāṃ svasukhanirape",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "rthakriyādhikārād iti bodhisattvānāṃ svasukhanirape",
+     "reconstruction": "rthakriyādhikārād iti bodhisattvānāṃ svasukhanirape"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.202 l.22-23: upright sarvasattvā, italic from r (rthakriyoddeśād, Argon left r upright) through svasukhanirape, upright kṣāṇāṃ. Leaf l6 ends ...sarvasattvā, l7 begins (ṇā)ṃ dānādiṣu. Start matches; our span ate upright kṣā.",
+   "print_text": "rthakriyoddeśād iti bodhisattvānāṃ svasukhanirape"
+  },
+  {
+   "id": "F0844",
+   "italic_ok": false,
+   "italic_print": "nayātyantam aparyādānād iti",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "nayātyantam aparyādānād iti",
+     "reconstruction": "nayātyantam aparyādānād iti"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.1-2: upright mahābodhipariṇāma-, italic nayātyantam aparyādānād iti (Argon missed na), upright (64,b) mahābodhipariṇāmitā hi. Leaf l7 ends ...mahābodhipariṇā, l1 begins dānādayaḥ. Our span ate upright ma and mahābodhipariṇāmitā hi."
+  },
+  {
+   "id": "F0845",
+   "italic_ok": true,
+   "italic_print": "śrāvakādibodhipariṇāmanayā tu",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "śrāvakādibodhipariṇāmanayā tu",
+     "reconstruction": "śrāvakādibodhipariṇāmitās tu"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.6: italic śrāvakādibodhipariṇāmanayā tu, upright nirupadhiśeṣe nirvāṇadhātau sarvathāśrayasya. Leaf l1 ends ...nirvāṇe na paryādīyante |, l2 begins (āśra)yasya samucchedāt after damage. Start matches; our span ate upright nirupadhiśeṣe ... sarvathā''śra."
+  },
+  {
+   "id": "F0846",
+   "italic_ok": true,
+   "italic_print": "kādibodhipariṇāmanāyām akṣayam | atha vā sattvārthaṃ mahābodhi",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "kādibodhipariṇāmanāyām akṣayam | atha vā sattvārthaṃ mahābodhi",
+     "reconstruction": "kādibodhipariṇāmanāyām akṣayam | atha vā sattvārthaṃ mahābodhi"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.10-12: upright na tv evaṃ śrāva, italic kādibodhi ... mahābodhi, upright pariṇāmitāni. Leaf l2 ends ...na tv ev, l3 begins ṇāmitāni kuśalamūlāni. Our span ate upright aṃ śrāva and pari."
+  },
+  {
+   "id": "F0847",
+   "italic_ok": true,
+   "italic_print": "mokṣāt sarvasattveṣu dānādipāramitāparipūraṇād iti pramudi",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "mokṣāt sarvasattvadānādibhiḥ pāramitāparipūraṇād iti pramudi",
+     "reconstruction": "mokṣāt sarvasattvadānādibhiḥ pāramitāparipūraṇād iti pramudi"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.15-16: upright ātmaparasamatādhi, italic mokṣāt ... pramudi, upright tāyāṃ hi bhūmau. Leaf l3 ends ...ātmaparasamatā, l4 begins hi bhūmau. Our span ate upright dhi and tāyāṃ.",
+   "print_text": "mokṣāt sarvasattveṣu dānādipāramitāparipūraṇād iti pramudi"
+  },
+  {
+   "id": "F0848",
+   "italic_ok": true,
+   "italic_print": "paradānādibhir api sumuditacittaṃ labhate | tataḥ",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "paradānādibhir api sumuditacittaṃ labhate | tataḥ",
+     "reconstruction": "paradānādibhir api cittaudbilyaṃ labhate | tataḥ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.19-20: italic paradānādibhir ... tataḥ, upright pratikṣaṇaṃ pratimuhūrttaṃ. Leaf l4 ends ...svadānādibhir iva, l5 begins pratimuhūrtaṃ. Start matches; our span ate upright pratikṣaṇaṃ."
+  },
+  {
+   "id": "F0849",
+   "italic_ok": false,
+   "italic_print": "ṇād iti | tathā bodhisattvāḥ sattvānāṃ dānādikuśalamūlāni",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ṇād iti | tathā bodhisattvāḥ sattvānāṃ dānādikuśalamūlāni",
+     "reconstruction": "ṇād iti | tathā bodhisattvāḥ sattvānāṃ dānādikuśalamūlāni"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.203 l.22-24: upright pāramitāparipūra, italic from ṇād (Argon left ṇ upright) through dānādikuśalamūlāni, upright samuditena manasā'nu. Leaf l5 ends ...pāramitāparipūr, l6 begins (anu)modayanti. Our span ate upright a and samuditena manasā'nu."
+  },
+  {
+   "id": "F0850",
+   "italic_ok": true,
+   "italic_print": "dharmadhātuprativedhabhāvanayā gaganagañjasaṃjñakaṃ",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "dharmadhātuprativedhabhāvanayā gaganagañjasaṃjñakaṃ",
+     "reconstruction": "dharmadhātuprativedhabhāvanayā gaganagañjasaṃjñakaṃ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.204 l.1-2: upright bodhisattvā, italic dharmadhātu ... gaganagañjasaṃjñakaṃ, upright samādhiṃ pratilabhaṃte | tasya. Leaf l6 ends ...iti | bodhisat, l7 begins (tasy)a pratilambhāt. Our span ate upright tvā and samādhiṃ pratilabhaṃte | tasy."
+  },
+  {
+   "id": "F0851",
+   "italic_ok": true,
+   "italic_print": "yasmāt tatsamādhiśaktyā sarv",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "yasmāt tatsamādhiśaktyā sarv",
+     "reconstruction": "tathā hi tena samādhibalena sarv"
+    }
+   ],
+   "ms_reading": "Yamaguchi n.1: Ms. ......pratipattir ga......jāyante, i.e. upright opakaraṇāni gaganāj is his correction of a damaged reading; nothing legible on our photo before ādiśabdena",
+   "basis": "Print p.204 l.5-6: italic yasmāt tatsamādhiśaktyā sarv, upright (65,a)opakaraṇāni gaganāj jāyante. Leaf e070_1 l7 ends abhidhīyate || at the leaf end, e070_2 l1 has a dark damaged left end before ādiśabdena. Cut to the italic; the upright stretch stays as printed."
+  },
+  {
+   "id": "F0852",
+   "italic_ok": false,
+   "italic_print": "lpaṃ jñānam | evaṃ yāvaj jñātṛjñeyajñānatrayā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "lpaṃ jñānam | evaṃ yāvaj jñātṛjñeyajñānatrayā",
+     "reconstruction": "lpaṃ jñānam | evaṃ yāvaj jñātṛjñeyajñānatrayā"
+    }
+   ],
+   "ms_reading": "Yamaguchi n.2: Ms. ......kathaṃ paramā----nirvikalpam for the upright anupalaṃbhān nirvikalpaṃ; not legible on our photo",
+   "basis": "Print p.204 l.9-11: upright nirvika, italic lpaṃ ... jñānatrayā (Argon left trayā upright), upright nupalaṃbhān nirvikalpaṃ jñānam. Leaf l1 ends ...nirvika at the edge, l2 begins jñānam | tena after damage. Start matches; our span ate upright nupalaṃbhān nirvikalpaṃ."
+  },
+  {
+   "id": "F0853",
+   "italic_ok": true,
+   "italic_print": "ryābhūmāv adhimātrāyāṃ kṣāntāv iti | prathamakalpāsaṃkhye",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ryābhūmāv adhimātrāyāṃ kṣāntāv iti | prathamakalpāsaṃkhye",
+     "reconstruction": "ryābhūmāv adhimātrāyāṃ kṣāntāv iti | prathamakalpāsaṃkhye"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.204 l.14-15: upright adhimuktica, italic ryābhūmāv ... prathamakalpāsaṃkhye, upright yam adhimukticaryābhūmir. Leaf l2 ends ...adhimukti, l3 begins bhūmir ity ucyate. Our span ate upright ca and yam adhimukticaryā."
+  },
+  {
+   "id": "F0854",
+   "italic_ok": true,
+   "italic_print": "jiteti | sā hi bodhisattvasyārambhāvasthā | tato 'dhimātrā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "jiteti | sā hi bodhisattvasyārambhāvasthā | tato 'dhimātrā",
+     "reconstruction": "jiteti | sā hi bodhisattvasyārambhakālaḥ | tato 'dhimātrā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.204 l.18-19: upright āśraddhyādivipakṣāparā, italic jiteti ... tato 'dhimātrā, upright yāṃ kṣāntāv. Leaf l3 ends ...vipakṣāparā, l4 begins (kṣā)ntāv ārambha. Our span ate upright arā and yāṃ kṣā."
+  },
+  {
+   "id": "F0855",
+   "italic_ok": false,
+   "italic_print": "tāḥ pratilabhante | pūrvaṃ tu prathamabhūmiprayogasaṃgṛhītā laukikā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tāḥ pratilabhante | pūrvam tu prathamabhūmiprayogasaṃgṛhītā laukikā",
+     "reconstruction": "tāḥ pratilabhante | pūrvaṃ tu prathamabhūmiprayogasaṃgṛhītā laukikā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.205 l.1-2: upright pārami, italic tāḥ (Argon left tā upright) ... laukikā, upright evety ataḥ. Leaf l4 ends ...lokottarāḥ pārami, l5 begins (ev)ety ataḥ prathamāyāṃ. Start matches; our span ate upright evet.",
+   "print_text": "tāḥ pratilabhante | pūrvaṃ tu prathamabhūmiprayogasaṃgṛhītā laukikā"
+  },
+  {
+   "id": "F0856",
+   "italic_ok": true,
+   "italic_print": "ṣv uttarottaraviśiṣṭa",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ṣv uttarottaraviśiṣṭa",
+     "reconstruction": "ṣv uttarottaraviśeṣa"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.205 l.5-6: upright bhūmi, italic ṣv uttarottaraviśiṣṭa, upright pratilaṃbho niṣyanda iti niṣyandaparamatā. Leaf l5 ends ...aṣṭāsu bhūmi, l6 begins tā | atha vā after a dark damaged left end. Our span ate upright pratilaṃbho ... niṣyandaparama; cut after viśeṣa."
+  },
+  {
+   "id": "F0857",
+   "italic_ok": false,
+   "italic_print": "tathāgatasyotpannaḥ | tada",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "gotre tathāgatasya | tada",
+     "reconstruction": "bhavati tathāgatakule tada"
+    }
+   ],
+   "ms_reading": "l7 reads pāramitābalena (no bhāvanā, as Yamaguchi n.3 says)",
+   "basis": "Print p.205 l.10: upright jātau, italic tathāgatasyotpannaḥ, upright |, italic tada, upright nukūlatadātmakadharmapratilaṃbhād iti sūtrapāṭhaḥ | pāramitā[bhāvanā]balena. The e-text has Stanley's jāto gotre tathāgatasya. Leaf l6 ends ...ca | jāt, l7 begins with a blackened stretch, then plainly pāramitābalena. Our span ate the upright text up to pāramitāb (manuscript letters visible on the leaf) and dropped them. Cut to the lost stretch after jāto; our wording kept: jāto bhavati tathāgatakule tadanukūla...",
+   "print_text": "jātau tathāgatasyotpannaḥ | tadanukūla"
+  },
+  {
+   "id": "F0858",
+   "italic_ok": true,
+   "italic_print": "tatvān niṣyandaparamatā | niṣpattiparamatā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "tatvān niṣyandaparamatā | niṣpattiparamatā",
+     "reconstruction": "tatvān niṣyandaparamatā | niṣpattiparamatā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.205 l.15-16: upright niṣyandabhū, italic tatvān ... niṣpattiparamatā, upright (65,b) daśamyāṃ bhūmau tāthāgatyāṃ ca bodhisattva. Leaf l7 ends ...bhūmayo niṣyanda(bhū) at the edge, e071_1 l1 begins (bod)hisattvaniṣpattyā. Our span ate upright bhū and daśamyāṃ ... bod."
+  },
+  {
+   "id": "F0859",
+   "italic_ok": true,
+   "italic_print": "lpavigatāt sarvathā svaparārtha",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "lpavigatāt sarvathāsvaparārtha",
+     "reconstruction": "lpavigamāt sarvathā svaparārtha"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.205 l.20: upright sarvadharmavika, italic lpavigatāt sarvathā^svaparārtha, upright saṃpādakatvāc ca bodhisattvānāṃ. Leaf l1 ends ...sarvadhar, l2 begins tvānāṃ niṣpatti. Our span ate upright mavika and saṃpādakatvāc ca bodhisat."
+  },
+  {
+   "id": "F0860",
+   "italic_ok": false,
+   "italic_print": "ḥ | bodhisattvadharmāṇāṃ buddhadharmāṇāṃ ca sarvapra",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ḥ | bodhisattvadharmāṇāṃ buddhadharmāṇāṃ ca sarvapra",
+     "reconstruction": "ḥ | bodhisattvadharmāṇāṃ buddhadharmāṇāṃ ca sarvapra"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.205 l.24-25: upright niṣpatti, italic ḥ ... sarvapra (Argon put i and kā in italic), upright kārābhinirhāraḥ |, p.206 upright atha vā pāramitānāṃ. Leaf l2 ends ...niṣpatti, l3 begins (atha) vā pāramitānāṃ after damage. Start matches; our span ate upright kārābhinirhāraḥ | atha vā."
+  }
+ ]
+}

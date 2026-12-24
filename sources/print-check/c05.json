@@ -1,0 +1,180 @@
+{
+ "batch": "c05",
+ "items": [
+  {
+   "id": "P0126",
+   "print": "kīdṛśiha",
+   "base_words": "kīdṛśiha",
+   "verdict": "base_ok",
+   "note": "short i printed (kīdṛçiha)"
+  },
+  {
+   "id": "P0127",
+   "print": "kim arthaṃ",
+   "base_words": "kim arthaṃ",
+   "verdict": "base_ok",
+   "note": "Tibetan lines printed between śūnyatā and kim (fn 7, lacuna in ms); OCR read the Tibetan"
+  },
+  {
+   "id": "P0128",
+   "print": "prāptaye mayā prayatitavyam iti pratipadyate | ¶ tasmād vibhāvanocyate | ¶ tasya śūnyatā sarvadharmaśūnyatocyate | ¶ kīdṛśiha vibhāvaneti | ¶ jñeye jñānasyāvyavahitapravṛttiḥ | ¶ evaṃ tāvac caturdaśānām adhyātmaśūnyatādīnāṃ sarvadharmaśūnyatāparyantānāṃ vyavasthānaṃ veditavyam | ¶ kā punar atra bhoktrādau śūnyatā ¶ kim",
+   "base_words": "prāptaye mayā prayatitavyam iti pratipadyate | ¶ tasmād vibhāvanocyate | ¶ tasya śūnyatā sarvadharmaśūnyatocyate | ¶ kīdṛśiha vibhāvaneti | ¶ jñeye jñānasyāvyavahitapravṛttiḥ | ¶ evaṃ tāvac caturdaśānām adhyātmaśūnyatādīnāṃ sarvadharmaśūnyatāparyantānāṃ vyavasthānaṃ veditavyam | ¶ kā punar atra bhoktrādau śūnyatā ¶ kim",
+   "verdict": "base_ok",
+   "note": "alignment artifact: OCR aligned to the printed Tibetan passage (p.56 end to p.57); Sanskrit as base"
+  },
+  {
+   "id": "P0129",
+   "print": "bhoktṛsaṃmateṣu",
+   "base_words": "bhoktṛsaṃmateṣu",
+   "verdict": "base_ok",
+   "note": "printed bhoktṛisaṁmateṣu"
+  },
+  {
+   "id": "P0130",
+   "print": "idānīṃ",
+   "base_words": "idānīm",
+   "verdict": "base_wrong",
+   "note": "printed in square brackets [idānīṁ] (editor's addition)"
+  },
+  {
+   "id": "P0131",
+   "print": "dharmāṇām",
+   "base_words": "dharmānām",
+   "verdict": "base_wrong",
+   "note": "dot under second n visible"
+  },
+  {
+   "id": "P0132",
+   "print": "sarvasūtrāntābhisaṃdhivyākaraṇārthaṃ",
+   "base_words": "sarvasūtrāntābhisandhivyākaraṇārthaṃ",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0133",
+   "print": "sarvadṛṣṭiniḥsaraṇātmakatvajñāpanārtham",
+   "base_words": "sarvadṛṣṭiniḥsaraṇātmakatvajñāpanārthaṃ",
+   "verdict": "base_wrong",
+   "note": "final m before |"
+  },
+  {
+   "id": "P0134",
+   "print": "tatsādhanam",
+   "base_words": "tatsādhanaṃ",
+   "verdict": "base_wrong",
+   "note": "final m before vowel"
+  },
+  {
+   "id": "P0135",
+   "print": "saṃkliṣṭatāsādhanam",
+   "base_words": "saṃkliṣṭatāsādhanaṃ",
+   "verdict": "base_wrong",
+   "note": "final m before vowel"
+  },
+  {
+   "id": "P0136",
+   "print": "atraivāgamam",
+   "base_words": "atrāvāgamam",
+   "verdict": "base_wrong",
+   "note": "printed atrāivāgamam"
+  },
+  {
+   "id": "P0137",
+   "print": "chuddhīto",
+   "base_words": "chuddhīto",
+   "verdict": "base_ok",
+   "note": "long ī printed (misprint for chuddhito, kept)"
+  },
+  {
+   "id": "P0138",
+   "print": "parijñānam",
+   "base_words": "parijñānaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m, no dot"
+  },
+  {
+   "id": "P0139",
+   "print": "prahīṇavicikitsāyāś",
+   "base_words": "pralīṇavicikitsāyāś",
+   "verdict": "base_wrong",
+   "note": "italic h (looks like li); same word nāprahīṇa next line"
+  },
+  {
+   "id": "P0140",
+   "print": "lābhamārgo",
+   "base_words": "tabhamārgo",
+   "verdict": "base_wrong",
+   "note": "italic l with macron over a touching it; recorded as printed"
+  },
+  {
+   "id": "P0141",
+   "print": "doṣaguṇadarśībhavatīty",
+   "base_words": "doṣaguṇadarśībhavatīty",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0142",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "final m before vowel"
+  },
+  {
+   "id": "P0143",
+   "print": "āvaraṇam",
+   "base_words": "āvaraṇaṃ",
+   "verdict": "base_wrong",
+   "note": "pencil dot under ṇa; m printed"
+  },
+  {
+   "id": "P0144",
+   "print": "svātaṃtryeṇāvaraṇanirdeśāt",
+   "base_words": "svātantryeṇāvaraṇanirdeśāt",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0145",
+   "print": "svātaṃtryam",
+   "base_words": "svātantryam",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0146",
+   "print": "sāmānyaṃ",
+   "base_words": "sāmānyain",
+   "verdict": "base_wrong",
+   "note": "italic ṁ misread as 'in' in base"
+  },
+  {
+   "id": "P0147",
+   "print": "svātaṃtryaprasaṅga",
+   "base_words": "svātantryaprasaṅga",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0148",
+   "print": "śrāvakādyatikramaṇaprayogena",
+   "base_words": "śrāvakādyatikramaṇaprayogeṇa",
+   "verdict": "base_wrong",
+   "note": "dental n printed (misprint for ṇ, kept)"
+  },
+  {
+   "id": "P0149",
+   "print": "āvaraṇīyaśubhādidaśārthaś",
+   "base_words": "āvaraṇīyaśubhādidāśārthaś",
+   "verdict": "base_wrong",
+   "note": "short a in daśa"
+  },
+  {
+   "id": "P0150",
+   "print": "āvaraṇānīty",
+   "base_words": "āvaraṇā nity",
+   "verdict": "base_wrong",
+   "note": "printed āvaraṇā(22,a)nīty: ms folio marker inside the word, long ī"
+  }
+ ]
+}

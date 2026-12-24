@@ -1,0 +1,180 @@
+{
+ "batch": "c14",
+ "items": [
+  {
+   "id": "P0351",
+   "print": "samṛddhir",
+   "base_words": "saṃriddhir",
+   "verdict": "base_wrong",
+   "note": "plain m before ṛ (ri = ṛ); no anusvāra"
+  },
+  {
+   "id": "P0352",
+   "print": "sarvārthasamṛddhihetutvād",
+   "base_words": "sarvārthasaṃriddhihetutvād",
+   "verdict": "base_wrong",
+   "note": "plain m before ṛ"
+  },
+  {
+   "id": "P0353",
+   "print": "samyakprahāṇānantaram",
+   "base_words": "samyakprahāṇānantaraṃ",
+   "verdict": "base_wrong",
+   "note": "italic -ram, plain m (print also reads 'tata' for base 'ataḥ' before it)"
+  },
+  {
+   "id": "P0354",
+   "print": "te",
+   "base_words": "te",
+   "verdict": "base_ok",
+   "note": "OCRs merged the centred heading '[Paṃca doṣāḥ]' into the text line"
+  },
+  {
+   "id": "P0355",
+   "print": "cchaṃdo",
+   "base_words": "cchando",
+   "verdict": "base_wrong",
+   "note": "printed cchaṁdo with anusvāra"
+  },
+  {
+   "id": "P0356",
+   "print": "śrito",
+   "base_words": "bśrito",
+   "verdict": "base_wrong",
+   "note": "'b' is from the bracketed [Tib. 111,b] marker; print: vyāyāmasyā[Tib. 111,b]śrito (the '111,' in base is also leftover of the marker)"
+  },
+  {
+   "id": "P0357",
+   "print": "kausīdyapratipakṣeṇoktam",
+   "base_words": "kausidyapratipakṣeṇoktam",
+   "verdict": "base_wrong",
+   "note": "printed kāusīdya- with long ī (line end p.174 / p.175)"
+  },
+  {
+   "id": "P0358",
+   "print": "aprayatnena",
+   "base_words": "aprāyatnena",
+   "verdict": "base_wrong",
+   "note": "slanted stroke over the a (not a level macron, likely stray/pencil mark); letter is short a"
+  },
+  {
+   "id": "P0359",
+   "print": "vā'stitvaguṇaśaktiṣu",
+   "base_words": "vā'stitvaguṇaśaktiṣu",
+   "verdict": "base_ok",
+   "note": "guṇa- with dotted ṇ at line end"
+  },
+  {
+   "id": "P0360",
+   "print": "vimokṣabhāgīyakuśalamūlaropaṇādhipatyād",
+   "base_words": "vimokṣabhāgiyakuśalamūlaropaṇādhipatyād",
+   "verdict": "base_wrong",
+   "note": "long ī printed"
+  },
+  {
+   "id": "P0361",
+   "print": "paṃca",
+   "base_words": "pañca",
+   "verdict": "base_wrong",
+   "note": "printed paṁca"
+  },
+  {
+   "id": "P0362",
+   "print": "indriyāṇy",
+   "base_words": "indriyāny",
+   "verdict": "base_wrong",
+   "note": "italic indriyāṇy with dotted ṇ"
+  },
+  {
+   "id": "P0363",
+   "print": "ālaṃbanāvipraṇāśaḥ",
+   "base_words": "ālambanāvipraṇāśaḥ",
+   "verdict": "base_wrong",
+   "note": "printed ālaṁbanā"
+  },
+  {
+   "id": "P0364",
+   "print": "prayogāsammoṣāvisārapravicayānām",
+   "base_words": "prayogāsammoṣāvisārapravicayānām",
+   "verdict": "base_ok",
+   "note": "italic sammoṣā with plain mm"
+  },
+  {
+   "id": "P0365",
+   "print": "ucyanta",
+   "base_words": "ucyantā",
+   "verdict": "base_wrong",
+   "note": "slanted stroke over final a (not a macron, stray/pencil mark); ucyanta iti"
+  },
+  {
+   "id": "P0366",
+   "print": "talānantaraṃ",
+   "base_words": "talānantaraṃ",
+   "verdict": "base_ok",
+   "note": "first letter is a damaged t (left of crossbar broken); print reads talānantaraṁ, presumably misprint for tadanantaram; Argon read 'da'"
+  },
+  {
+   "id": "P0367",
+   "print": "tattvābhisaṃbodho",
+   "base_words": "tattvābhisambodho",
+   "verdict": "base_wrong",
+   "note": "printed -saṁbodho"
+  },
+  {
+   "id": "P0368",
+   "print": "tv",
+   "base_words": "tu",
+   "verdict": "base_wrong",
+   "note": "italic 'tv' at line end, then avabodhātmakatvād"
+  },
+  {
+   "id": "P0369",
+   "print": "viśuddhaḥ",
+   "base_words": "viśuddhaḥ",
+   "verdict": "base_ok",
+   "note": "italic viçuddhaḥ"
+  },
+  {
+   "id": "P0370",
+   "print": "dauṣṭhulyam",
+   "base_words": "dauṣṭhulyaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m before |"
+  },
+  {
+   "id": "P0371",
+   "print": "ucyaṃte",
+   "base_words": "ucyante",
+   "verdict": "base_wrong",
+   "note": "printed ucyaṁte"
+  },
+  {
+   "id": "P0372",
+   "print": "darśanamārgādhigamaṃ",
+   "base_words": "darśanamārgādhigamam",
+   "verdict": "base_wrong",
+   "note": "italic -gamaṁ with dot; (italic ā here looks like ū, read as ā)"
+  },
+  {
+   "id": "P0373",
+   "print": "samyaksaṅkalpaḥ",
+   "base_words": "samyaksaṅkalpaḥ",
+   "verdict": "base_ok",
+   "note": "italic: dot over n (ṅ), not m"
+  },
+  {
+   "id": "P0374",
+   "print": "samyagvākkarmāntājīvāḥ",
+   "base_words": "samyagvākkarmāntājīvāḥ",
+   "verdict": "base_ok",
+   "note": "ī with bar after j; first ā of -ājī- slightly damaged"
+  },
+  {
+   "id": "P0375",
+   "print": "saṃbhāvanā",
+   "base_words": "sambhāvanā",
+   "verdict": "base_wrong",
+   "note": "printed saṁbhāvanā at line start"
+  }
+ ]
+}

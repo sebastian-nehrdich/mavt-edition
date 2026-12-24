@@ -1,0 +1,180 @@
+{
+ "batch": "c13",
+ "items": [
+  {
+   "id": "P0326",
+   "print": "taddvayaṃ śeṣāṇi",
+   "base_words": "taddvayam śeṣāṇi",
+   "verdict": "base_wrong",
+   "note": "italic taddvayaṁ at line end"
+  },
+  {
+   "id": "P0327",
+   "print": "manaudgrahavikalpākhyāṇāṃ",
+   "base_words": "manaudgrahavikalpākhyānāṃ",
+   "verdict": "base_wrong",
+   "note": "print has ṇ (dot below) in -ākhyāṇāṃ; misprint in the print"
+  },
+  {
+   "id": "P0328",
+   "print": "tasmiṃ",
+   "base_words": "tasmiṃ",
+   "verdict": "base_ok",
+   "note": "print tasmiṁ; Argon wrong"
+  },
+  {
+   "id": "P0329",
+   "print": "pratiṣṭhādehabhoga",
+   "base_words": "pratiṣṭhādelabhoga",
+   "verdict": "base_wrong",
+   "note": "ink blot over the h's arch, ascender visible; deha as on p.161 l.12"
+  },
+  {
+   "id": "P0330",
+   "print": "ātmamohātmadṛṣṭyātmasnehātmamānaiḥ",
+   "base_words": "ātmamohātmadyiṣṭyātmasnehātmamānaiḥ",
+   "verdict": "base_wrong",
+   "note": "print madṛiṣṭy"
+  },
+  {
+   "id": "P0331",
+   "print": "pañcabhiś",
+   "base_words": "pañcabliś",
+   "verdict": "base_wrong",
+   "note": "italic pañcabhiç"
+  },
+  {
+   "id": "P0332",
+   "print": "karmakleśābhyām",
+   "base_words": "karmakleśābhyāṃ",
+   "verdict": "base_wrong",
+   "note": "print m"
+  },
+  {
+   "id": "P0333",
+   "print": "tattvapiṇḍārthaḥ",
+   "base_words": "tattvasya piṇḍārthaḥ",
+   "verdict": "base_wrong",
+   "note": "print tattvapiṇḍārthaḥ, no 'sya'; pencil 'piṇḍārtha' in heading ignored"
+  },
+  {
+   "id": "P0334",
+   "print": "dṛśyatattvṃ",
+   "base_words": "dṛśyatattvaṃ",
+   "verdict": "base_wrong",
+   "note": "print dṛçyatattvṁ without a: misprint in the print"
+  },
+  {
+   "id": "P0335",
+   "print": "nirabhimānadṛśyatattvaṃ",
+   "base_words": "nirabhimānadṛśyatāttvaṃ",
+   "verdict": "base_wrong",
+   "note": "print short a"
+  },
+  {
+   "id": "P0336",
+   "print": "pūrvam",
+   "base_words": "pūrvaṃ",
+   "verdict": "base_wrong",
+   "note": "print pūrvam ucyate"
+  },
+  {
+   "id": "P0337",
+   "print": "bodhipakṣabhāvanāyāṃ",
+   "base_words": "bodhipakṣabhāvanāyām",
+   "verdict": "base_wrong",
+   "note": "print ṁ"
+  },
+  {
+   "id": "P0338",
+   "print": "apiti",
+   "base_words": "apiti",
+   "verdict": "unclear",
+   "note": "first i shows no clear dot and no clear macron; sandhi wants apīti"
+  },
+  {
+   "id": "P0339",
+   "print": "sarvaviplavavastv",
+   "base_words": "sarvaviplavavastu",
+   "verdict": "base_wrong",
+   "note": "italic vastv iti"
+  },
+  {
+   "id": "P0340",
+   "print": "jarāmṛtyuvyādhivyasanavadhabaṃdhaprabhṛtayaḥ",
+   "base_words": "jarāmṛtyuvyādhivyasanavadhabandhaprabhṛtayaḥ",
+   "verdict": "base_wrong",
+   "note": "print anusvāra baṁdha"
+  },
+  {
+   "id": "P0341",
+   "print": "tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "base_words": "tasya sadauṣṭhulyasaṃskāralakṣaṇatvād",
+   "verdict": "base_wrong",
+   "note": "print 'tallakṣaṇasya hi sadāuṣṭhulyasaṁskāratvād iti' (p.168 l.17)"
+  },
+  {
+   "id": "P0342",
+   "print": "tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "base_words": "tasya sadauṣṭhulyasaṃskāralakṣaṇatvād",
+   "verdict": "base_wrong",
+   "note": "same stretch as P0341; no lakṣaṇa before tvād in print"
+  },
+  {
+   "id": "P0343",
+   "print": "sāṃkleśikavyāvadānikadharmāsaṃmohān",
+   "base_words": "sāṃkleśikavyāvadānikadharmāsaṃmohān",
+   "verdict": "base_ok",
+   "note": "print saṁmohān; Argon wrong"
+  },
+  {
+   "id": "P0344",
+   "print": "itidam",
+   "base_words": "itidam",
+   "verdict": "base_ok",
+   "note": "both i dotted, short"
+  },
+  {
+   "id": "P0345",
+   "print": "graṃthaḥ",
+   "base_words": "granthaḥ",
+   "verdict": "base_wrong",
+   "note": "print graṁthaḥ"
+  },
+  {
+   "id": "P0346",
+   "print": "cchaṃdañ",
+   "base_words": "cchandañ",
+   "verdict": "base_wrong",
+   "note": "print cchaṁdañ"
+  },
+  {
+   "id": "P0347",
+   "print": "prakarṣagamanaṃ",
+   "base_words": "prakarṣagamanam",
+   "verdict": "base_wrong",
+   "note": "print ṁ"
+  },
+  {
+   "id": "P0348",
+   "print": "chandaṃ",
+   "base_words": "chandam",
+   "verdict": "base_wrong",
+   "note": "print chandaṁ"
+  },
+  {
+   "id": "P0349",
+   "print": "Catvāra",
+   "base_words": "Catvāra",
+   "verdict": "base_ok",
+   "note": "heading '(c) Catvāra ṛddhipādāḥ'; OCRs read the section label c"
+  },
+  {
+   "id": "P0350",
+   "print": "sarvārthasamṛddhiyogyatā",
+   "base_words": "sarvārthasaṃriddhiyogyatā",
+   "verdict": "base_wrong",
+   "note": "print samṛiddhi with m"
+  }
+ ]
+}

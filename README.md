@@ -1,110 +1,39 @@
-# MAVT chapter 4 — Sthiramati's *Madhyāntavibhāgaṭīkā*, re-edition
+# Madhyāntavibhāgaṭīkā: a working edition with apparatus
 
-A machine-driven, sentence-by-sentence philological re-edition of
-**chapter 4 of Sthiramati's *Madhyāntavibhāgaṭīkā* (MAVT)** — the
-*Pratipakṣa-bhāvanā-pariccheda*, the chapter on the cultivation of
-antidotes (the 37 *bodhipakṣya-dharmāḥ*) — based on Susumu Yamaguchi's
-editio princeps (Nagoya: Hajinkaku, 1934).
+A reading edition of Sthiramati's Madhyāntavibhāgaṭīkā with an apparatus, as HTML and TEI.
 
-The point of the project is not to retype Yamaguchi but to **interrogate
-his reconstructions.** Wherever Yamaguchi printed Sanskrit in *italics*,
-the Kathmandu manuscript he was working from had a lacuna — those
-italicised passages are his guesses, back-translated from the Tibetan
-or filled in by parallel. Ninety years on, those guesses can be
-re-examined against:
+- **Read it:** `index.html` (served by GitHub Pages).
+- **TEI:** `tei/mavt-edition.tei.xml`, valid against `tei_all`.
+- **Plain text:** `etext/mavt-edition.txt`.
 
-- the **canonical Tibetan MAVT** of Mahājana / Śīlendrabodhi (Derge
-  Tengyur, `BO_T06_D4032`), which Yamaguchi used heavily and is now
-  fully indexed in modern corpora;
-- the underlying **Vasubandhu MAVBh** (Pandeya, Nagao) and the
-  Maitreya **MAV** kārikā;
-- **Sthiramati's own related works** (Triṃśikā-bhāṣya, Pañcaskandhaka,
-  Trisvabhāva-nirdeśa-bhāṣya) which share vocabulary and idiom;
-- **cross-tract parallel-search** via the DharmaMitra
-  [`/primary/`](https://dharmamitra.org/) endpoint, which returns
-  near-neighbours across the canonical Buddhist corpus.
+Work in progress. This edition is a pilot for a new kind of dynamic digital text that we will host on [dharmamitra.org](https://dharmamitra.org) in the future. It was made possible by the search and database system of dharmamitra.org, its multilingual parallel data and its primary-text search. Review pending: no editor has checked the entries yet.
 
-## Repository contents
+## Base text
 
-```
-mavt-edition/
-├── README.md                          this file
-├── index.html                         landing page (GitHub Pages)
-├── mavt-reedition-workflow.md         methodology + lessons learned
-└── editions/
-    └── chapter-4/                     pratipakṣa-bhāvanā-pariccheda
-        ├── mavt-page-166.html
-        ├── mavt-page-167.html
-        ├── mavt-page-168.html
-        ├── mavt-page-169.html
-        └── mavt-page-170.html
-```
+Susumu Yamaguchi (ed.), *Sthiramati: Madhyāntavibhāgaṭīkā*, Nagoya 1934, with his page numbers. The e-text was compared with two new OCRs of the print and corrected on the printed page wherever they disagree with it. Full references for all sources are in `sources.html`.
 
-**The original Yamaguchi 1934 PDF and its page-image renderings are
-not redistributed here.** The Yamaguchi edition is available from
-major academic libraries; this repo is text-only.
+## Apparatus
 
-### How to read the editions
+- **Lacunae.** The only manuscript (National Archives, Kathmandu, no. 5-233, NGMPP reel A 38/10) has lost the edges of most lines. Yamaguchi prints his supplements in italics. The extent of every lacuna follows his italics, checked on the printed page and on the leaf. AI agents compared each supplement with the Tibetan translation (Derge no. 4032), Vasubandhu's Bhāṣya, the kārikās and wordings attested in the Sanskrit corpus, and kept Yamaguchi's text unless the evidence pointed elsewhere. Each note gives the Tibetan, the attestations and the argument.
+- **Readings.** Places where the leaf shows Yamaguchi's text to be wrong, checked on the leaf image.
+- **Stanley.** The emendations of Richard Stanley's thesis (1988), with his notes. Those that passed a check against the wording of his note are in the text, the others are given as proposals.
 
-Each HTML file is self-contained (CSS embedded). Open in a browser or
-view through the GitHub Pages site at
-**https://sebastian-nehrdich.github.io/mavt-edition/**.
+The editorial principles are stated in full at the top of the HTML edition and in the TEI header (`editorialDecl`).
 
-Each Yamaguchi-page is segmented into numbered "sentence units"
-(§1, §2, …), with for each unit:
+## Repository
 
-- **Yamaguchi text** — verbatim from the OCR, with italic-vs-roman
-  preserved (italic = his reconstruction, roman = manuscript-attested).
-- **Tibetan witness** — the canonical Tibetan from Derge MAVT, with
-  segment ID and a deep-link into the DharmaMitra reading room.
-- **Justification** — what the search/parallels yielded.
-- **Proposed reading** (only where a change is warranted) — the
-  emendation, with status chip: `VERIFIED` (no change),
-  `PROPOSED` (substantive emendation offered), or `NON LIQUET`
-  (both candidates remain in play).
-- **Yamaguchi's Japanese** — orientation gloss from his own translation.
-- **English translation** of the agreed Sanskrit.
+| Path | Contents |
+|---|---|
+| `index.html`, `stats.html`, `sources.html`, `data/` | the HTML edition, its statistics and its sources with full references |
+| `data/mavt_edition.json`, `data/apparatus.json` | the text segment by segment, with Yamaguchi's printed text beside it, and every note |
+| `tei/`, `etext/` | the TEI file and a plain text |
+| `sources/agents/` | the agents' reconstructions and readings, one file per two leaf sides (`thesis-sides/` = the sides of chapter 4 read from a diplomatic transcription) |
+| `sources/boundaries/` | the check of every lacuna boundary against Yamaguchi's italics and the leaf |
+| `sources/missed/` | reconstructions of the lacunae that the first pass had missed |
+| `sources/print-check/` | every place where the e-text was checked against the printed page |
+| `sources/stanley/` | Stanley's notes as located in the text |
+| `pipeline/` | the scripts and the briefs the agents worked from |
 
-A summary table at the bottom of each page-file lists all sentence
-units with status + headline change.
+The pipeline reads local copies of the manuscript images, the print scan, the OCRs and the corpus indexes, which are not part of this repository. No images are redistributed here.
 
-### Page cross-reference
-
-| Edition file | Yamaguchi p. |
-| --- | --- |
-| `editions/chapter-4/mavt-page-166.html` | 166 |
-| `editions/chapter-4/mavt-page-167.html` | 167 |
-| `editions/chapter-4/mavt-page-168.html` | 168 |
-| `editions/chapter-4/mavt-page-169.html` | 169 |
-| `editions/chapter-4/mavt-page-170.html` | 170 |
-
-## Methodology
-
-See [`mavt-reedition-workflow.md`](mavt-reedition-workflow.md) for the
-full step-by-step protocol: how each sentence is anchored, how
-parallel-searches are run against the Tibetan canonical witness, what
-counts as admissible evidence (and what does not — notably, the
-corpus-indexed Yamaguchi Sanskrit itself), and lessons learned.
-
-The work was produced by a Claude (Anthropic) agent driving the
-[DharmaMitra](https://dharmamitra.org/) `/primary/` and
-`/cat-translate/` API endpoints. No human philologist has yet reviewed
-the output sentence-by-sentence.
-
-## Citation
-
-If you use any reading from this repository, please cite as:
-
-> Anthropic Claude agent (driving DharmaMitra `/primary/`), *Sthiramati MAVT ch. 4 re-edition draft*. GitHub: github.com/sebastian-nehrdich/mavt-edition.
-
-Yamaguchi's original is:
-
-> Yamaguchi, Susumu (ed.), *Madhyāntavibhāgaṭīkā: Exposition systématique du Yogācāravijñaptivāda*. Nagoya: Librairie Hajinkaku, 1934.
-
-## License
-
-Editorial work in this repository is released under
-[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). The
-Yamaguchi 1934 typesetting that this re-edition responds to is in
-the public
-domain in the EU and in many other jurisdictions.
+Made with MITRA (DharmaMitra).

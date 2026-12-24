@@ -1,0 +1,180 @@
+{
+ "batch": "c17",
+ "items": [
+  {
+   "id": "P0426",
+   "print": "cāviparītānuśāsanapratibaddhaṃ",
+   "base_words": "cīviparītānuśāsanapratibaddhaṃ",
+   "verdict": "base_wrong",
+   "note": "print c-ā-vi"
+  },
+  {
+   "id": "P0427",
+   "print": "cīviparītānuśāsanapratibaddham",
+   "base_words": "cīviparītānuśāsanapratibaddhaṃ",
+   "verdict": "base_wrong",
+   "note": "printed -baddham ataḥ (m); stretch keeps base spelling of cī/cā, see P0426"
+  },
+  {
+   "id": "P0428",
+   "print": "buddhotpādāragaṇato",
+   "base_words": "buddhotpādārāgaṇato",
+   "verdict": "base_wrong",
+   "note": "line 15 prints -dāraga- with short a (line 12 has -dārāga-); kept as printed"
+  },
+  {
+   "id": "P0429",
+   "print": "b",
+   "base_words": "b",
+   "verdict": "base_ok",
+   "note": "section heading [b) Manaskārapratipattiḥ]; Argon dropped it"
+  },
+  {
+   "id": "P0430",
+   "print": "sūtrageyavyākaraṇādidharmā",
+   "base_words": "sūtrageyayyākaraṇādidharmā",
+   "verdict": "base_wrong",
+   "note": "print sūtrage-yavyākaraṇa"
+  },
+  {
+   "id": "P0431",
+   "print": "śrāvakayānam",
+   "base_words": "śrāvakayānāṃ",
+   "verdict": "base_wrong",
+   "note": "italic -yānam printed; reader's pencil mark over the ending"
+  },
+  {
+   "id": "P0432",
+   "print": "sūtrādināṃ",
+   "base_words": "sūtrādināṃ",
+   "verdict": "base_ok",
+   "note": "short i in sūtrādi- at line end"
+  },
+  {
+   "id": "P0433",
+   "print": "tatreyaṃ",
+   "base_words": "tatreyaṃ",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0434",
+   "print": "tatreyam",
+   "base_words": "tatreyam",
+   "verdict": "base_ok",
+   "note": "italic tatreyam asaktir"
+  },
+  {
+   "id": "P0435",
+   "print": "śrutaciṃtābhāvanāmayyā",
+   "base_words": "śrutacintābhāvanāmayyā",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0436",
+   "print": "prajñayā'rthasadbhāvam",
+   "base_words": "prajñayā'rthasadbhāvaṃ",
+   "verdict": "base_wrong",
+   "note": ""
+  },
+  {
+   "id": "P0437",
+   "print": "abhyasanam",
+   "base_words": "abhyasanaṃ",
+   "verdict": "base_wrong",
+   "note": "abhyasa-nam across line"
+  },
+  {
+   "id": "P0438",
+   "print": "acintyapuṇyajñāna",
+   "base_words": "acintyapuṇyajñāna",
+   "verdict": "base_ok",
+   "note": "Argon misread"
+  },
+  {
+   "id": "P0439",
+   "print": "anyatamad",
+   "base_words": "anyatamaḍ",
+   "verdict": "base_wrong",
+   "note": "italic d, no underdot"
+  },
+  {
+   "id": "P0440",
+   "print": "kliṣṭasamādhipratyupasthānāt",
+   "base_words": "kliṣṭasamādhiḥpratyupasthānāt",
+   "verdict": "base_wrong",
+   "note": "no visarga; i of dhi slightly damaged"
+  },
+  {
+   "id": "P0441",
+   "print": "saṃbhāvanātmanīty",
+   "base_words": "saṃbhāvanātmanity",
+   "verdict": "base_wrong",
+   "note": "italic -nīty"
+  },
+  {
+   "id": "P0442",
+   "print": "saṃbhāvanābhisaṃdhiṃ",
+   "base_words": "saṃbhāvanābhisamdhiṃ",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0443",
+   "print": "uktam",
+   "base_words": "uktam",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0444",
+   "print": "niṣevanena",
+   "base_words": "niṣevanena",
+   "verdict": "base_ok",
+   "note": "dental n; Argon misread"
+  },
+  {
+   "id": "P0445",
+   "print": "bodhisattvasya",
+   "base_words": "bodhisattvasya",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0446",
+   "print": "idāniṃ",
+   "base_words": "idānīm",
+   "verdict": "base_wrong",
+   "note": "print idāniṃ with short i (misprint for idānīṃ), kept as printed"
+  },
+  {
+   "id": "P0447",
+   "print": "pratividhyatīti",
+   "base_words": "pratividhyatiti",
+   "verdict": "base_wrong",
+   "note": ""
+  },
+  {
+   "id": "P0448",
+   "print": "aviparītaṃ",
+   "base_words": "aviparitaṃ",
+   "verdict": "base_wrong",
+   "note": ""
+  },
+  {
+   "id": "P0449",
+   "print": "māyādinām",
+   "base_words": "māyādināṃ",
+   "verdict": "base_wrong",
+   "note": "final m certain; mark over i matches the dot of 'Tib.' so read short i (could be ī)"
+  },
+  {
+   "id": "P0450",
+   "print": "saṃti",
+   "base_words": "santi",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  }
+ ]
+}

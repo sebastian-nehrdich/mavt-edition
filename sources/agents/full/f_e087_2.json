@@ -1,0 +1,339 @@
+{
+ "chunk": "f_e087_2",
+ "lacunae": [
+  {
+   "id": "F1076",
+   "reconstruction": "a rt",
+   "aksaras": 2,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "don dngos po med par shes pas kyang (BO_T06_D4032:312a-25)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1290",
+     "shows": "bhāṣya 'tac cārthābhāvajñānaṃ', so arthābhāvajñānaṃ is required"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~27, but that rests on a margin estimate outside the photo; the leaf edge is visible at x~40 and line 1 starts at the margin (x~160). No physical lacuna; mine 2 akṣaras (Yamaguchi's correction).",
+   "rationale": "Leaf intact here: e087_1 l7 ends intact with 'bhakṣayed evam' at the right edge and e087_2 l1 starts at the margin with 'thābhāvajñānaṃ' (no repha visible on the first akṣara). The scribe dropped 'ar' at the page turn; Yamaguchi's 'evam arthābhāvajñānaṃ' is a necessary correction (bhāṣya, Tib. don dngos po med par shes pa), not a supplement for lost text. The size warning is due to the wrong margin estimate."
+  },
+  {
+   "id": "F1077",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "yang dag pa nyid du'am/ log pa nyid du rtogs pa'i (BO_T06_D4032:312a-30/31)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~29 from a margin estimate outside the photo; leaf intact, line starts at the margin x~153; 0",
+   "rationale": "Leaf intact here: line 2 begins at the left margin with 'yato mithyātvena vā', which joins 'samyaktvena vā vikalpa|yato' at the end of line 1. Nothing is lost; the size warning comes from the wrong margin estimate."
+  },
+  {
+   "id": "F1078",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "khams gsum dang ldan pa'i dge ba bzhin du (BO_T06_D4032:312b-5)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~28 from a margin estimate outside the photo; leaf intact, line starts at the margin x~157; 0",
+   "rationale": "Leaf intact here: line 2 ends 'traidhātuka' and line 3 begins at the margin with 'pratisaṃyuktakuśalavad iti'. Nothing is lost."
+  },
+  {
+   "id": "F1079",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "certain",
+   "tibetan": "skyes ma thag tu yang dag par so sor rtog pa nyid tshig par byed do (BO_T06_D4032:312b-12)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~27 from a margin estimate outside the photo; leaf intact, line starts at the margin x~169; 0",
+   "rationale": "Leaf intact here: line 3 ends 'jāyate jāta' and line 4 begins at the margin with 'ṃ ca tām eva bhūtapratyavekṣāṃ'. Nothing is lost."
+  },
+  {
+   "id": "F1080",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "yang dag par so sor rtog pa nyid tshig par byed de (BO_T06_D4032:312b-18)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1298",
+     "shows": "bhāṣya 'jātaṃ ca tām eva bhūtapratyavekṣāṃ vibhāvayati'"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~32 (OCR started late, at x=538); on the image line 5 starts near the margin (x~200) with '…kṣāṃ dahati | vibhāvayatīty'; at most 1-2 akṣaras of 'pratyave' are rubbed at the very edge; 0 to supply",
+   "rationale": "Leaf essentially intact: the OCR missed the first ten akṣaras, but the image shows '(pratyave)kṣāṃ dahati | vibhāvayatīty arthaḥ' from the margin on, exactly Yamaguchi's text. Nothing to supply beyond what Yamaguchi prints."
+  },
+  {
+   "id": "F1081",
+   "reconstruction": "v api vikalpo 'nta ityādi | katham ity ata",
+   "aksaras": 13,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "mi byed par rnam par rtog pa yang mtha' ste/ ji lta zhe na de'i phyir/ (BO_T06_D4032:312b-25/26)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1300-1301",
+     "shows": "bhāṣya 'vyāpṛtāv api vikalpo 'ntaḥ / avyāpṛtāv api jñānasya buddhipūrvāṃ kriyāṃ niḥsāmarthyaṃ vā kalpayataḥ' — the ṭīkā quotes the lemma and then explains 'katham ity ata āha'"
+    }
+   ],
+   "quotation": "bhāṣya on MAV V.26 (vyāpṛtāv api … avyāpṛtāv api)",
+   "size": "image says ~28 (margin estimate wrong); on the leaf: x~160-270 rubbed (~2 akṣaras), x 270-640 preserved but faint (~8), gap x 640-848 (~4); total ~14, mine 13",
+   "rationale": "Caution checked: the left part of line 6 is on the leaf (x 270-640). Both OCR models read it as '…ta ityādi' (ft 'ādurbhūta ityādi', r14 'ādanta ityādi'), against their training bias towards Yamaguchi's 'ity adhikṛtam', and on the image the last akṣaras before the daṇḍa look like 'tyā di', with no anusvāra of 'kṛtaṃ'. So the leaf reads '[v āpi vikal]po 'nta ityādi |'. Only the gap at x 640-848 is lost, and it fits 'katham ity ata' (5 akṣaras) before the preserved 'āha'. The Tibetan 'mtha' ste' has no counterpart either way."
+  },
+  {
+   "id": "F1082",
+   "reconstruction": "ṇavyāpārakāle saṃbhavaḥ | ato 'jñānaprahāṇasya",
+   "aksaras": 17,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "ye shes ni skad cig pa yin pas spyod pa byed pa'i dus na mi srid de/ de bas na mi shes pa spang ba'i mthu med do (BO_T06_D4032:312b-30/31)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~62 (margin estimate at x=-1146 is wrong: the leaf edge is visible, lines 1-4 start at x~160). The lost stretch is x~160-848 = ~15 akṣaras at 45 px (~21 at 32 px); mine 17",
+   "rationale": "Line 7 of e087_2 is broken off at the left up to x 848; nothing is legible there. Yamaguchi's supplement matches the Tibetan clause by clause: spyod pa byed pa'i dus = vyāpārakāle, mi srid = (na) saṃbhavaḥ, de bas na = ataḥ, mi shes pa spang ba = ajñānaprahāṇa, joining the preserved 'niḥsāmarthyam' (mthu med). It fits the space. Kept."
+  },
+  {
+   "id": "F1083",
+   "reconstruction": "ṃ bhavaty ahaṃ sarvaṃ tamo 'ndhakāraṃ vidhamāmīti | api tu khalu tailapradyotaṃ pratīt",
+   "aksaras": 29,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "'od srungs mar me 'di ltar bdag gis mun pa mun nag thams cad bsal lo snyam du mi sems mod kyi/ 'on kyang mar me la brten nas (BO_T06_D4032:313a-2/3)",
+   "attestations": [
+    {
+     "seg": "SA_K08_kasyparu:690",
+     "shows": "KP §70 'tailapradīpasya naivaṃ bhavaty aham andhakāraṃ vidhamāmīti' (wording of the clause)"
+    },
+    {
+     "seg": "MAVT_e088_1_l2 (preserved) + BO_T06_D4032:313a-10",
+     "shows": "same leaf: 'sarvaṃ tamo 'ndhakāraṃ vigacchati' = Tib. mun pa mun nag thams cad; mun pa mun nag renders tamo 'ndhakāra throughout this passage"
+    },
+    {
+     "seg": "MAVT_e088_1_l1 (preserved)",
+     "shows": "parallel sentence on the leaf: 'jñānasyaivaṃ bhavaty aham ajñānaṃ vidhamāmīti | api tu khalu punar jñānaṃ pratītya'"
+    }
+   ],
+   "quotation": "Kāśyapaparivarta §70 (in the ṭīkā's version)",
+   "size": "image says ~25; with the left margin at x~150 as on lines 4-7, ~20 (±4); mine 29, Yamaguchi 28: both on the long side; dropping 'sarvaṃ' (not in KP) would save 2",
+   "rationale": "Caution checked: no letters are legible on the faded left part of line 1. Yamaguchi's 'sarvaṃ andhakāraṃ' (also a hiatus) mixes KP's 'andhakāraṃ' with the Tibetan 'thams cad'; the Tibetan has mun pa mun nag thams cad, which in this passage always renders 'sarvaṃ tamo 'ndhakāraṃ' (cf. the preserved line 2), so I read 'sarvaṃ tamo 'ndhakāraṃ'. The rest follows the parallel sentence preserved on the leaf and Tib. 'on kyang mar me la brten nas. The leaf's parallel has 'api tu khalu punar', but I leave out 'punar' because the space is already overfull."
+  },
+  {
+   "id": "F1084",
+   "reconstruction": "śūnyas tamo 'ndhakāravyudāsābhiprāyarahito 'pi yasmin prade",
+   "aksaras": 21,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "dper na mar me ni byed pas stong zhing mun pa mun nag bsal bar bsam pa med kyang / phyogs gang du byung ba'i phyogs der (BO_T06_D4032:313a-9/10)",
+   "attestations": [
+    {
+     "seg": "dict bo 'bsal ba'",
+     "shows": "bsal ba = vyudāsa (17), nirākṛ, nirāsa"
+    },
+    {
+     "seg": "dict bo 'bsam pa'",
+     "shows": "bsam pa = abhiprāya (502), āśaya"
+    },
+    {
+     "seg": "MAVT_e088_1_l5 (preserved, left part)",
+     "shows": "the leaf itself uses 'vyudāsaḥ śakyate kartum' for bsal bar bya (313a-24)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~24; with the margin at x~150, ~19; mine 21, Yamaguchi 23",
+   "rationale": "Yamaguchi's compound is good and fits the Tibetan (byed pas stong = vyāpāraśūnya, bsal bar bsam pa med = vyudāsābhiprāyarahita). But his 'rahitaś ca punar' has no Tibetan counterpart: the Tibetan has concessive 'kyang' (\"although it has no intention…\"), i.e. 'rahito 'pi'. This change also brings the length down to the space. A faint fragment at x~465-615 on this line could not be read."
+  },
+  {
+   "id": "F1085",
+   "reconstruction": "ā'bhāvāc ca | evaṃ ca jñānasya vyāpāra",
+   "aksaras": 13,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "ye shes ni rnam par mi rtog pa dang / dpyod pa med pa'i phyir ro/ / de ltar ye shes ni byed pa'i mthu med la/ (BO_T06_D4032:313a-12/14)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:313a-12",
+     "shows": "'ye shes ni rnam par mi rtog pa dang / dpyod pa med pa'i phyir ro': two coordinated reasons (nirvikalpatvāt ... abhāvāc ca), no iti"
+    },
+    {
+     "seg": "BO_T06_D4032:313a-14",
+     "shows": "'de ltar ye shes ni byed pa'i mthu med la' = evaṃ ca jñānasya vyāpāra(sāmarthyābhāvāt)"
+    },
+    {
+     "seg": "BO_T11_D4218:338b-21<>SA_T11_bsa064_u:651",
+     "shows": "'rnam par dpyod pa med pa'i phyir ro' = 'vicārābhāvāt' (... med pa'i phyir = ...abhāvāt)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~20; with the margin at x~150, ~16; mine 13 (Yamaguchi 14)",
+   "rationale": "I changed Yamaguchi's first piece on purpose. 'kriyā'bhāvārtheti' is not sound Sanskrit, and the Tibetan has two coordinated reasons, 'rnam par mi rtog pa dang / … med pa'i phyir', i.e. 'nirvikalpatvāt kriyābhāvāc ca', with no 'iti'. At the end of line 2 the image seems to show 'kriyā'bhā…' after 'nirvikalpatvāt', which confirms 'kriyā' and 'abhāva'. 'evaṃ ca jñānasya vyāpāra(sāmarthyābhāvāt)' = de ltar ye shes ni byed pa'i mthu med is kept. Faint traces on line 3 at x 210-460 and 690-900 could not be read.",
+   "attestations_pre_cite": [
+    {
+     "seg": "BO_T11_D4218:338b-21<>SA_T11_bsa064_u:651",
+     "shows": "'dpyod pa med pa'i phyir' = '…abhāvāt' (vicārābhāvāt)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The Tibetan gives two coordinated ablatives with no 'iti', which supports 'kriyā'bhāvāc ca' over Yamaguchi's unsound 'kriyā'bhāvārtheti'. 'kriyā' itself rests on the reading of the image.",
+    "changes": [
+     {
+      "seg_old": "BO_T11_D4218:338b-21<>SA_T11_bsa064_u:651",
+      "outcome": "ok_as_is",
+      "note": "tools/bosa.py shows the pair 'mi shes pa'i rtogs pa dag la ni/ rnam par dpyod pa med pa'i phyir ro' = 'jaḍasya pratipattau vicārābhāvāt'. 'abhāvāt' is there inside 'vicārābhāvāt'. False alarm."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F1086",
+   "reconstruction": "lpayati yatheyatā kālena notpannapūrvaḥ pratipakṣas tat",
+   "aksaras": 21,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "gal te gnyen po ma skyes pa'am … de ltar dus ji srid du sngon gnyen po ma skyes pa de bzhin du da yang mi skye'o snyam pa (BO_T06_D4032:313a-19/20)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:1304",
+     "shows": "bhāṣya 'yadi pratipakṣasyānutpattiṃ vā kalpayati' (gives 'kalpayati')"
+    }
+   ],
+   "quotation": "bhāṣya 'yadi pratipakṣasyānutpattiṃ vā kalpayati'",
+   "size": "image says ~17; mine 21 (Yamaguchi 21). Most of it is on the leaf (see rationale), so the measured 'lacuna' is mostly not lost",
+   "rationale": "Not a real lacuna for the most part: OCR started at x=750, but the image shows faint text from x~180: '(kā)lena notpannapūrvaḥ pratipakṣas tathedānīm', confirming Yamaguchi. Only 'lpayati yatheyatā' (end of line 3 after 'ka', or the rubbed first akṣaras of line 4) is not legible. It is required by the bhāṣya ('kalpayati') and the Tibetan (de ltar dus ji srid du … de bzhin du = yatheyatā kālena … tathā). Kept."
+  },
+  {
+   "id": "F1087",
+   "reconstruction": "ajñānasya na jñānena tatkṣaṇikena vyudāsaḥ śaky",
+   "aksaras": 18,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "mi shes pa de yun ring po nas gnas pa'i phyir/ ye shes skad cig pa des bsal bar bya mi nus so (BO_T06_D4032:313a-23/24)",
+   "attestations": [],
+   "quotation": "",
+   "size": "image says ~17; mine 18. Most of it is legible on the leaf",
+   "rationale": "Mostly on the leaf: line 5 begins at x~185, and the image shows faint '…(jñā)nena tatkṣaṇikena vyudāsaḥ śakya(te kartum)'. Only the first 3-5 akṣaras ('ajñānasya na') are rubbed; they are required by the Tibetan (mi shes pa de). Yamaguchi's text agrees with what can be read. Kept."
+  },
+  {
+   "id": "F1088",
+   "reconstruction": "yān na kena cit tailapradyotaḥ kṛto bhavati | atha tatra",
+   "aksaras": 19,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "lo brgya stong 'das par sus kyang lan 'ga' yang mar me ma bus pa der mi la la zhig gis (BO_T06_D4032:313a-27)",
+   "attestations": [
+    {
+     "seg": "SA_K08_kasyparu:697-698",
+     "shows": "KP §71 'varṣāsahasrasyātyayena na tat kadācit tailapradyotaḥ kṛto bhavet* atha ca tatra kaścid eva puruṣaḥ'"
+    }
+   ],
+   "quotation": "Kāśyapaparivarta §71",
+   "size": "image says ~13 (OCR began at x=523); in fact line 6 starts at the margin (x~150) with faint 'tailapradyotaḥ kṛto bhavati | atha tatra', so at most 'na kena cit' is lost/illegible. Mine 19 = Yamaguchi, but most of it is on the leaf",
+   "rationale": "Caution checked: the left part of line 6 is on the leaf, and I read 'tai(la)pra dyotaḥ kṛto bhavati | atha tatra' from x~150 on. That confirms Yamaguchi (KP: 'tailapradyotaḥ kṛto bhavet atha ca tatra'). The Tibetan and KP also have 'kadācit' (lan 'ga' yang), but there is no room for it on the leaf, so I do not add it. Kept."
+  },
+  {
+   "id": "F1089",
+   "reconstruction": "",
+   "aksaras": 0,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "gdon mi 'tshal bar ma mchis par 'gyur ro (BO_T06_D4032:313b-6)",
+   "attestations": [
+    {
+     "seg": "SA_K08_kasyparu:702",
+     "shows": "KP 'na vigantum avaśyaṃ tena vigatavyaṃ'"
+    }
+   ],
+   "quotation": "Kāśyapaparivarta §71",
+   "size": "image says ~4; line 7 starts at the margin (x~155), as lines 4-6 do; 0",
+   "rationale": "Leaf intact here: line 7 begins at the margin with '(t)tena vigantavyam'. Line 6 seems to end '…na vigantu(m)', so 'avaśyaṃ' appears not to be on the leaf: see the reading for MAVT_e088_1_l7. Yamaguchi prints 'avaśyaṃ' unmarked. It is required by Tib. gdon mi 'tshal bar and by KP."
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e087_2_l3",
+   "yamaguchi": "pratītyāgnir jāyate jātaś ca samānas tad eva kāṣṭhadvayaṃ dahati",
+   "ms": "image: '…rjāyate jātaḥ samānas tad eva kāṣṭha…', no 'śca' conjunct (both OCR: jātaḥ samānas)",
+   "proposed": "pratītyāgnir jāyate jātaḥ samānas tad eva kāṣṭhadvayaṃ dahati",
+   "basis": "manuscript",
+   "type": "addition",
+   "confidence": "probable",
+   "tibetan": "byung ma thag tu shing de gnyis tshig par byed pa (BO_T06_D4032:312b-10)",
+   "rationale": "'jātaḥ samānaḥ' is the idiom 'as soon as it has arisen', rendered by Tib. byung ma thag tu. Yamaguchi's 'ca' is not on the leaf and not needed."
+  },
+  {
+   "line": "MAVT_e088_1_l1",
+   "yamaguchi": "api tu khalu jñānaṃ pratītyājñānaṃ vigacchatīti",
+   "ms": "image: 'api tu khalu punar jñānaṃ pratītyājñānaṃ vigacchatīti' (both OCR read 'punar')",
+   "proposed": "api tu khalu punar jñānaṃ pratītyājñānaṃ vigacchatīti",
+   "basis": "manuscript",
+   "type": "omission",
+   "confidence": "probable",
+   "tibetan": "'on kyang ye shes la brten nas (BO_T06_D4032:313a-6)",
+   "rationale": "The leaf has 'punar', and 'api tu khalu punar' is idiomatic sūtra Sanskrit (cf. KP 'athā ca punaḥ'). Yamaguchi drops it."
+  },
+  {
+   "line": "MAVT_e088_1_l3",
+   "yamaguchi": "samākālatve 'pi vikalpo 'nta ity anuvartate",
+   "ms": "image: 'sa ma kā la tve' (no ā after s; r14 OCR samakālatve)",
+   "proposed": "samakālatve 'pi vikalpo 'nta ity anuvartate",
+   "basis": "manuscript",
+   "type": "form",
+   "confidence": "probable",
+   "tibetan": "dus mnyam pa nyid du rnam par rtog pa yang mtha'o (BO_T06_D4032:313a-17)",
+   "rationale": "The leaf reads 'samakālatve', the form of the kārikā ('ajanmasamakālatve', SA_T06_vmvkbh_u:1235) and the bhāṣya ('samakālatve 'pi', SA_T06_vmvkbh_u:1304)."
+  },
+  {
+   "line": "MAVT_e088_1_l3",
+   "yamaguchi": "pradīpavat sattāmātreṇa vipakṣanirākaraṇād iti",
+   "ms": "image: '…mātreṇa pra ti pakṣanirākaraṇād iti': two akṣaras before 'pakṣa' (both OCR: pratipakṣa)",
+   "proposed": "pradīpavat sattāmātreṇa vipakṣanirākaraṇād iti",
+   "basis": "emendation",
+   "type": "wrong word",
+   "confidence": "probable",
+   "tibetan": "mar me bzhin du yod pa tsam gyis mi mthun pa'i phyogs sel to (BO_T06_D4032:313a-15)",
+   "rationale": "The leaf seems to read 'pratipakṣa-', which makes no sense: knowledge removes its adverse factor, not its antidote. Tib. mi mthun pa'i phyogs = vipakṣa. Yamaguchi's 'vipakṣa' is a silent emendation and should be marked as one."
+  },
+  {
+   "line": "MAVT_e088_1_l6",
+   "yamaguchi": "tat kiṃ manyase Kāśyapāpi tu tamo 'ndhakārasyaivaṃ bhaved",
+   "ms": "image: '…kāśyapāpi nu tamondhakārasyaivaṃ bhaved…' (both OCR 'āpi nu')",
+   "proposed": "tat kiṃ manyase Kāśyapāpi nu tamo 'ndhakārasyaivaṃ bhaved",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "'od srungs de ji snyam du sems/ mun pa mun nag de 'di ltar … snyam du sems sam (BO_T06_D4032:313b-1/3)",
+   "rationale": "'tat kiṃ manyase … api nu' is the standard question formula (KP §65: 'tat kiṃ manyase kāśyapa api nu sa glānapuruṣaḥ', SA_K08_kasyparu:674). It matches the interrogative Tib. 'sems sam'. 'api tu' (\"but\") makes no sense here."
+  },
+  {
+   "line": "MAVT_e088_1_l7",
+   "yamaguchi": "karmakleśa ekena yoniśomanaskārapratyavekṣayā vigacchati",
+   "ms": "image: '…karmakleśa ekena yoniśomanaskāreṇa vigacchati' (both OCR 'yoniśomanaskāreṇa')",
+   "proposed": "karmakleśa ekena yoniśomanaskāreṇa vigacchati",
+   "basis": "manuscript",
+   "type": "misreading",
+   "confidence": "probable",
+   "tibetan": "tshul bzhin yid la byed pa'i so sor rtog pa gcig gis med par 'gyur ro (BO_T06_D4032:313b-8)",
+   "rationale": "The leaf has 'yoniśomanaskāreṇa' and no 'pratyavekṣayā'. Yamaguchi replaced it with a retranslation of the Tibetan. The Tibetan (and KP 'yoniśomanasīkāraprajñāpratyavekṣaṇena', SA_K08_kasyparu:703) has a fuller wording, which the translators may have taken from their KP. Print the manuscript and note the Tibetan."
+  },
+  {
+   "line": "MAVT_e088_1_l7",
+   "yamaguchi": "na vigantum avaśyaṃ tena vigantavyam",
+   "ms": "image: line 6 ends '…kṛte na vigantu(m)' at the right edge, line 7 begins at the margin with '(t)tena vigantavyaṃ'; 'avaśyaṃ' not seen",
+   "proposed": "na vigantum ⟨avaśyaṃ⟩ tena vigantavyam",
+   "basis": "emendation",
+   "type": "omission",
+   "confidence": "possible",
+   "tibetan": "gdon mi 'tshal bar ma mchis par 'gyur ro (BO_T06_D4032:313b-6)",
+   "rationale": "'avaśyaṃ' seems to have been dropped by the scribe at the line break. It is required by Tib. gdon mi 'tshal bar and by KP 'avaśyaṃ tena vigatavyaṃ' (SA_K08_kasyparu:702), so it should be printed as a supplement, not as manuscript text."
+  }
+ ],
+ "notes": "The dossier's margin estimate for MAVT_e087_2 (x=-1146) is wrong: the left edge of the leaf is in the photograph (x~40) and lines 1-4 start at the margin (x~155-170). F1076-F1080 are therefore no lacunae. F1076 is a scribal omission of 'ar' at the page turn ('evam | thābhāva-'). On e087_2 the left end is lost only on lines 6 (gap x 640-848; x 270-640 preserved, '…po 'nta ityādi |') and 7 (to x 848). On MAVT_e088_1 the line cutter missed faint but partly legible text at the left of lines 4-6. Line 4 has '(kā)lena notpannapūrvaḥ pratipakṣas tathe-' from x~180, line 5 '…nena tatkṣaṇikena vyudāsaḥ śakya-' from x~185, line 6 'tailapradyotaḥ kṛto bhavati | atha tatra' from x~150. Line 7 starts at the margin (x~155). Lines 1-3 of e088_1 are faded at the left; only illegible traces remain (line 2 x~465-615, line 3 x 210-460 and 690-900). On e087_2 l2 the words 'samyaktvam a-' are under an ink blot (OCR 'natākleśa' is noise); Yamaguchi's text fits Tib. yang dag pa nyid. The OCR line ends of e087_2 l7 and e088_1 l6 (r14) contain repetition garbage, not text."
+}

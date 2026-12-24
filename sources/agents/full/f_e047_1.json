@@ -1,0 +1,432 @@
+{
+ "chunk": "f_e047_1",
+ "lacunae": [
+  {
+   "id": "F0575",
+   "reconstruction": "t | vyaktāvyaktaṃ tu bhogyam acetanatvāt | atha vā yaḥ śubhāśubhaiḥ karmabhir utpadyate sa eva tatpha",
+   "aksaras": 32,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "gsal ba dang mi gsal ba ni sems med pa'i phyir bza' ba'o/ / yang na dge ba dang mi dge ba'i las rnams kyi bar du skye ba gang yin pa de nyid de'i 'bras bu la za bar byed do snyam pa (BO_T06_D4032:255b-12, 255b-13)",
+   "attestations": [
+    {
+     "seg": "SA_GSP31_iskamatu:942",
+     "shows": "Sāṃkhya formula 'yasyedaṃ bhoktur vyaktāvyaktaṃ bhogyam': vyakta/avyakta are the bhogya of the bhoktṛ"
+    },
+    {
+     "seg": "BO_T06_D4035:4b-10<>SA_T06_n1394u:148",
+     "shows": "... bza' ba ... = ... bhojyaṃ ...: bza' ba renders a gerundive"
+    },
+    {
+     "seg": "BO_T06_D4032:255b-12",
+     "shows": "gsal ba dang mi gsal ba ni sems med pa'i phyir bza' ba'o"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2810",
+     "shows": "śubhāśubhasya karmaṇa in the same passage, so Yamaguchi's śubhāśubhaiḥ is kept"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~64, but that comes from the side's estimated margin at x=-2920 and is meaningless. e047_1 l1 begins at the leaf's own left margin (Yamaguchi's '(42, b)' falls exactly at tatpha|lānāṃ, and the folio number stands in the left margin of e047_1 l4). So this stretch is the lost right end of the last recto line after e045_2 l7 'cetanatvā'. Mine 33, the same as Yamaguchi's",
+   "rationale": "The leaf is intact at the left of e047_1 l1, so the loss belongs to the end of the recto. Yamaguchi's text fits the Tibetan. The only change is bhojanam > bhogyam: Tibetan bza' ba is a gerundive ('what is to be enjoyed'), and the attested Sāṃkhya pair is bhoktṛ/bhogya (Māṭharavṛtti 'vyaktāvyaktaṃ bhogyam'). The junctions t / tatpha are kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_GSP31_iskamatu:942",
+     "shows": "Sāṃkhya formula 'bhoktur vyaktāvyaktaṃ bhogyam': vyakta/avyakta are the bhogya of the bhoktṛ"
+    },
+    {
+     "seg": "BO_T06_D4035:4b-10<>SA_T06_n1394u:148",
+     "shows": "bza' ba = bhojya (gerundive), not only 'food'"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2810",
+     "shows": "śubhāśubhasya karmaṇa in the same passage, so Yamaguchi's śubhāśubhaiḥ is kept"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "Tibetan 'bza' ba' is a gerundive (= bhojya in Yogācārabhūmi), and the attested Sāṃkhya pair is bhoktṛ / vyaktāvyaktaṃ bhogyam. bhogyam is supported.",
+    "changes": [
+     {
+      "seg_old": "BO_T06_D4035:4b-10<>SA_T06_n1394u:148",
+      "outcome": "ok_as_is",
+      "note": "The full pair in bosa reads '... bza' ba dang / btung ba ...' = '... bhojyaṃ peyaṃ lehyaṃ ...'. seg.py prints only the first clause of the Sanskrit line, which is why the check failed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0576",
+   "reconstruction": "eti yo grāhaḥ | yo vā karaṇādyupetas tās tāḥ kriyāḥ karoti sa ātmeti kartṛtvagrāhaḥ | svatantragrāha iti yat svairaṃ vaśitvaṃ sa ātmā | yo 'dhikāraḥ sātmeti yo",
+   "aksaras": 52,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "...bdag nyid kyis byed par 'dzin pa gang yin pa'o/ / yang na byed pa dang ldan pa gang zhig bya ba de dang de dag byed pa ni bdag go zhes byed par 'dzin pa'o/ / rang dbang du 'dzin pa zhes bya ba ni rang dgar dbang byed pa gang yin pa de ni bdag go/ / dbang du bya ba gang yin pa de ni bdag go zhes bya bar 'dzin pa gang yin pa'o (BO_T06_D4032:255b-14, 255b-16, 255b-17, 255b-18)",
+   "attestations": [
+    {
+     "seg": "MITRA dict 'rang dgar'",
+     "shows": "rang dgar = svaira (4), svecchā, svacchanda"
+    },
+    {
+     "seg": "MITRA dict 'dbang du bya ba'",
+     "shows": "dbang du bya ba = adhikāra (19) in scholastic texts"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:681-682",
+     "shows": "bhāṣya list: kartṛtvagrāhaḥ, svatantragrāhaḥ"
+    }
+   ],
+   "quotation": "bhāṣya terms kartṛtvagrāha, svatantragrāha (SA_T06_vmvkbh_u:681-682)",
+   "size": "image says ~61, measured against the bogus margin. In fact the leaf has e047_1 l1 running to its right end ('karmaṇāṃ kar[t]eti' is visible there), then a gap of about 4 akṣaras ('yo grāhaḥ |'), then the separately photographed fragment MAVT_e046_1 l1, which preserves 'yo vā karaṇādy?petas tās tāḥ kriyāḥ karoti sa ātmeti ka', then about 28 lost akṣaras to the end of the line. Mine 52 in all, of which about 32 are really lost, which fits",
+   "rationale": "MAVT_e046_1 is the broken-off right-hand piece of this same side. Its line 1 preserves the middle of this stretch, word for word as Yamaguchi has it (both OCRs read 'ayetas' for upetas, but the image cannot decide between them). The lost rest renders the Tibetan exactly, and adhikāra for dbang du bya ba and svaira for rang dgar are both attested. No change is needed."
+  },
+  {
+   "id": "F0577",
+   "reconstruction": "tvagrāhaḥ | adhipatitvagrāha iti yo 'dhipatiḥ prabhur īśvaraḥ sa ātmeti | phalasyaiva vānurūpyeṇa taccaraṇasyādhipatitvam ātmety adhipatitvagrāhaḥ | nityatvagrāha iti hetvādivastunā p",
+   "aksaras": 64,
+   "vs_yamaguchi": "small changes",
+   "confidence": "possible",
+   "tibetan": "bdag por 'dzin pa zhes bya ba ni bdag po dang rje bo dang dbang phyug gang yin pa de ni bdag go snyam du sems pa'o/ / yang na 'bras bu dang mthun par de la spyod pa'i bdag po ni bdag go snyam du sems pa ni bdag por 'dzin pa'o/ / rtag par 'dzin pa zhes bya ba ni rgyu la sogs pa dngos po rnam pa lngas (BO_T06_D4032:255b-20, 255b-21, 255b-22)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4053:82a-21<>SA_T06_abhsubhu:3222",
+     "shows": "'bras bu dang mthun par = phalānurūpyeṇa"
+    },
+    {
+     "seg": "BO_T06_D4049:85b-37<>SA_T06_asabhs_u:1941",
+     "shows": "so so dang mthun par = tadānurūpyeṇa"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:682",
+     "shows": "bhāṣya: adhipatitvagrāho nityatvagrāhaḥ"
+    }
+   ],
+   "quotation": "bhāṣya terms adhipatitvagrāha, nityatvagrāha (SA_T06_vmvkbh_u:682)",
+   "size": "image says ~66, which is bogus. In fact there is a gap of about 12 akṣaras between e047_1 l2 'svatantra' and the fragment MAVT_e046_1 l2, which preserves '[i]ti | yo 'dhipatiḥ prabhur īśvaraḥ sa ātmeti | phalasyaiva vā ā[...]'. About 33 akṣaras are lost after it to the end of the line. Mine 62 in all, which fits",
+   "rationale": "Fragment e046_1 l2 (image checked) reads 'phalasyaiva vā ā', not Yamaguchi's 'phalānurūpasyaiva vā'. The Tibetan 'bras bu dang mthun par corresponds to the attested ānurūpyeṇa, so the lost word after 'vā' is most likely ānurūpyeṇa (the MS writes vā ā in hiatus, normalised here to vānurūpyeṇa). The rest (taccaraṇa = de la spyod pa, nityatvagrāha, hetvādivastunā p-) is kept from Yamaguchi. The junctions tvagrāhaḥ and p are unchanged."
+  },
+  {
+   "id": "F0578",
+   "reconstruction": "ḥ kṛtavipranāśaś ca | tathā smṛteḥ pratyabhijñānasya cābhāvaḥ prasajyate | saṃkliṣṭavyavadānatvagrāha iti saṃkleśavyavadānāśrayatvāt | yogitvagrāha iti | ātmani manas",
+   "aksaras": 57,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "byas pa chud zos pa dang / de bzhin du dran pa dang / so sor ngo shes pa yang med par 'gyur ro/ / kun nas nyon mongs pa dang rnam par byang bar 'dzin pa zhes bya ba ni kun nas nyon mongs pa dang rnam par byang ba'i rten yin pa'i phyir ro/ / rnal 'byor can du 'dzin pa zhes bya ba la/ bdag la yid 'dzin pa (BO_T06_D4032:255b-23, 256a-0, 256a-1, 256a-2, 256a-3)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:683",
+     "shows": "bhāṣya: saṃkliṣṭavyavadānatvagrāho yogitvagrāhaḥ"
+    }
+   ],
+   "quotation": "bhāṣya terms saṃkliṣṭavyavadānatvagrāha, yogitvagrāha (SA_T06_vmvkbh_u:683)",
+   "size": "image says ~56, which is bogus. In fact there is a gap of about 8 akṣaras ('ṛtavipranāśaś ca | tathā'), then the fragment MAVT_e046_1 l3, which preserves 'smṛteḥ pratyabhijñānasya cābhāvaḥ prasajyate | saṃkliṣṭavyavadānatva', then about 22 lost akṣaras to the end of the line. Mine 56, which fits",
+   "rationale": "The middle of the stretch survives on e046_1 l3 and agrees with Yamaguchi. The only change is the word division praty abhijñānasya > pratyabhijñānasya (so sor ngo shes pa = pratyabhijñāna, one word). The lost rest matches the Tibetan clause by clause."
+  },
+  {
+   "id": "F0579",
+   "reconstruction": "gaviśeṣo yogaḥ | so 'syāstīti yogī | amuktamuktatvagrāhaś ceti | ātmanaḥ pūrvabandhād vimukta iti yo vikalpaḥ | katham idaṃ daśavidhaṃ kauśalyatattvaṃ mūlatattve 'ntarbha",
+   "aksaras": 56,
+   "vs_yamaguchi": "same",
+   "confidence": "possible",
+   "tibetan": "bdag dang yid sbyor ba'i khyad par ni rnal 'byor te/ de la 'di yod pa ni rnal 'byor can no/ / ma grol ba dang grol ba 'dzin pa zhes bya ba ni bdag sngar bcings pa las grol lo snyam du rnam par rtog pa gang yin pa'o/ / mkhas pa rnam pa bcu po 'di dag rtsa ba'i de kho nar ji ltar 'du (BO_T06_D4032:256a-5, 256a-6, 256a-7, 256a-8)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:684",
+     "shows": "bhāṣya: amuktamuktatvagrāhaś ca"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:685",
+     "shows": "bhāṣya: katham idaṃ daśavidhaṃ kauśalyatatvaṃ mūlatatve 'ntarbhavati"
+    }
+   ],
+   "quotation": "bhāṣya SA_T06_vmvkbh_u:684-685 (amuktamuktatvagrāhaś ca; katham idaṃ daśavidhaṃ kauśalyatattvaṃ mūlatattve 'ntarbhavati)",
+   "size": "image says ~55, which is bogus. In fact there is a gap of about 6 akṣaras ('gaviśeṣo yoga'), then the fragment e046_1 l4 '-ḥ | so 'syāstīti yogī | amuktamuktatvagrāhaś ceti | ātma...', then about 32 lost akṣaras. Mine 56, which fits",
+   "rationale": "e046_1 l4 preserves the middle as Yamaguchi has it, and the end quotes bhāṣya 685 verbatim. Caution: after 'ātma' the fragment shows faint letters that look like 'nā ba/va ddh...' (OCR 'ātmanāvacca/āvanta'), which may not suit Yamaguchi's 'ātmanaḥ pūrvabandhād'. Perhaps a form of baddha stood there (Tib. sngar bcings pa las grol). I could not read it securely, so Yamaguchi's wording is kept."
+  },
+  {
+   "id": "F0580",
+   "reconstruction": "v antarbhavati | asaṃbhāvayataḥ praśnaḥ | yatas triṣu svabhāveṣu te skandhādayo 'ntarbhūtā iti kauśalyaviṣayo 'tra kauśalyaśabdenoktaḥ | na tu kauśalyam eva | ataḥ kauśalyatattvasyā",
+   "aksaras": 60,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "de ngo bo nyid gsum po dag tu ji ltar 'dus te/ mi srid do snyam nas dris pa'o/ / 'di ltar ngo bo nyid gsum du phung po lnga la sogs pa de dag 'dus so zhes bya ba ni mkhas pa'i yul la 'dir mkhas pa zhes bya ba'i sgrar brjod kyi mkhas pa de nyid ma yin te/ de lta bas na mkhas pa'i de kho na (BO_T06_D4032:256a-10, 256a-11, 256a-12, 256a-13)",
+   "attestations": [
+    {
+     "seg": "BO_T06_D4032:256a-11",
+     "shows": "Tibetan of the place (cited range 256a-10..13): mkhas pa'i yul la 'dir mkhas pa zhes bya ba'i sgrar brjod kyi mkhas pa de nyid ma yin te"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4745",
+     "shows": "tatpratipakṣabhūto marga eva nirodhaśabdenoktaḥ (aligned to BO_T06_D4032:307b-15 'lam nyid la 'gog pa'i sgrar brjod do'): X la Y'i sgrar brjod = X Y-śabdenoktaḥ"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4660",
+     "shows": "tad evātrāntaśabdenoktam (aligned to BO_T06_D4032:305a-5 ''dir mtha' zhes bya ba'i sgrar bstan'): 'dir = atra"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:686",
+     "shows": "bhāṣya: yatas triṣu svabhāveṣu te skandhādayo 'ntarbhūtāḥ (the preserved pratīka)"
+    }
+   ],
+   "quotation": "pratīka of bhāṣya SA_T06_vmvkbh_u:686 (preserved on e046_1 l5)",
+   "size": "image says ~68, which is bogus. In fact there is a gap of about 8 akṣaras ('ntarbhavati | asaṃbhā'), then the fragment e046_1 l5 'vayataḥ praśnaḥ | yatas ... 'ntarbhūtā iti k', then the lost line end. Yamaguchi's end part (~38 akṣaras) is about 10 too long for the room left at the end of the line, as estimated from the neighbouring lines (~28-30). Mine ~29 there",
+   "rationale": "Yamaguchi's 'kauśalyaviṣaya etatkauśalyam iti śabdenodbāvitam | na tu tasminn eva kauśalya iti' matches neither the Tibetan nor Sthiramati's idiom. The Tibetan formula X la ... zhes bya ba'i sgrar brjod renders 'X ...śabdenoktaḥ' elsewhere in this ṭīkā (4745, 4660, with 'dir = atra), and mkhas pa de nyid ma yin = 'na tu kauśalyam eva'. 'kauśalyatattvasyāpy adhikāratas tatrāntarbhāvaḥ' gives the genitive that the noun antarbhāvaḥ needs, where Yamaguchi has a loose nominative 'kauśalyatattvam api'. So the last piece is changed from 'a' to 'syā' on purpose, and the leaf's 'py' still joins. The shorter wording also fits the space better.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_sthmavtyg:4745 = BO_T06_D4032:307b-15",
+     "shows": "'lam nyid la 'gog pa'i sgrar brjod do' = 'marga eva nirodhaśabdenoktaḥ': X la Y'i sgrar brjod = X Y-śabdenoktaḥ, with X in the nominative"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4660 = BO_T06_D4032:305a-5",
+     "shows": "'dir mtha' zhes bya ba'i sgrar bstan = atrāntaśabdenoktam: 'dir = atra"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:686",
+     "shows": "bhāṣya: yatas triṣu svabhāveṣu te skandhādayo 'ntarbhūtāḥ (the preserved pratīka)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The ṭīkā's own formula 'X la Y'i sgrar brjod/bstan = X Y-śabdenoktaḥ/-am' with 'dir = atra is confirmed twice. The reconstruction follows the Tibetan, and Yamaguchi's 'etatkauśalyam iti śabdenodbāvitam' does not.",
+    "changes": [
+     {
+      "seg_old": "SA_T06_sthmavtyg:4745 = BO_T06_D4032:307b-15",
+      "outcome": "ok_as_is",
+      "note": "The wording is present. 'Not a pair' only means the general pair index does not hold the ṭīkā. tib.py --yg 4745 aligns it to 307b-15."
+     },
+     {
+      "seg_old": "SA_T06_sthmavtyg:4660 = BO_T06_D4032:305a-5",
+      "outcome": "wording_corrected",
+      "note": "False alarm caused by sandhi. The segment reads 'tad evātrāntaśabdenoktam' (tib.py --yg 4660 = 305a-5)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0581",
+   "reconstruction": "lahetutattvamārgasatyaṃ triṣv antarbhūtam uktam iti | nanv evam api naiva vijñāyante yathā'ntarbhūtā iti pṛṣṭaṃ katham antarbhūtā iti | ataś cāha | parikalpavikalpārthadharmatārthena teṣu te | iti | te",
+   "aksaras": 69,
+   "vs_yamaguchi": "small changes",
+   "confidence": "probable",
+   "tibetan": "'di lta ste dper na 'bras bu dang rgyu'i de kho na lam gyi bden pa gsum du 'dus par bshad pa lta bu'o/ / de nyid ji lta 'dus pa'ang ma shes nas/ ji ltar 'dus she na zhes dris pa dang / de'i phyir/ kun du rtog dang rnam rtog don/ / chos nyid don gyi de dag der/ / zhes bya ba gsungs te (BO_T06_D4032:256a-14, 256a-15, 256a-16, 256a-18, 256a-19, 256a-20)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:687",
+     "shows": "bhāṣya question quoted: 'katham antarbhūtāḥ'"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:688",
+     "shows": "kārikā III.16: parikalpavikalpārthadharmatārthena teṣu te"
+    },
+    {
+     "seg": "BO_T06_D4032:256a-16",
+     "shows": "'ji ltar 'dus shes na zhes dris pa dang / de'i phyir' = pṛṣṭaṃ katham antarbhūtā iti | ataś cāha"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2797 = BO_T06_D4032:255a-14/15",
+     "shows": "same pattern: '... na jñāyata ity ataḥ pṛcchati | katham eṣu ... ity ata āha' = '... de mi shes nas/ ... ji lta zhe na zhes dris pa dang /'"
+    }
+   ],
+   "quotation": "bhāṣya 'katham antarbhūtāḥ' (SA_T06_vmvkbh_u:687) and kārikā III.16 (SA_T06_vmvkbh_u:688)",
+   "size": "image says ~68, which is bogus. In fact there is a gap of about 10 akṣaras, then the fragment e046_1 l6, where a detached sliver shows '(a)ntarbhū' and the main piece shows 'ktam iti | nanv evam api naiva vijñāyante yathā'ntarbhūtā i[ti]', then about 33 lost akṣaras. Mine 68, which fits",
+   "rationale": "The fragment confirms Yamaguchi's 'triṣv antarbhūtam uktam iti | nanv evam ... yathā'ntarbhūtā iti'. The quoted question is restored as in the bhāṣya, 'katham antarbhūtā iti' (Tib. ji ltar 'dus, as for antarbhūtāḥ), in place of Yamaguchi's 'katham antarbhavantīti'. The kārikā is quoted exactly. The junctions la-/te are kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_vmvkbh_u:687",
+     "shows": "bhāṣya question quoted: 'katham antarbhūtāḥ'"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:688",
+     "shows": "kārikā III.16: parikalpavikalpārthadharmatārthena teṣu te"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2797 = BO_T06_D4032:255a-14/15",
+     "shows": "same pattern: '... mi shes nas ... ji lta zhe na zhes dris pa dang / de'i phyir' = '... na jñāyata ity ataḥ pṛcchati | katham ... ity ata āha'"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The question quotes the bhāṣya 'katham antarbhūtāḥ', and the Tibetan 'ji ltar 'dus' agrees. The rest is Yamaguchi's text and the kārikā.",
+    "changes": [
+     {
+      "seg_old": "SA_T06_sthmavtyg:2797 = BO_T06_D4032:255a-14/15",
+      "outcome": "wording_corrected",
+      "note": "Not in the pair index, but the segments are clearly counterparts: 2797 '... na jñāyata ity ataḥ pṛcchati | katham eṣu daśavidham ātmadarśanam ity ata āha', 255a-14 '... de mi shes nas/', 255a-15 '... ji lta zhe na zhes dris pa dang /'. I adjusted 'shows' to quote the actual wording."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0582",
+   "reconstruction": "grāha iti saṃkleśavyavadānāśrayatvāt | yogitvagrāha iti | ātmani manaso dhāraṇaṃ yogaḥ | prāṇamanasor vā nigrahaḥ | ātmano manasā saṃyogaviśeṣo yoga",
+   "aksaras": 53,
+   "vs_yamaguchi": "same",
+   "confidence": "probable",
+   "tibetan": "kun nas nyon mongs pa dang rnam par byang ba'i rten yin pa'i phyir ro/ / rnal 'byor can du 'dzin pa zhes bya ba la/ bdag la yid 'dzin pa ni rnal 'byor ro/ / yang na dbugs dang yid 'gog pa'o/ / bdag dang yid sbyor ba'i khyad par ni rnal 'byor te (BO_T06_D4032:256a-1 to 256a-5)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:683",
+     "shows": "bhāṣya: yogitvagrāhaḥ"
+    }
+   ],
+   "quotation": "bhāṣya term yogitvagrāha (SA_T06_vmvkbh_u:683)",
+   "size": "image says ~57, which is bogus. This stretch contains the whole preserved line e047_1 l4 ('[manas]o dhāraṇaṃ yogaḥ | prāṇamanasor vā nigrahaḥ | ātmano manasā saṃyo'). What is really lost is about 22 akṣaras at the end of e046_1 l3 and about 6 between the two fragments. Mine 53, the same as Yamaguchi's",
+   "rationale": "This is the same stretch as the end of F0578 plus the start of F0579 (MAVT_e046_1 is the right-hand fragment of side e047_1). The middle is preserved on e047_1 l4 and agrees with Yamaguchi, and the lost parts render the Tibetan exactly. No change."
+  },
+  {
+   "id": "F0583",
+   "reconstruction": "ḥ pūrvabandhād vimukta iti yo vikalpaḥ | katham idaṃ daśavidhaṃ kauśalyatattvaṃ mūlatattve 'ntarbhavatīti | kauśalyaṃ hi skaṃdhādiṣu vaicakṣaṇyaṃ | tat kathaṃ triṣu svabhāveṣv antarbhavati | asaṃbhā",
+   "aksaras": 62,
+   "vs_yamaguchi": "same",
+   "confidence": "possible",
+   "tibetan": "bdag sngar bcings pa las grol lo snyam du rnam par rtog pa gang yin pa'o/ / mkhas pa rnam pa bcu po 'di dag rtsa ba'i de kho nar ji ltar 'du shes na zhes bya ba la/ mkhas pa zhes bya ba ni phung po la sogs pa la mkhas pa yin na/ de ngo bo nyid gsum po dag tu ji ltar 'dus te/ mi srid do snyam nas (BO_T06_D4032:256a-7 to 256a-11)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:685",
+     "shows": "bhāṣya: katham idaṃ daśavidhaṃ kauśalyatatvaṃ mūlatatve 'ntarbhavati"
+    }
+   ],
+   "quotation": "bhāṣya SA_T06_vmvkbh_u:685",
+   "size": "image says ~62, which is bogus. The stretch contains the preserved line e047_1 l5 ('[bha]vatīti | kauśalyaṃ hi skaṃdhādiṣu vaicakṣaṇyaṃ | tat kathaṃ triṣu svabhāveṣ[v]'). What is really lost is about 32 akṣaras at the end of e046_1 l4 and about 8 between the fragments. Mine 62",
+   "rationale": "Most of this stretch is preserved on e047_1 l5 and agrees with Yamaguchi, and the bhāṣya quotation is exact. The only doubt is at the start. After 'ātma' the leaf (e046_1 l4) seems to show 'nā ba/va ddh...' rather than 'naḥ pūrva-', so the wording for sngar bcings pa las grol may have been a form of baddha. I could not read it with confidence and keep Yamaguchi's wording, with a flag."
+  },
+  {
+   "id": "F0584",
+   "reconstruction": "auśalyaviṣayo 'tra kauśalyaśabdenoktaḥ | na tu kauśalyam eva | ataḥ kauśalyatattvasyāpy adhikāratas tatrāntarbhāvo na tu svarūpata iti veditavyam | tad yathā phalahetutattvamārgasatyaṃ triṣv antarbhūtam u",
+   "aksaras": 69,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "probable",
+   "tibetan": "mkhas pa'i yul la 'dir mkhas pa zhes bya ba'i sgrar brjod kyi mkhas pa de nyid ma yin te/ de lta bas na mkhas pa'i de kho na skabs kyis der bsdu ba'i dngos po ni ma yin par rig par bya ste/ 'di lta ste dper na 'bras bu dang rgyu'i de kho na lam gyi bden pa gsum du 'dus par bshad pa lta bu'o (BO_T06_D4032:256a-12, 256a-13, 256a-14)",
+   "attestations": [
+    {
+     "seg": "SA_T06_sthmavtyg:4745 = BO_T06_D4032:307b-15",
+     "shows": "'lam nyid la 'gog pa'i sgrar brjod do' = 'marga eva nirodhaśabdenoktaḥ' (X la ...'i sgrar brjod = X ...śabdenoktaḥ, nominative)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4660 = BO_T06_D4032:305a-5",
+     "shows": "''dir mtha' zhes bya ba'i sgrar bstan to' = 'tad evātrāntaśabdenoktam' ('dir ... zhes bya ba'i sgrar = atra ...śabdenoktam)"
+    }
+   ],
+   "quotation": "",
+   "size": "image says ~61, which is bogus. The stretch contains the preserved line e047_1 l6 ('[a]py adhikāratas ... tad yathā phalahetut[attva...]'). What is really lost is the end of e046_1 l5 (~29 in my wording, ~38 in Yamaguchi's, against ~28-30 of room) and about 10 akṣaras between the fragments. Mine 66, Yamaguchi's 77",
+   "rationale": "This is the same text as the end of F0580, so the same evidence applies. 'kauśalyaviṣayo 'tra kauśalyaśabdenoktaḥ | na tu kauśalyam eva' follows the Tibetan and Sthiramati's attested formula, and the genitive 'kauśalyatattvasyāpy' governs the preserved 'antarbhāvo'. The first piece 'auśalyaviṣaya' becomes 'auśalyaviṣayo' (the same word, nominative before 'tra) on purpose. The preserved part and the end ('triṣv antarbhūtam u-', confirmed by the '(a)ntarbhū' sliver on e046_1 l6) are kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_sthmavtyg:4745 = BO_T06_D4032:307b-15",
+     "shows": "X la ...'i sgrar brjod = X ...śabdenoktaḥ (nominative)"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:4660 = BO_T06_D4032:305a-5",
+     "shows": "'dir ... zhes bya ba'i sgrar bstan = atra ...śabdenoktam"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "Both parallels show Sthiramati's formula 'atra X-śabdenoktaḥ' for Tibetan ''dir ... sgrar brjod/bstan'. They support 'kauśalyaviṣayo 'tra kauśalyaśabdenoktaḥ'.",
+    "changes": [
+     {
+      "seg_old": "SA_T06_sthmavtyg:4745 = BO_T06_D4032:307b-15",
+      "outcome": "wording_corrected",
+      "note": "Not in the pair index, but these are clearly counterparts: 'tatpratipakṣabhūto marga eva nirodhaśabdenoktaḥ' / 'de'i gnyen por gyur pa lam nyid la 'gog pa'i sgrar brjod do'. I added the actual wording."
+     },
+     {
+      "seg_old": "SA_T06_sthmavtyg:4660 = BO_T06_D4032:305a-5",
+      "outcome": "wording_corrected",
+      "note": "'atra' is there in sandhi ('evātrāntaśabdenoktam'), and the Tibetan has ''dir mtha' zhes bya ba'i sgrar bstan to'. They are counterparts even though the index does not pair them. I quoted the wording."
+     }
+    ]
+   }
+  },
+  {
+   "id": "F0585",
+   "reconstruction": "pṛṣṭam katham antarbhūtā iti | ataś cāha | parikalpavikalpārthadharmatārthena teṣu te | iti | teṣu triṣu svabhāveṣu te skandhādayo 'ntarbhūtā ity adhikṛtam | tatra dhātvādibhyaḥ pūrvaṃ skandhāḥ prathamam antarbhāvya vaktavyā nirdiṣṭa",
+   "aksaras": 76,
+   "vs_yamaguchi": "rewritten",
+   "confidence": "possible",
+   "tibetan": "ji ltar 'dus she na zhes dris pa dang / de'i phyir/ kun du rtog dang rnam rtog don/ / chos nyid don gyi de dag der/ / zhes bya ba gsungs te/ ngo bo nyid gsum du phung po la sogs pa de dag 'dus so zhes bya ba'i skabs yin no/ / de la khams la sogs pa bas sngar bstan pa'i phyir phung po rnams thog mar bsdus la bshad par bya'o (BO_T06_D4032:256a-16 to 256a-22)",
+   "attestations": [
+    {
+     "seg": "SA_T06_vmvkbh_u:687",
+     "shows": "bhāṣya question: katham antarbhūtāḥ"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:688",
+     "shows": "kārikā III.16 verbatim"
+    },
+    {
+     "seg": "MITRA dict 'thog mar'",
+     "shows": "thog ma(r) = prathamam/prathamatas"
+    },
+    {
+     "seg": "MITRA dict 'bshad par bya'",
+     "shows": "bshad par bya = gerundive of vac (vaktavya), vyākhyā"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2542 = BO_T06_D4032:248b-16",
+     "shows": "mārgasatyam antarbhāvayitavyam = lam gyi bden pa bsdu bar bya (antarbhāv- for bsdu, within this ṭīkā)"
+    }
+   ],
+   "quotation": "bhāṣya 'katham antarbhūtāḥ' (SA_T06_vmvkbh_u:687), kārikā III.16 (SA_T06_vmvkbh_u:688)",
+   "size": "image says ~73, which is bogus. The stretch contains the preserved line e047_1 l7 ('[te]ṣu triṣu svabhāveṣu ... tatra dhātvādibhyaḥ pūrvaṃ ska'). What is really lost is about 33 akṣaras at the end of e046_1 l6 and the gap between e047_1 l7 'ska' and e046_1 l7 'tvāt' (about 14 in mine, about 17 in Yamaguchi's). Mine 75",
+   "rationale": "Two changes. (1) The quoted question is restored as in the bhāṣya: 'katham antarbhūtā iti' instead of Yamaguchi's 'antarbhavantīti'. (2) Yamaguchi's 'skaṃdhānāṃ prathamāntarbhūtatvaṃ prakāśayitavyaṃ' is an odd compound with a verb that does not match the Tibetan. The Tibetan phung po rnams thog mar bsdus la bshad par bya'o maps word for word onto 'skandhāḥ prathamam antarbhāvya vaktavyāḥ' (rnams = nominative plural, thog mar = prathamam, bsdus la = gerund antarbhāvya, bshad par bya = vaktavya). That clause stands before the preserved 'nirdiṣṭatvāt', which goes with 'dhātvādibhyaḥ pūrvaṃ' (khams la sogs pa bas sngar bstan pa'i phyir). The junctions pṛṣṭaṃ and nirdiṣṭa are kept.",
+   "attestations_pre_cite": [
+    {
+     "seg": "SA_T06_vmvkbh_u:687",
+     "shows": "bhāṣya question: katham antarbhūtāḥ"
+    },
+    {
+     "seg": "SA_T06_vmvkbh_u:688",
+     "shows": "kārikā III.16 verbatim"
+    },
+    {
+     "seg": "MITRA dict 'thog mar'",
+     "shows": "thog ma(r) = prathamam/prathamatas"
+    },
+    {
+     "seg": "MITRA dict 'bshad par bya'",
+     "shows": "bshad par bya = gerundive of vac (vaktavya), vyākhyā"
+    },
+    {
+     "seg": "SA_T06_sthmavtyg:2542 = BO_T06_D4032:248b-16",
+     "shows": "bsdu bar bya = antarbhāvayitavyam (antarbhāv- for bsdu)"
+    }
+   ],
+   "cite_audit": {
+    "action": "keep",
+    "reason": "The citation is sound. The reconstruction follows the Tibetan thog mar bsdus la bshad par bya'o and the bhāṣya's katham antarbhūtāḥ.",
+    "changes": [
+     {
+      "seg_old": "SA_T06_sthmavtyg:2542 = BO_T06_D4032:248b-16",
+      "outcome": "ok_as_is",
+      "note": "Both segments printed: 'tadanantaraṃ tu mārgasatyam antarbhāvayitavyam' and 'de'i 'og tu lam gyi bden pa bsdu bar bya ste'. They correspond within the ṭīkā itself. Not in the pair index, but the wording is there."
+     }
+    ]
+   }
+  }
+ ],
+ "readings": [
+  {
+   "line": "MAVT_e046_1_l2",
+   "yamaguchi": "phalānurūpasyaiva vā taccaraṇasyādhipatitvam",
+   "ms": "image checked: 'pha la syai va vā ā' then break; both OCRs agree (phalasyaivavā | ā / phalasauvadhāā). No 'anurūpa' before -syaiva",
+   "proposed": "phalasyaiva vānurūpyeṇa taccaraṇasyādhipatitvam",
+   "basis": "manuscript+emendation",
+   "type": "misreading",
+   "confidence": "possible",
+   "tibetan": "yang na 'bras bu dang mthun par de la spyod pa'i bdag po ni bdag go snyam du sems pa (BO_T06_D4032:255b-21)",
+   "rationale": "The leaf has phalasyaiva vā followed by ā-, not phalānurūpasyaiva vā. 'bras bu dang mthun par corresponds to the attested ānurūpyeṇa (abhsubhu:3222, asabhs_u:1941), so the MS most likely read phalasyaiva vā ānurūpyeṇa. The words after ā- are lost at the break (see F0577)."
+  },
+  {
+   "line": "MAVT_e046_1_l3",
+   "yamaguchi": "smṛteḥ praty abhijñānasya",
+   "ms": "image checked: 'smṛteḥpratyabhijñānasya' written continuously",
+   "proposed": "smṛteḥ pratyabhijñānasya",
+   "basis": "manuscript",
+   "type": "word division",
+   "confidence": "certain",
+   "tibetan": "dran pa dang / so sor ngo shes pa yang med par 'gyur (BO_T06_D4032:255b-23)",
+   "rationale": "pratyabhijñāna (so sor ngo shes pa) is one word. Yamaguchi's split 'praty abhijñānasya', caused by his page marker, is wrong."
+  }
+ ],
+ "notes": "Key finding: MAVT_e046_1 is not a separate side. It is the broken-off right-hand piece of side MAVT_e047_1 (the verso of leaf 42), and its lines 1-7 continue e047_1 lines 1-7 after a small gap (~4-14 akṣaras). e047_1 itself begins at the leaf's own left margin: the folio number is in the left margin at line 4, and Yamaguchi's '(42, b)' falls exactly at the start of l1. The real losses are therefore (a) a small gap between the two pieces on each line and (b) the right end of each line after the e046_1 piece. The dossier's lacunae F0576-F0581 and F0582-F0585 overlap: each contains preserved text of the other piece. I wrote each between its fixed junctions, keeping the two versions of each shared text consistent. The image sizes given in the dossier come from a margin estimate at x=-2920/-3148 and do not apply. F0575 is the lost right end of the last recto line (after e045_2 l7, which looks like the recto of the e046_1 fragment), not a loss at the start of e047_1 l1. Unclear on the leaf: after 'ātma' in e046_1 l4 there are faint letters, perhaps 'nā ba/va ddh', which may contradict Yamaguchi's 'ātmanaḥ pūrvabandhād'. e046_1 l1 'karaṇādy?petas' (OCR 'ayetas') could not be decided from the image. On e047_1 l2 the image supports Yamaguchi's 'vā phalasyotpattau vaśitvam asyeti svatantra' (the OCR's 'dhāryālambyo' and 'eṣo 'ti' are misreadings)."
+}

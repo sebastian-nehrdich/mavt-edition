@@ -1,0 +1,180 @@
+{
+ "batch": "c03",
+ "items": [
+  {
+   "id": "P0076",
+   "print": "yam",
+   "base_words": "yaṃ",
+   "verdict": "base_wrong",
+   "note": "print yam indriya"
+  },
+  {
+   "id": "P0077",
+   "print": "vijñānasvopapattyanukūleṣu",
+   "base_words": "vijñānasvopapattyanukūleṣu",
+   "verdict": "base_ok",
+   "note": "Argon misread v as y"
+  },
+  {
+   "id": "P0078",
+   "print": "abhiniveśacchaṃdarāgalakṣaṇaiś",
+   "base_words": "abhiniveśacchandarāgalakṣaṇaiś",
+   "verdict": "base_wrong",
+   "note": "print chaṃda (anusvāra)"
+  },
+  {
+   "id": "P0079",
+   "print": "kāmadṛṣṭiśīlavratātma",
+   "base_words": "kāmadyiṣṭiśīlavratātma",
+   "verdict": "base_wrong",
+   "note": "print kāmadṛṣṭi; stretch stops before -dṛṣṭiṣu, which is Stanley's emendation (print ātmavādeṣu)"
+  },
+  {
+   "id": "P0080",
+   "print": "vijñānasaṃmūrcchaṇāt",
+   "base_words": "vijñānasammūrcchaṇāt",
+   "verdict": "base_wrong",
+   "note": "print saṃmūrcch- (anusvāra)"
+  },
+  {
+   "id": "P0081",
+   "print": "ityādinaikadaśaprakārārthena",
+   "base_words": "ityādinaikadaśaprakārārthena",
+   "verdict": "base_ok",
+   "note": "print nai-|kadaśa, base matches"
+  },
+  {
+   "id": "P0082",
+   "print": "bhavikaraṇāt",
+   "base_words": "bhāvikaraṇāt",
+   "verdict": "base_wrong",
+   "note": "print bhavi- (short a, short i; h slightly broken)"
+  },
+  {
+   "id": "P0083",
+   "print": "punarbhavapratisaṃdhibaṃdhāj",
+   "base_words": "punarbhavapratisaṃdhibandhāj",
+   "verdict": "base_wrong",
+   "note": "print baṃdhāj (anusvāra)"
+  },
+  {
+   "id": "P0084",
+   "print": "pratisaṃdhibaṃdhābhāvaḥ",
+   "base_words": "pratisaṃdhibandhābhāvaḥ",
+   "verdict": "base_wrong",
+   "note": "print baṃdh- (anusvāra), italic"
+  },
+  {
+   "id": "P0085",
+   "print": "janmasaṃkleśaḥ śeṣāṇy",
+   "base_words": "janmasaṃkleśaḥ śeṣāny",
+   "verdict": "base_wrong",
+   "note": "print śeṣāṇy with retroflex ṇ"
+  },
+  {
+   "id": "P0086",
+   "print": "pravṛttiṃ",
+   "base_words": "pravṛttim",
+   "verdict": "base_wrong",
+   "note": "print pravṛttiṃ labdhvā"
+  },
+  {
+   "id": "P0087",
+   "print": "bhavikaraṇāt",
+   "base_words": "bhavikaraṇāt",
+   "verdict": "base_ok",
+   "note": "print short i"
+  },
+  {
+   "id": "P0088",
+   "print": "Abhūtaparikalpapiṇḍārthaḥ",
+   "base_words": "Abhūtaparikalpapiṇḍārthaḥ",
+   "verdict": "base_ok",
+   "note": "heading printed in brackets [Abhūtaparikalpapiṇḍārthaḥ |]; OCRs dropped it"
+  },
+  {
+   "id": "P0089",
+   "print": "piṇḍārthaḥ punar",
+   "base_words": "piṇḍārthaḥ punar",
+   "verdict": "base_ok",
+   "note": "print piṇḍārthaḥ punar; OCRs dropped/merged"
+  },
+  {
+   "id": "P0090",
+   "print": "asallakṣaṇaṃ",
+   "base_words": "asallakṣaṇaṃ",
+   "verdict": "base_ok",
+   "note": "print asallakṣaṇaṃ"
+  },
+  {
+   "id": "P0091",
+   "print": "asallakṣaṇānupraveśopāyalakṣaṇam",
+   "base_words": "asallakṣaṇānupraveśopāyalakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m"
+  },
+  {
+   "id": "P0092",
+   "print": "prabhedalakṣaṇam",
+   "base_words": "prabhedalakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m (italic)"
+  },
+  {
+   "id": "P0093",
+   "print": "paryāyalakṣaṇam",
+   "base_words": "paryāyalakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m"
+  },
+  {
+   "id": "P0094",
+   "print": "pravṛttilakṣaṇam",
+   "base_words": "pravṛttilakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m"
+  },
+  {
+   "id": "P0095",
+   "print": "aupabhogikam",
+   "base_words": "aupabhogikaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m"
+  },
+  {
+   "id": "P0096",
+   "print": "saṃkleśalakṣaṇam",
+   "base_words": "saṃkleśalakṣaṇaṃ",
+   "verdict": "base_wrong",
+   "note": "print final m"
+  },
+  {
+   "id": "P0097",
+   "print": "Śūnyata",
+   "base_words": "Śūnyatā",
+   "verdict": "base_wrong",
+   "note": "misprint in the print: heading [2) Çūnyata] with short a"
+  },
+  {
+   "id": "P0098",
+   "print": "navaprakāram uktvā",
+   "base_words": "navaprakāraṃ uktvā",
+   "verdict": "base_wrong",
+   "note": "print navaprakāram (italic)"
+  },
+  {
+   "id": "P0099",
+   "print": "'trābhisaṃbaṃdhaḥ",
+   "base_words": "'trābhisambandhaḥ",
+   "verdict": "base_wrong",
+   "note": "print saṃbaṃdhaḥ (two anusvāras)"
+  },
+  {
+   "id": "P0100",
+   "print": "dharmatāvadhārāṇam",
+   "base_words": "dharmatāvadhāraṇam",
+   "verdict": "base_wrong",
+   "note": "misprint in the print: dharmatāva-|dhārāṇam (long ā before ṇ)"
+  }
+ ]
+}

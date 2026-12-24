@@ -1,0 +1,180 @@
+{
+ "batch": "c00",
+ "items": [
+  {
+   "id": "P0001",
+   "print": "śraddhādevatāṃ",
+   "base_words": "śrāddhādevatāṃ",
+   "verdict": "base_wrong",
+   "note": "print çraddhā- with short a"
+  },
+  {
+   "id": "P0002",
+   "print": "paramampāraṃgataḥ",
+   "base_words": "paramampāraṃgataḥ",
+   "verdict": "base_ok",
+   "note": "m printed before p"
+  },
+  {
+   "id": "P0003",
+   "print": "pralīṇāvaraṇaḥ",
+   "base_words": "pralīṇāvaraṇaḥ",
+   "verdict": "base_ok",
+   "note": "OCRs misread l as h"
+  },
+  {
+   "id": "P0004",
+   "print": "vaktṛsamādānadvāreṇa",
+   "base_words": "vaktṛsamādanadvāreṇa",
+   "verdict": "base_wrong",
+   "note": "macron on second ā clear"
+  },
+  {
+   "id": "P0005",
+   "print": "śāstrarūpam",
+   "base_words": "śāstrarūpam",
+   "verdict": "base_ok",
+   "note": "m printed"
+  },
+  {
+   "id": "P0006",
+   "print": "duḥkhabhitāyāś",
+   "base_words": "duḥkhabhītāyāś",
+   "verdict": "unclear",
+   "note": "italic; mark over i is small and dot-like, could be a worn macron; possibly printed short i (misprint)"
+  },
+  {
+   "id": "P0007",
+   "print": "kleśaripuśāsanād",
+   "base_words": "kleśāripuśāsanād",
+   "verdict": "base_wrong",
+   "note": "printed kleça- (short a, line break)"
+  },
+  {
+   "id": "P0008",
+   "print": "kleśajñeyāvaraṇaprahīṇaprāpakasya",
+   "base_words": "kleśajñeyāvaraṇaprahīṇaprāpakasya",
+   "verdict": "base_ok",
+   "note": "ī with macron, small gap after h; OCRs misread"
+  },
+  {
+   "id": "P0009",
+   "print": "nipate",
+   "base_words": "nīyate",
+   "verdict": "base_wrong",
+   "note": "print reads nipate (dot on i, clear p); pencil stroke through it; misprint in the print (fn.5 Ms. pratīyate)"
+  },
+  {
+   "id": "P0010",
+   "print": "jñeyāvaraṇāc",
+   "base_words": "jñeyāvaranāc",
+   "verdict": "base_wrong",
+   "note": "jñey- / āvaraṇāc across page break, ṇ dotted"
+  },
+  {
+   "id": "P0011",
+   "print": "karuṇāsaṃpat",
+   "base_words": "karuṇāsampat",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0012",
+   "print": "prajñāsaṃpac",
+   "base_words": "prajñāsampac",
+   "verdict": "base_wrong",
+   "note": "prajñāsaṃ-pac, anusvāra printed"
+  },
+  {
+   "id": "P0013",
+   "print": "vaktāraṃ",
+   "base_words": "vaktāram",
+   "verdict": "base_wrong",
+   "note": "last word of p.4, anusvāra printed"
+  },
+  {
+   "id": "P0014",
+   "print": "kariṣyasity",
+   "base_words": "kariṣyasity",
+   "verdict": "base_ok",
+   "note": "short i printed"
+  },
+  {
+   "id": "P0015",
+   "print": "pratyekam",
+   "base_words": "pratyekaṃ",
+   "verdict": "base_wrong",
+   "note": "m printed"
+  },
+  {
+   "id": "P0016",
+   "print": "pṛthivīdhātuḥ",
+   "base_words": "pṛthividhātuḥ",
+   "verdict": "base_wrong",
+   "note": "ī printed"
+  },
+  {
+   "id": "P0017",
+   "print": "astīti",
+   "base_words": "astiti",
+   "verdict": "base_wrong",
+   "note": "macron over first i"
+  },
+  {
+   "id": "P0018",
+   "print": "asaṃbhavād",
+   "base_words": "asambhavād",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0019",
+   "print": "śrāvakādiṣādhāraṇam",
+   "base_words": "śrāvakādiṣādhāraṇam",
+   "verdict": "base_ok",
+   "note": "ṣ printed"
+  },
+  {
+   "id": "P0020",
+   "print": "tadanaṃtaraṃ",
+   "base_words": "tadanantaraṃ",
+   "verdict": "base_wrong",
+   "note": "printed tadanaṁtaraṁ"
+  },
+  {
+   "id": "P0021",
+   "print": "yānānuttaryam ante nirdiṣṭam iti | tatra",
+   "base_words": "yānānuttaryam ante nirdiṣṭam iti | tatra",
+   "verdict": "base_ok",
+   "note": "p.9 ends with this text ([iti] bracketed); OCRs read the chapter heading on p.10"
+  },
+  {
+   "id": "P0022",
+   "print": "kathaṃ",
+   "base_words": "kasmād",
+   "verdict": "base_wrong",
+   "note": "italic kathaṁ vayam printed"
+  },
+  {
+   "id": "P0023",
+   "print": "saṃśayāpanayanārthaṃ",
+   "base_words": "saṃśayāpanayanārtham",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0024",
+   "print": "chūnyatā",
+   "base_words": "śūnyatā",
+   "verdict": "base_wrong",
+   "note": "p.12 opens chūnyatā (sandhi after yasmāc)"
+  },
+  {
+   "id": "P0025",
+   "print": "vidyaṃta",
+   "base_words": "vidyanta",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  }
+ ]
+}

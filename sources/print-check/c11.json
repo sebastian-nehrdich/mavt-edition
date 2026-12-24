@@ -1,0 +1,180 @@
+{
+ "batch": "c11",
+ "items": [
+  {
+   "id": "P0276",
+   "print": "yasmiṃs",
+   "base_words": "yasmims",
+   "verdict": "base_wrong",
+   "note": "print smiṁs (p.142 line 1)"
+  },
+  {
+   "id": "P0277",
+   "print": "a",
+   "base_words": "a",
+   "verdict": "base_ok",
+   "note": "section heading [a) Skandhārthaḥ]"
+  },
+  {
+   "id": "P0278",
+   "print": "atītānāgatapratyutpannam",
+   "base_words": "atītānāgatapratyutpannaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0279",
+   "print": "rūpaskaṃdha",
+   "base_words": "rūpaskandha",
+   "verdict": "base_wrong",
+   "note": "printed rūpa-skaṁdha across line break"
+  },
+  {
+   "id": "P0280",
+   "print": "b",
+   "base_words": "b",
+   "verdict": "base_ok",
+   "note": "section heading [b) Dhātvarthaḥ]"
+  },
+  {
+   "id": "P0281",
+   "print": "opabhogāyadvārārthena",
+   "base_words": "bopabhogāyadvārārthena",
+   "verdict": "base_wrong",
+   "note": "print: vedan[Tib. 94, b]opabhogāya-dvārārthena; the b is the folio letter of the Tib. marker, word is vedanopabhogāya°"
+  },
+  {
+   "id": "P0282",
+   "print": "bhoktṛtvagrāho",
+   "base_words": "bhoktṛtvagrāho",
+   "verdict": "base_ok",
+   "note": "printed bhoktritvagrāho"
+  },
+  {
+   "id": "P0283",
+   "print": "pariṇāmaviśeṣaprāptam",
+   "base_words": "pariṇāmaviśeṣaprāptaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0284",
+   "print": "ādhyātmikam",
+   "base_words": "ādhyātmikaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0285",
+   "print": "āyatanam",
+   "base_words": "āyatanaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0286",
+   "print": "bāhyāyatanam",
+   "base_words": "bāhyāyatanaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m (italic)"
+  },
+  {
+   "id": "P0287",
+   "print": "bāhyam",
+   "base_words": "bāhyaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0288",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0289",
+   "print": "vāsattvam",
+   "base_words": "vāsattvaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m (italic)"
+  },
+  {
+   "id": "P0290",
+   "print": "nirīhānityasamarthapratyayotpannārthaḥ",
+   "base_words": "nirihānityasamarthapratyayotpannārthaḥ",
+   "verdict": "base_wrong",
+   "note": "second i has no dot (ī, macron faint); same word printed nirīhebhyo p.150"
+  },
+  {
+   "id": "P0291",
+   "print": "apoḍham",
+   "base_words": "apoḍhaṃ",
+   "verdict": "base_wrong",
+   "note": "printed m"
+  },
+  {
+   "id": "P0292",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "printed evam idaṁ (italic)"
+  },
+  {
+   "id": "P0293",
+   "print": "atrātmā'nyo",
+   "base_words": "atrātma'nyo",
+   "verdict": "base_wrong",
+   "note": "printed ā"
+  },
+  {
+   "id": "P0294",
+   "print": "nirīhebhyo",
+   "base_words": "nirihebhyo",
+   "verdict": "base_wrong",
+   "note": "printed nirīhebhyo (italic, macron clear); pencil mark before the word"
+  },
+  {
+   "id": "P0295",
+   "print": "e",
+   "base_words": "e",
+   "verdict": "base_ok",
+   "note": "section heading [e) Sthānāsthānārthaḥ]"
+  },
+  {
+   "id": "P0296",
+   "print": "Sthānāsthānārthaḥ",
+   "base_words": "Sthānasthānārthaḥ",
+   "verdict": "base_wrong",
+   "note": "printed ā"
+  },
+  {
+   "id": "P0297",
+   "print": "sthānāsthānaṃ",
+   "base_words": "sthānāsthānaṃ",
+   "verdict": "base_ok",
+   "note": "printed ṁ"
+  },
+  {
+   "id": "P0298",
+   "print": "pārataṃtryaṃ",
+   "base_words": "pāratantryaṃ",
+   "verdict": "base_wrong",
+   "note": "printed pārataṁtryaṁ"
+  },
+  {
+   "id": "P0299",
+   "print": "karmakleśajanmapārataṃtryeṣu",
+   "base_words": "karmakleśajanmapāratantryeṣu",
+   "verdict": "base_wrong",
+   "note": "printed pārataṁtryeṣu"
+  },
+  {
+   "id": "P0300",
+   "print": "pārataṃtryaṃ",
+   "base_words": "pāratantryaṃ",
+   "verdict": "base_wrong",
+   "note": "printed pārataṁtryaṁ"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "batch": "b40",
+ "items": [
+  {
+   "id": "F1111",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.255 l.15-17 upright throughout (no italics). Leaf e049_1: l1 runs to the right edge (...yadi gāmbhīry), and the left-end fragment of the leaf (x 0-750) carries l2 (...ātmikāyā adhimukteḥ pu|ṣṭir bhavati). The OCR missed the fragment; nothing is lost."
+  },
+  {
+   "id": "F1112",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.255 l.19-21 upright. Leaf l3 left fragment is written: ...[āpa]dyate || pāramitāparipūraṇā pratipatti, then the string hole and samudāgama iti. Our cutter's l3 piece there is OCR garbage, not a lacuna."
+  },
+  {
+   "id": "F1113",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "print_text": "samudāgama iti prathamata evāpūrvasyāryamārgasyotpādo nyāmāvakrāntir",
+   "basis": "Print p.256 l.2-3 upright, n.1 Ms. eva|pūrvasya (so the leaf has evāpūrvasya, against our evānutpannapūrvasya). The left fragment row for l5 shows ...pūrvasyāryamārgasyotpādān nyāma...; nothing lost."
+  },
+  {
+   "id": "F1114",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.256 l.6-7 upright ('pāṭhe 'pi niyama eva niyamaḥ | tathā hy utpannadarśanamārgo niyato'). The l6 left fragment is written (...niyama eva niyamaḥ tathā hy utpanna...); our niyāmaḥ would change MS text."
+  },
+  {
+   "id": "F1115",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.256 l.11-12 upright 'cayād abhyāsāt kuśalamūlavṛddhiḥ kuśalamūlanirūḍhiḥ'. The l7 left fragment is written to x~750, where tayā sattva... continues; our niṣpattiḥ would replace MS vṛddhiḥ."
+  },
+  {
+   "id": "F1116",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "print_text": "saṃtāneṣu kuśalamūlaṃ dṛḍhīkṛtam | cittakarmaṇyatā kṣetrapari",
+   "basis": "Print p.256 l.15-17 upright, n.4 Ms. saiva (Tib. śiṅ) at kṣetra, so Yamaguchi read the leaf here. The l8 left fragment is faint, with a small damaged patch just before pariśuddhi, but it is written. The e-text's 'bhavatīti' and 'cittakarmaṇyatvam' are not in the print."
+  },
+  {
+   "id": "F1117",
+   "italic_ok": false,
+   "italic_print": "taś cittakarmaṇyatā kṣetrapariśuddhisamudāgamaḥ … manaskārāviparyāsena",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "taś cittakarmaṇyatā kṣetrapariśuddhisamudāgamaḥ | mdo manaskārāviparyāsena viparyāsanidānaṃ ālayavijñānāhitaṃ dvay",
+     "reconstruction": "taś cittakarmaṇyatā kṣetrapariśuddhisamudāgamaḥ | manaskārāviparyāsena viparyāsanidānam ālayavijñānāhitaṃ dvay"
+    }
+   ],
+   "ms_reading": "",
+   "print_text": "kṣetraṃ darśayatīti | a|taś cittakarmaṇyatā kṣetrapariśuddhisamudāgamaḥ | [Tibetan for one lost leaf, pp.256-261] manaskārāviparyāsena (85) viparyāsāśrayam ālayavijñānāhitaṃ dvay|ābhiniveśabījaṃ",
+   "basis": "Print p.256 l.21: 'kṣetraṃ darśayatīti | a' upright, italic from 'taś' (Argon put the upright a inside), and p.261 l.11 italic 'manaskārāviparyāsena' (Argon missed it). Leaf e049_1 l8 ends at the leaf edge with ...ṃ darśayatīti | a, so the span starts at taś. N.5: a whole leaf is missing here and Yamaguchi gives it only in Tibetan. Our reconstruction leaves out that whole leaf and Yamaguchi's italic taś...samudāgamaḥ, so I put back his italic and dropped the stray 'mdo'. The leaf still needs its own reconstruction. End edge: Yamaguchi prints 'viparyāsāśrayam ālayavijñānāhitaṃ dvay' upright, but n.6 gives Ms. '----jñānam ālaya°'. On e089_2 the top-left of l1 is broken off, and the writing starts with faint (dva)yābhiniveśa, so our end at dvay|ā stays."
+  },
+  {
+   "id": "F1118",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.261 l.15-17 upright (n.7 Ms. viparyāsataḥ for viṣayaṃ mārg). Leaf e089_2 l1 is written to x~3900: ...tatpratipakṣeṇāvikalpam abhilāparahitaṃ dharma..., and the next row begins ...dharmasāmānyatayā prativi.... The OCR pieces missed these stretches; nothing is lost."
+  },
+  {
+   "id": "F1119",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Empty span. Print p.261 l.17-18 upright 'aśuddhiśuddhimanaskārāviparyāsena', and the leaf rows join without any gap. The before/after OCR overlap on manaskār, so there is nothing to replace."
+  },
+  {
+   "id": "F1120",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.261 l.20-22 upright. The last leaf is fully written here: the row ends ...tadāgantukatvāvipa|ryāsena..., and the next row has faint ...saṃkleśasya, then clear vyavadānasya cāsaṃ, the string hole, and bhavāt | atrāsā.... Not lost. Our added 'yathābhūtaṃ' must not go in."
+  }
+ ]
+}

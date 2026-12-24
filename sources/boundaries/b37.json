@@ -1,0 +1,282 @@
+{
+ "batch": "b37",
+ "items": [
+  {
+   "id": "F1016",
+   "italic_ok": true,
+   "italic_print": "ātmāstītiśabdena pudgalasamāropānta iti skandhadhātvāyatanānāṃ vyatirikta",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "ātmāstītiśabdena pudgalasamāropānta iti skandhadhātvāyatanānāṃ vyatirikta",
+     "reconstruction": "ātmāstītiśabdena pudgalasamāropānta iti skandhadhātvāyatanānāṃ vyatirikta"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.235 l.9-11: upright ...āyatanānāṃ ca grahaṇam |, italic ātmāstīti ... vyatirikta, upright m avyatiriktaṃ. Leaf e079_2 l4 ends ...kāyamanaāyat(anānāṃ ca grahaṇam), l5 left fragment reads mavyatiri. Our span ate upright 'nānāṃ ca grahaṇam |' and 'm avyatiri'."
+  },
+  {
+   "id": "F1017",
+   "italic_ok": true,
+   "italic_print": "lpa ity uktaḥ | ātmanas tv asattvāt kathaṃ nairātmyam ity apavādānta āpadyata ity ata āha | prajña",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "lpa ity uktaḥ |  ātmanas tv asattvāt kathaṃ nairātmyam ity apavādānta āpadyata ity ata āha |  prajña",
+     "reconstruction": "lpa ity uktaḥ | ātmanas tv asattvāt kathaṃ nairātmyam ity apavādānta āpadyata ity ata āha | prajña"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.235 l.14-15: upright sato 'sattvaparika, italic lpa ... prajña, upright ptisato (fn 4 Ms. satyaparika......, fn 5 Ms. ......yugato). Leaf l5 ends ...apavādo hi sat(o), l6 begins with the damaged (pti)sato 'py apavādān. Our span ate upright 'to 'sattvaparika' and 'ptisat'."
+  },
+  {
+   "id": "F1018",
+   "italic_ok": true,
+   "italic_print": "naḥ sadasattādarśanaparivarjanārtham | tasyāḥ punar yasyā madhyamāyāḥ pra",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "naḥ sadasattādarśanaparivarjanārtham |  tasyāḥ punar yasyā madhyamāyāḥ pra",
+     "reconstruction": "naḥ sadasattādarśanaparivarjanārtham | idānīṃ madhyamāyāḥ pra"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.235 l.19-21: upright pratipad iti | ātma, italic naḥ ... madhyamāyāḥ pra (pencil strike over tasyāḥ punar ignored), upright tipado (fn 6 Ms. ......tipapalo). Leaf l6 ends madhyamāprati(pad iti | ātma), l7 begins (ti)pado nirūpaṇārtham. Our span ate upright 'pad iti | ātma' and 'ti'."
+  },
+  {
+   "id": "F1019",
+   "italic_ok": false,
+   "italic_print": "vā pudgalasya samāropāpavādāntatvaṃ darśayitvā dharmasya samāropā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "vā pudgalasya samāropāpavādāntatvaṃ darśayitvā dharmasya samāropā",
+     "reconstruction": "vā pudgalasya samāropāpavādāntatvaṃ darśayitvā dharmasya samāropā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.1-3: upright ...āha | bhūtaṃ cittam ityādi | atha, italic vā ... samāropā, upright (73,b)pavādāntadarśanārtham āha | bhūtaṃ cittam (Argon missed italic vā). Leaf e079_2 l7 ends ...bhūtaṃ cittam ityādi | atha; e080_1 l1 starts at the margin with pavādāntadarśanārtham āha bhūtaṃ cittam ityādi. Our span ate upright text at both ends."
+  },
+  {
+   "id": "F1020",
+   "italic_ok": false,
+   "italic_print": "cittam ity apavādāntaḥ | tasya hi grāhyagrāhakarahitā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "cittam ity apavādāntaḥ | tasya hi grāhyagrāhakarahitā",
+     "reconstruction": "cittam ity apavādāntaḥ | tad dhi grāhyagrāhakarahitā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.6-7: upright samāropāt | abhūtaṃ, italic cittam ... grāhyagrāhakarahitā, upright tmanā nirabhilāpyena ca vidyamānam (Argon began italic at the anusvāra of abhūtaṃ). Leaf e080_1 l1 ends ...samāropāt abhūtaṃ, l2 starts tmanā nirabhilāpyena ca vidyamānam. Our span ate both upright edges."
+  },
+  {
+   "id": "F1021",
+   "italic_ok": false,
+   "italic_print": "rthaṃ madhyamā pratipat | sā yatrācittām amano",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "rthaṃ madhyamā pratipat |  yatra na cittaṃ na cetanā na mano",
+     "reconstruction": "rthaṃ madhyamā pratipat | yatra na cittaṃ na cetanā na mano"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.10-11: upright ...prativedhā, italic rthaṃ madhyamā pratipat | sā yatrācittām amano, upright 'vijñānam ity abhiniveśā (Argon split it and set the e-text's emended na ... na upright). Leaf e080_1 l2 ends ...nairātmyasya prativedhā, l3 left fragment reads vijñānam ity a. Cut kept before the e-text's (Stanley) 'na vijñānam' so upright vijñānam stays outside.",
+   "print_text": "prativedhārthaṃ madhyamā pratipat | sā yatrācittām amano 'vijñānam ity abhiniveśā"
+  },
+  {
+   "id": "F1022",
+   "italic_ok": false,
+   "italic_print": "kāraṃ na vijñānaṃ ca vikalpanam iyaṃ madhyamā pratipad ity ucyate | ta",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "kāraṃ na vijñānaṃ ca vikalpanam iyaṃ madhyamā pratipad ity ucyate |  ta",
+     "reconstruction": "kāraṃ na vijñānaṃ ca vikalpanam iyaṃ madhyamā pratipad ity ucyate | ta"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.14-15: upright na mano manyanā, italic kāraṃ ... ucyate | ta, upright tra cittam ālayavijñānaṃ (Argon started at raṃ, ended before ta). Leaf e080_1 l3 ends ...na mano manya(nā), l4 left fragment (tra) cittam āla, then layavijñānaṃ. Our span ate upright 'yanā' and 'tra cittaṃ āla'."
+  },
+  {
+   "id": "F1023",
+   "italic_ok": false,
+   "italic_print": "akuśalādayo dharmāḥ saṃkleśa iti vipakṣāntaḥ | kuśalādayas tu vya",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "akuśalādayo dharmāḥ saṃkleśa iti vipakṣāntaḥ | kuśalādayas tu vya",
+     "reconstruction": "akuśalādayo dharmāḥ saṃkleśa iti vipakṣāntaḥ | kuśalādayo vya"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.19-20: italic akuśalādayo ... kuśalādayas tu vya, upright vadānam iti pratipakṣāntaḥ (Argon ran italic into vad). Leaf e080_1 l4 ends ...ṣaḍvijñānakāyāḥ |, l5 left fragment (va)dānam iti, then pratipakṣāntaḥ. Our span ate upright 'vadānam iti'."
+  },
+  {
+   "id": "F1024",
+   "italic_ok": false,
+   "italic_print": "lāś ca dharmāḥ pratibhāsante 'bhilapyante ca tathaiva",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "lāś ca dharmāḥ pratibhāsante 'bhilapyante ca tathaiva",
+     "reconstruction": "lāś ca dharmāḥ pratibhāsante 'bhilapyante ca tathaiva"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.236 l.22-23: upright tatra yathaivākuśalāḥ kuśa, italic lāś ca ... tathaiva, upright saṃkleśo vyavadānaṃ ceti darśanaṃ (Argon began italic at ḥ kuśa). Leaf e080_1 l5 ends ...yathaivākuśalā(ḥ kuśa), l6 left fragment ...dānaṃ ceti darśanaṃ vipakṣāntaḥ. Our span ate upright 'ḥ kuśa' and 'saṃkleśo vyavadānaṃ ceti darśanaṃ'."
+  },
+  {
+   "id": "F1025",
+   "italic_ok": true,
+   "italic_print": "pratyayotpāditatvāt | tadviparītās tu",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "pratyayotpāditatvāt |  tadviparītās tu",
+     "reconstruction": "pratyayotpāditatvāt | tadviparītās tu"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.237 l.1-3: upright āsravānuśayitatvāt | saṃskṛtāḥ, italic pratyayotpāditatvāt | tadviparītās tu, upright kuśalādayo veditavyāḥ | tatparivarjanārthaṃ. Leaf e080_1 l6 ends ...ānuśayitatvāt saṃskṛtāḥ, l7 left fragment ...(vedi)tavyāḥ | tatparivarjanā(rthaṃ). Our span ate upright 'vāt | saṃskṛtāḥ' and 'kuśalādayo veditavyāḥ | tatparivarjan'."
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.237 l.5-6: 'nudāhāro 'pravyāhāra i(78,a)ti | tatrānupagamo vipakṣapratipakṣayor all upright, folio change inside the span. Leaf e080_1 l7 runs to the right edge ending ...anupagamo 'nudāhāro 'pravyāhāra i; e083_2 l1 starts at the margin with ti tatrānupagamo vipakṣapratipakṣayor: nothing lost, the line cutter read only part of the rows.",
+   "id": "F1026"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.237 l.10-12: bodhisattvāntapratipakṣeṇa madhyamāṃ pratipadaṃ pratipādayann āha | astīti all upright. Leaf e083_2 l1 continues to the right edge (...pratipakṣeṇa madhyamāṃ pra), l2 starts at the left margin with tipadaṃ pratipādayann āha astīti śāśvatāntaḥ: nothing lost.",
+   "id": "F1027"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.237 l.15-17: madhyam iti | ubhayāntavigamo 'tra madhyam abhipretam ity eke all upright. Leaf e083_2 l2 runs to the right edge (...antayor madhyam iti ubha), l3 starts at the margin (...)vigamo 'tra madhyam abhipretam ity eke: nothing lost; the cutter's l3 began only at 'ke'.",
+   "id": "F1028"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.237 l.21-22: tasya tathā'sattvāt | tathā śaśaviṣāṇavan nāsty eveti darśanam all upright. Leaf e083_2 l3 runs to the right edge (...sa śāśvatāntaḥ tasya tathā...), l4 left half reads ...śaviṣāṇavan nāsty eveti darśanam ucchedāntaḥ: nothing lost.",
+   "id": "F1029"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.237 l.25 - p.238 l.1: ubhayalakṣaṇaṃ bhavati | vipakṣapratipakṣayoḥ samāropāntam all upright. Leaf e083_2 l4 ends at the right edge with ...ubhayalakṣaṇaṃ bhavati ||, l5 starts at the left margin with vipakṣapratipakṣayoḥ samāropāntam adhikṛtyāha: nothing lost.",
+   "id": "F1030"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.238 l.4-6: vijñānanāmarūpādayo 'py ākṣipyaṃte | vijñānaṃ grāhyaṃ grāhakaṃ cety antaḥ | evaṃ nāmarūpaṃ ṣaḍāyatanaṃ all upright, no lacuna note. Leaf e083_2 l5 runs on to the right edge (...grahaṇād vijñānanāmarūpādayo 'py ākṣipya-); l6's left third (about 9 akṣaras before evaṃ nāmarūpaṃ) is abraded to faint traces in our photo, but Yamaguchi read it without a gap, so his upright text stands.",
+   "id": "F1031"
+  },
+  {
+   "id": "F1032",
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "trim",
+   "pieces": [
+    {
+     "replace": "t saṃskārāḥ |",
+     "reconstruction": "t saṃskārāḥ |"
+    }
+   ],
+   "ms_reading": "leaf '°karaṇā......evaṃ' (Yamaguchi fn 2)",
+   "basis": "No italics, but Yamaguchi fn 2 (p.238): 'Ms. °karaṇā......evaṃ', so only 't saṃskārāḥ |' is lost and he filled it upright. Leaf e083_2 l6 runs to the right edge (...sāsravā cetanā sā punarbhavābhisaṃ-); l7 left part is abraded in our photo. Lacuna trimmed to Yamaguchi's gap between karaṇā and evaṃ."
+  },
+  {
+   "id": "F1033",
+   "italic_ok": true,
+   "italic_print": "skṛtam aṣṭavidham apy atra",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "skṛtam aṣṭavidham apy atra",
+     "reconstruction": "skṛtam aṣṭavidham apy atra"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.238 l.14-15: upright anye tv anutpattimattvād asaṃ, italic skṛtam aṣṭavidham apy atra, upright [78,b] manyante | prati(pakṣas) (fn 4 Ms. pratipakṣas tenāsravatvenanā). Leaf e083_2 l7 ends ...tatpratipakṣa iti anye tv anutpattimattvād asaṃ. e084_1 l1 is broken off at the left in our photo (about 14 akṣaras before ...pakṣas), but Yamaguchi printed manyante | prati upright, so the cut follows his italics. Our span ate the upright edges."
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.238 l.18-20: āha | yena tan nāmarūpaṃ nirudhyata iti | kena punas tan nāmarūpaṃ nirudhyate all upright, no lacuna note. Leaf e084_1 l1 ends at the right edge with ...kiṃ bhāvaḥ karaṇaṃ vety āha yena tan nāma; l2's left end (about 8 akṣaras before punas tan nāmarūpaṃ) is broken off in our photo, but Yamaguchi read it without a gap.",
+   "id": "F1034"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.238 l.23 - p.239 l.1: kaḥ punar atrāntaḥ | ayam eva grāhyagrāhakābhiniveśaḥ | kiṃ kāraṇam advaya- all upright (fn 6 Ms. punar abhrāntaḥ). Leaf e084_1 l2 runs to the right edge (...nirodhaḥ kaḥ punar a(bh)rāntaḥ ayam eva grāhyagrāhakābhi-), l3 starts faint at the margin with (nive)śaḥ kiṃ kāraṇam advayaprakṛtiṣv: nothing lost.",
+   "id": "F1035"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.239 l.4-5: evaṃ śuklapakṣe 'py avidyādinirodhabhedena dvādaśaprakāra evāvidyānirodho all upright. Leaf e084_1 l3 ends at the right edge with ...evaṃ śuklapakṣe 'py avidyādini-, l4 starts at the margin with (rodha)bhedena dvādaśaprakāra evāvidyānirodho yāvaj: nothing lost.",
+   "id": "F1036"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.239 l.8-10: grāhyagrāhakāntaparivarjanārthaṃ madhyamā pratipad uktety abhisaṃbadhyate | sā ca na vijñāyata ity all upright (fn 3 Ms. śānta for '| sā ca'). Leaf e084_1 l4 runs to the right edge (...parivarjanārthaṃ madhyamā pratipad ukte-), l5 starts at the margin with ...(sa)mbadhyate ... na vijñāyata ity ata āha vidyā cāvidyā: nothing lost.",
+   "id": "F1037"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.239 l.13-14: tadabhāvas tv avidyādīnām advayaprakṛtitvāt | atha vā vidyā'vidyeti parikalpitasvabhāvo all upright. Leaf e084_1 l5 runs to the right edge (...tadabhāvas tv avidyādīnām advayaprakṛti-), l6 starts at the margin with (atha) vā vidyā'vidyeti parikalpitasvabhāvo: nothing lost.",
+   "id": "F1038"
+  },
+  {
+   "italic_ok": true,
+   "italic_print": "",
+   "decision": "not_lost",
+   "pieces": [],
+   "ms_reading": "",
+   "basis": "Print p.239 l.16-19: tannirodhasya ceti vaktavyaḥ | kā punar atra madhyamā pratipad etad eva jñānaṃ vidyā all upright. Leaf e084_1 l6 runs to the right edge (...tannirodhasya ceti vaktavyaḥ kā punar atra), l7 starts at the margin with madhyamā pratipad etad eva jñānaṃ vidyā cāvidyā: nothing lost.",
+   "id": "F1039"
+  }
+ ]
+}

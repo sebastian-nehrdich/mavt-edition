@@ -1,0 +1,166 @@
+{
+  "chunk": "e059_2",
+  "lacunae": [
+    {
+      "id": "L043",
+      "reconstruction": "m | ālambanāsaṃpramoṣādhipatyata iti smṛtīndriyādhipatyataḥ | āla",
+      "aksaras": 23,
+      "vs_yamaguchi": "same",
+      "confidence": "probable",
+      "tibetan": "dmigs pa mi brjed pa ni dbang byed pa zhes bya ba ni dran pa'i dbang po dbang byed pa ste (BO_T06_D4032:275a-8); dmigs pa (gsal ba'i mtshan nyid) (275a-9)",
+      "attestations": [
+        {
+          "seg": "SA_T06_vmvkbh_u:851",
+          "shows": "bhāṣya pratīka 'ālambanāsaṃpramoṣādhipatyataḥ'"
+        },
+        {
+          "seg": "BO_T06_D4066:224b-6<>SA_T06_pskvbhu:1346",
+          "shows": "Sthiramati, Pañcaskandhakavibhāṣā: 'dge ba la mi gsal ba' = kuśalasyānabhilapanatā, so 'gsal ba' = abhilapana, confirming the following preserved 'āla|mbanābhilapana-'"
+        }
+      ],
+      "quotation": "Madhyāntavibhāgabhāṣya ad IV.6: ālambanāsaṃpramoṣādhipatyataḥ (SA_T06_vmvkbh_u:851)",
+      "size": "image ~26; mine 23; slightly short but within tolerance",
+      "rationale": "Yamaguchi's supplement quotes the bhāṣya pratīka exactly and follows the pattern of the preserved parallel 'avisārādhipatyata iti samādhīndriyādhipatyataḥ'. The Tibetan matches word for word. Kept."
+    },
+    {
+      "id": "L044",
+      "reconstruction": "dhipatyataḥ | prajñendriyasya dharmapravicayātmakatvāt | caśabdo mo",
+      "aksaras": 22,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "shes rab kyi dbang po dbang byed pa ste/ shes rab kyi dbang po chos rnam par 'byed pa'i bdag nyid yin pa'i phyir ro// kyang zhes bya ba'i sgra ni thar pa'i cha dang mthun pa'i ... (BO_T06_D4032:275a-12..14)",
+      "attestations": [
+        {
+          "seg": "SA_T06_vmvkbh_u:850",
+          "shows": "bhāṣya has 'ropite mokṣabhāgīye kuśalamūle', not vimokṣa-"
+        },
+        {
+          "seg": "sa.py 'vimokṣabhāgīy'",
+          "shows": "0 hits in the whole Sanskrit corpus; the ṭīkā's own preserved text has 'mokṣabhāgīyā' (l3) and 'mokṣabhāgīye' (l5)"
+        }
+      ],
+      "quotation": "",
+      "size": "image ~27; mine 22; short by ~5. Nothing in the Tibetan supports more words; the space may have held a word the translator left out, but I do not invent one",
+      "rationale": "Yamaguchi's 'vimokṣabhāgīya' is unattested anywhere; the term is mokṣabhāgīya (thar pa'i cha dang mthun pa), as in the bhāṣya and the preserved lines 3 and 5 of this leaf. I therefore change his last junction piece 'vimo' to 'mo' on purpose (the preserved 'kṣabhāgīya-' joins it as mokṣabhāgīya). The rest (dharmapravicayātmakatvāt = chos rnam par 'byed pa'i bdag nyid yin pa'i phyir; caśabdo = kyang zhes bya ba'i sgra ni ... ston to) fits the Tibetan and is kept."
+    },
+    {
+      "id": "L045",
+      "reconstruction": "a śikṣātrayaniṣpattiḥ | smṛtisamādhiprajñendriyāṇi yathākramam | evaṃ darśana",
+      "aksaras": 27,
+      "vs_yamaguchi": "small changes",
+      "confidence": "possible",
+      "tibetan": "brtson 'grus brtsams pa bslab pa gsum sgrub ste/ dran pa dang ting nge 'dzin dang shes rab kyi dbang po rnams bzhin no// de ltar mthong ba'i lam la sbyor ba'i sa ... (BO_T06_D4032:275a-16..18)",
+      "attestations": [
+        {
+          "seg": "sa.py 'śikṣātray' vs 'triśikṣ'",
+          "shows": "śikṣātraya 21 hits incl. Asaṅga/Abhidharmasamuccaya(-bhāṣya) (SA_T06_asabhs_u, SA_T06_abhsubhu), Mahāyānasūtrālaṃkāra (SA_T06_asmahsbu), Śrāvakabhūmi (SA_T06_srabhu_u), Abhidharmakośabhāṣya; triśikṣā only 4 hits, none in Yogācāra śāstra"
+        }
+      ],
+      "quotation": "",
+      "size": "image ~27; mine 27; fits",
+      "rationale": "Tibetan 'bslab pa gsum' is rendered with the standard Yogācāra term śikṣātraya rather than Yamaguchi's rare 'triśikṣā'; otherwise his supplement matches the Tibetan clause by clause and is kept. Note: the leaf ends the previous line with 'ārabhdavīryasyā' (long ā visible on the image); Yamaguchi's junction ignores it. No Tibetan word explains a vowel-initial word here, so I keep his junction 'a' and flag the ā in the notes."
+    },
+    {
+      "id": "L046",
+      "reconstruction": "kṣabhāgīye kuśalamūle chandādyādhipatyata etāny indriyāny ucyante | etad eva",
+      "aksaras": 28,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "thar pa'i cha dang mthun pa'i dge ba'i rtsa ba bskyed nas 'dun pa la sogs pa la dbang byed pas na 'di dag dbang po zhes bya'o// de nyid bstan pa'i phyir (BO_T06_D4032:275a-20, 275b-0, 275b-1)",
+      "attestations": [
+        {
+          "seg": "SA_T06_vmvkbh_u:850",
+          "shows": "bhāṣya: 'ropite mokṣabhāgīye kuśalamūle cchandādhipatyataḥ'"
+        },
+        {
+          "seg": "MAVT_e059_2_l5 (preserved)",
+          "shows": "the ṭīkā itself, on this leaf: 'ropita(read ropite) mokṣabhāgīye kuśalamūle ... chandādyādhipatyasya'"
+        },
+        {
+          "seg": "MAVT_e059_2_l4 (preserved)",
+          "shows": "'pradarśayannāha' follows, so 'etad eva pradarśayann āha' = de nyid bstan pa'i phyir ... smos te"
+        }
+      ],
+      "quotation": "bhāṣya ad IV.6 (SA_T06_vmvkbh_u:850): ropite mokṣabhāgīye kuśalamūle",
+      "size": "image ~28; mine 28; fits (Yamaguchi 30)",
+      "rationale": "The phrase is taken from the bhāṣya, which has 'mokṣabhāgīye kuśalamūle' as two words, and the ṭīkā repeats it so on the preserved line 5; likewise the preserved line 5 has the compound 'chandādyādhipatya' for Tibetan ''dun pa la sogs pa ... dbang byed'. I adopt both; the first junction piece stays 'kṣabhāgīye' (only the ending changes, deliberately). The rest of Yamaguchi's wording fits the Tibetan and is kept."
+    },
+    {
+      "id": "L047",
+      "reconstruction": "yanaṃ pravicayaḥ | teṣāṃ prayogāsaṃmoṣāvisārapravicayānām ādhi",
+      "aksaras": 24,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "rab tu rnam par 'byed pas na rab tu rnam par 'byed pa'o// sbyor ba dang mi brjed pa dang mi 'phro ba dang rab tu rnam par 'byed pa de dag la ... dbang bas na (BO_T06_D4032:275b-6, 275b-7)",
+      "attestations": [
+        {
+          "seg": "MAVT_e059_2_l4 (preserved)",
+          "shows": "parallel gloss 'avisaraṇam avisāraḥ' repeats the full lemma"
+        },
+        {
+          "seg": "SA_T06_vmvkbh_u:853",
+          "shows": "the lemma glossed is the bhāṣya's 'pravicaya' (pravicayādhipatyataś ca)"
+        }
+      ],
+      "quotation": "",
+      "size": "image ~22; mine 24; within tolerance",
+      "rationale": "The Tibetan has 'rab tu rnam par 'byed pa' (pravicaya) on both sides of the gloss, and the parallel preserved gloss 'avisaraṇam avisāraḥ' repeats the lemma in full; Yamaguchi's 'vicayaḥ' drops the pra-. The rest of his supplement (teṣāṃ = de dag; the dvandva of the four lemmata; ādhipatyāt = dbang bas na) is kept."
+    },
+    {
+      "id": "L048",
+      "reconstruction": "nāṃ ca svabhāvataḥ kaścid viśeṣo nāsti | yasmāt tadavasthāyāṃ",
+      "aksaras": 20,
+      "vs_yamaguchi": "small changes",
+      "confidence": "possible",
+      "tibetan": "... 'dun pa la sogs pa dbang byed pa dang / dad pa la sogs pa rang bzhin du bye brag tu gyur pa gang yang med de/ 'di ltar de'i dus na dbang byed pas de dag dbang por rnam par gzhag go (BO_T06_D4032:275b-10, 275b-12)",
+      "attestations": [
+        {
+          "seg": "BO Laṅkāvatāra pair (bosa 'rang bzhin du bye brag')",
+          "shows": "'yi ge'i rang bzhin du bye brag med pas' = nirviśiṣṭāny akṣarāṇy akṣarasvabhāvatvena; 'rang bzhin du' renders an adverbial svabhāva-expression, not a compound viśiṣṭasvabhāva"
+        },
+        {
+          "seg": "dict.py 'di ltar",
+          "shows": "sense 5: connective 'di ltar can render tathā hi, yasmāt or yataḥ, so Yamaguchi's 'yasmāt' is kept"
+        }
+      ],
+      "quotation": "",
+      "size": "image ~21; mine 20; fits (Yamaguchi 19)",
+      "rationale": "Tibetan 'rang bzhin du bye brag tu gyur pa gang yang med' is 'no difference whatever by nature', i.e. svabhāvataḥ kaścid viśeṣo nāsti; Yamaguchi's 'kaścid viśiṣṭasvabhāvo' would be 'rang bzhin khyad par can' and does not match the adverbial 'du'. The new wording also fills the measured space better. 'yasmāt tadavasthāyāṃ' (= 'di ltar de'i dus na) is kept."
+    },
+    {
+      "id": "L049",
+      "reconstruction": "ti | vipakṣasya tanūbhūtatvāt | etad eva pradarśayann āha | yadā",
+      "aksaras": 22,
+      "vs_yamaguchi": "small changes",
+      "confidence": "probable",
+      "tibetan": "zhes bya ba gsungs te/ mi mthun pa'i phyogs srab mor gyur pa'i phyir ro// de nyid bstan pa'i phyir/ gang gi tshe de dag nyid ces bya ba smos te (BO_T06_D4032:275b-18..21)",
+      "attestations": [
+        {
+          "seg": "dict.py srab mo",
+          "shows": "srab mo = tanu (8), pratanu; srab mor byed pa = tanūkaroti"
+        },
+        {
+          "seg": "BO Jātakamālā pair (bosa srab --sa tanūbhūt)",
+          "shows": "'srabs par gyur' = tanūbhūtāni; 'srabs kyi song' = pratanūbhūta"
+        },
+        {
+          "seg": "MAVT_e059_2_l7 (preserved)",
+          "shows": "the ṭīkā renders 'rab tu srab pa'i phyir' as 'atyarthaṃ tanutvād'"
+        },
+        {
+          "seg": "sa.py 'saṃlikhitatv'",
+          "shows": "0 hits"
+        },
+        {
+          "seg": "SA_T06_vmvkbh_u:860",
+          "shows": "bhāṣya pratīka 'yadā tāny aśraddhādibhir vipakṣair na vyavakīryante'"
+        }
+      ],
+      "quotation": "kārikā IV.7 'vipakṣasya hi saṃlekhāt' (SA_T06_vmvkbh_u:858) ends before the lacuna; the next pratīka 'yadā tānīti' is from the bhāṣya (SA_T06_vmvkbh_u:860)",
+      "size": "image ~20; mine 22; within tolerance",
+      "rationale": "The gloss uses a different Tibetan word from the kārikā: 'srab mor gyur pa' (become thin = tanūbhūta), not 'bsrabs pa' (saṃlekha); Yamaguchi simply re-used the kārikā root in an unattested 'saṃlikhitatvāt'. The preserved continuation of the same passage uses tanu- for srab, which supports tanūbhūtatvāt. The rest is kept."
+    }
+  ],
+  "readings": [],
+  "notes": "Image resolution (3847x471 for the whole side) is too low for letter-level checks; what I could see: l1 start reads 'mbanābhi' then a smudge then 'la?ana' - Yamaguchi's 'ālambanābhilapana' is confirmed by Tib 'dmigs pa gsal ba' (gsal ba = abhilapana, SA_T06_pskvbhu:1346), so the transcription's 'abhilayana' is a p/y confusion, not a variant. l2 end: the leaf shows 'ārabdhavīryasyā' with a clear long ā (followed by a small mark); Yamaguchi reads 'ārabdhavīryasya' - it may be a line-end flourish or the start of a vowel-initial word lost in L045; I found no Tibetan support for an extra word. l5: the transcription has '***' (illegible stretch) between 'kuśalamūle' and 'ropitāvasthātaḥ'; Yamaguchi prints nothing there ('kuśalamūle 'ropitāvasthātaḥ'). The Tibetan 'bskyed pa dang ma bskyed pa gnyis kyi dus na' may point to a lost 'ca' or similar; not decidable from the image. l5 'prajñākhyāccacaittā' (transcription) vs Yamaguchi 'prajñākhyāś caittā': the image is not clear enough; Tibetan has no 'ca', so Yamaguchi's text stands. l6: MS 'vipakṣasya saṃkleśād' is a scribal corruption; Yamaguchi's 'vipakṣasya [hi] saṃlekhād' is right (kārikā IV.7 SA_T06_vmvkbh_u:858, Tib 'bsrabs pa'). Yamaguchi's '[e) Pañca balāni]' at l6 is an editorial heading taken from the bhāṣya edition, not on the leaf. No Yamaguchi readings of the preserved text needed correction beyond orthography."
+}

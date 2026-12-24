@@ -1,0 +1,180 @@
+{
+ "batch": "c15",
+ "items": [
+  {
+   "id": "P0376",
+   "print": "sambhāvanā",
+   "base_words": "saṃbhāvanā",
+   "verdict": "base_wrong",
+   "note": "italic sambhāvanā, plain m"
+  },
+  {
+   "id": "P0377",
+   "print": "tatpratipakṣam",
+   "base_words": "tatpratipakṣaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m before mārgaṃ"
+  },
+  {
+   "id": "P0378",
+   "print": "tasyām",
+   "base_words": "tasyāṃ",
+   "verdict": "base_wrong",
+   "note": "tasyām eva, plain m"
+  },
+  {
+   "id": "P0379",
+   "print": "vābhinandaniyavastumanaskāraḥ",
+   "base_words": "vābhinandanīyavastumanaskāraḥ",
+   "verdict": "base_wrong",
+   "note": "short i printed (dot visible, no macron); misprint for nīya kept"
+  },
+  {
+   "id": "P0380",
+   "print": "bbhāvanām",
+   "base_words": "bbhāvanām",
+   "verdict": "base_ok",
+   "note": "print '118, b]bhāvanām': folio b of Tib. ref, then bhāvanām; both b printed, OCRs dropped one"
+  },
+  {
+   "id": "P0381",
+   "print": "viparyāsānubaṃdheti",
+   "base_words": "viparyāsānubandheti",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed: viparyāsānubaṁdheti"
+  },
+  {
+   "id": "P0382",
+   "print": "viparyāsaniranubaṃdhā",
+   "base_words": "viparyāsaniranubandhā",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed: vi-paryāsaniranubaṁdhā"
+  },
+  {
+   "id": "P0383",
+   "print": "anityādibhir",
+   "base_words": "anityād.bhir",
+   "verdict": "base_wrong",
+   "note": "i printed but type broken (looks like dot)"
+  },
+  {
+   "id": "P0384",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "italic evam eṣā, plain m"
+  },
+  {
+   "id": "P0385",
+   "print": "ucyate",
+   "base_words": "ucyate",
+   "verdict": "base_ok",
+   "note": "t printed, damaged type"
+  },
+  {
+   "id": "P0386",
+   "print": "samyaksaṃbuddhabodhiṣu",
+   "base_words": "samyaksaṃbuddhabodhiṣu",
+   "verdict": "base_ok",
+   "note": "plain m in samyak"
+  },
+  {
+   "id": "P0387",
+   "print": "kāyatrayaprabhedapradarśanārthaṃ",
+   "base_words": "kāyatrayaprathedapradarśanārthaṃ",
+   "verdict": "base_wrong",
+   "note": "glyph is a damaged b (bowl broken off, reads like t); word is prabheda"
+  },
+  {
+   "id": "P0388",
+   "print": "sammukha",
+   "base_words": "sammukha",
+   "verdict": "base_ok",
+   "note": "sam- at line end, no anusvāra dot"
+  },
+  {
+   "id": "P0389",
+   "print": "dharmasaṃgītim",
+   "base_words": "dharmasaṃgītiṃ",
+   "verdict": "base_wrong",
+   "note": "plain m before anubhavati"
+  },
+  {
+   "id": "P0390",
+   "print": "vyavasthāpyaṃte",
+   "base_words": "vyavasthāpyamte",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed: vyavasthāpyaṁ-te"
+  },
+  {
+   "id": "P0391",
+   "print": "dhārmakathiko",
+   "base_words": "dhārmakathiko",
+   "verdict": "base_ok",
+   "note": "ā with macron printed (dhārma-); misprint kept"
+  },
+  {
+   "id": "P0392",
+   "print": "bhājanatvādhipatyād",
+   "base_words": "bhājanatvādhīpatyād",
+   "verdict": "base_wrong",
+   "note": "dhi- at line end, damaged i without macron"
+  },
+  {
+   "id": "P0393",
+   "print": "kuśaladharmābhyastād",
+   "base_words": "kuśaladharmābhyastād",
+   "verdict": "base_ok",
+   "note": "dharmā-/bhyastād across line break"
+  },
+  {
+   "id": "P0394",
+   "print": "nadīsrotonyāyena",
+   "base_words": "nadisrotonyāyena",
+   "verdict": "base_wrong",
+   "note": "ī with macron printed: nadīsroto-"
+  },
+  {
+   "id": "P0395",
+   "print": "abhyāsaphalam",
+   "base_words": "abhyāsaphalaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m before |"
+  },
+  {
+   "id": "P0396",
+   "print": "vipakṣaphalam",
+   "base_words": "vipakṣaphalaṃ",
+   "verdict": "base_wrong",
+   "note": "plain m before |"
+  },
+  {
+   "id": "P0397",
+   "print": "śaikṣāṇāṃ",
+   "base_words": "śaikṣāṇāṃ",
+   "verdict": "base_ok",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0398",
+   "print": "kleśasaṣeśatvāt",
+   "base_words": "kleśasaṣeśatvāt",
+   "verdict": "base_ok",
+   "note": "printed kleçasaṣeçatvāt (misprint for saśeṣa), kept"
+  },
+  {
+   "id": "P0399",
+   "print": "dharmādīṇāṃ",
+   "base_words": "dharmādīṇāṃ",
+   "verdict": "base_ok",
+   "note": "ṇ printed (misprint), kept"
+  },
+  {
+   "id": "P0400",
+   "print": "anukūlī",
+   "base_words": "anukūlī",
+   "verdict": "base_ok",
+   "note": "ī printed (misprint for anukūlā), kept"
+  }
+ ]
+}

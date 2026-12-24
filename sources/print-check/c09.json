@@ -1,0 +1,180 @@
+{
+ "batch": "c09",
+ "items": [
+  {
+   "id": "P0226",
+   "print": "vasturūpeṇopādiyata",
+   "base_words": "vasturūpeṇopādiyata",
+   "verdict": "base_ok",
+   "note": "printed short i (opādi-yata across line break); Argon misread"
+  },
+  {
+   "id": "P0227",
+   "print": "duḥkhasambandhād",
+   "base_words": "duḥkhasambandhād",
+   "verdict": "base_ok",
+   "note": "plain m printed"
+  },
+  {
+   "id": "P0228",
+   "print": "etat",
+   "base_words": "etad eva",
+   "verdict": "base_wrong",
+   "note": "print reads 'sya | etat pratipādayann āha | parikalpitalakṣaṇaṃ'; 'etad eva pratipādayann āha' is two lines below (before paratantralakṣaṇaṃ)"
+  },
+  {
+   "id": "P0229",
+   "print": "parataṃtrasyāsti",
+   "base_words": "paratantrasyāsti",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed (paratamtrasyāsti)"
+  },
+  {
+   "id": "P0230",
+   "print": "nairātmyam",
+   "base_words": "nairātnyam",
+   "verdict": "base_wrong",
+   "note": "italic m with broken first stroke (looks like t'nyam); intended and printed m"
+  },
+  {
+   "id": "P0231",
+   "print": "tenānātmety",
+   "base_words": "tenānātmely",
+   "verdict": "base_wrong",
+   "note": "printed t with faint crossbar, reads tenānātmety"
+  },
+  {
+   "id": "P0232",
+   "print": "kiṃ cit",
+   "base_words": "kim cit",
+   "verdict": "base_wrong",
+   "note": "printed [kiṁ cit] in editor's brackets (fn 3, from Tib.), anusvāra"
+  },
+  {
+   "id": "P0233",
+   "print": "uktam",
+   "base_words": "uktaṃ",
+   "verdict": "base_wrong",
+   "note": "italic uktam, plain m"
+  },
+  {
+   "id": "P0234",
+   "print": "mūlatattvaṃ",
+   "base_words": "mūlatattvam",
+   "verdict": "base_wrong",
+   "note": "mūlatattvaṁ printed"
+  },
+  {
+   "id": "P0235",
+   "print": "duḥkhaśūnyānātmatāyā",
+   "base_words": "duḥkhaśūnyānātmatayā",
+   "verdict": "base_wrong",
+   "note": "printed -ātmatāyā (long ā; misprint for -tayā kept as printed)"
+  },
+  {
+   "id": "P0236",
+   "print": "astīti",
+   "base_words": "astiti",
+   "verdict": "base_wrong",
+   "note": "astīti printed"
+  },
+  {
+   "id": "P0237",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed, last word of p.120"
+  },
+  {
+   "id": "P0238",
+   "print": "parataṃtraḥ [svabhāvaḥ]",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "p.121 begins with editor's bracketed supplement [svabhāvaḥ] (fn 1, from Tib.) after parataṁtraḥ; base omits it; OCRs aligned svabhāvaḥ against paratantraḥ. Anusvāra same as P0237"
+  },
+  {
+   "id": "P0239",
+   "print": "grāhvagrāhakayor",
+   "base_words": "grāhvagrāhakayor",
+   "verdict": "base_ok",
+   "note": "misprint in the print: grāhva- for grāhya-; Argon corrected it"
+  },
+  {
+   "id": "P0240",
+   "print": "bīja",
+   "base_words": "bija",
+   "verdict": "base_wrong",
+   "note": "bīja printed with long ī"
+  },
+  {
+   "id": "P0241",
+   "print": "anutpādātmikatvāt",
+   "base_words": "anutpādātmikatvāt",
+   "verdict": "base_ok",
+   "note": "i printed"
+  },
+  {
+   "id": "P0242",
+   "print": "saṃ kṣipya",
+   "base_words": "saṃ kṣipya",
+   "verdict": "base_ok",
+   "note": "printed saṁ(37, b)kṣipya; Argon took b of folio ref"
+  },
+  {
+   "id": "P0243",
+   "print": "sākṣātkartavyaḥ",
+   "base_words": "sākṣātkartavyaḥ",
+   "verdict": "base_ok",
+   "note": "[Tib. 82, b] sā-kṣātkartavyaḥ; Argon read the Tib. ref"
+  },
+  {
+   "id": "P0244",
+   "print": "tritīyaṃ",
+   "base_words": "tritīyaṃ",
+   "verdict": "base_ok",
+   "note": "italic tritīyaṁ, ri not ṛ, long ī"
+  },
+  {
+   "id": "P0245",
+   "print": "tv",
+   "base_words": "tu",
+   "verdict": "base_wrong",
+   "note": "italic tv ubhayaparijñeyam printed"
+  },
+  {
+   "id": "P0246",
+   "print": "tritīyam",
+   "base_words": "tritīyam",
+   "verdict": "base_ok",
+   "note": "tritīyam printed (plain ri)"
+  },
+  {
+   "id": "P0247",
+   "print": "sūkṣmaṃ",
+   "base_words": "sūkṣmaṃ",
+   "verdict": "base_ok",
+   "note": "sūkṣmaṁ printed"
+  },
+  {
+   "id": "P0248",
+   "print": "parataṃtraḥ",
+   "base_words": "paratantraḥ",
+   "verdict": "base_wrong",
+   "note": "parataṁtraḥ printed"
+  },
+  {
+   "id": "P0249",
+   "print": "kṛtveti | ālambanabhāvena",
+   "base_words": "kṛtvā | ālambanabhāvena",
+   "verdict": "base_wrong",
+   "note": "printed iti kṛtve-ti | ālambanabhāvena (kṛtveti across line break)"
+  },
+  {
+   "id": "P0250",
+   "print": "mārgasaṃgṛhītam",
+   "base_words": "mārgasamgṛhītam",
+   "verdict": "base_wrong",
+   "note": "mārgasaṁgṛhītam printed, ī with faint macron"
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "batch": "b23",
+ "items": [
+  {
+   "id": "I067",
+   "italic_ok": false,
+   "italic_print": "ṣu sukhaśucinityātmābhiniveśena bālānāṃ bhavabhoge 'bhi",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l1",
+   "aksaras": 20,
+   "basis": "Print: skāre upright, italic ṣu ... 'bhi, upright (51,b)mandanaṃ nirvāṇārthe (Argon ran on to nirvā). Leaf 51a l8 ends saṃsāre at the margin; 51b line 1 (lines.json l1/l2) has its left end broken and rubbed, legible only from (nirvā)ṇārthe trāsaḥ (n.2 Ms. ......vacanaṃ nivāṇa). Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I068",
+   "italic_ok": false,
+   "italic_print": "nabhāvanaivādāv uktā | kāyena dauṣṭhulyaṃ",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l3",
+   "aksaras": 14,
+   "basis": "Print: smṛtyupasthā upright, italic from na (Argon began at bhāvanā) to dauṣṭhulyaṃ, upright prabhāvyata. Leaf 51b line 1 ends smṛtyupasthā; line 2 has rubbed traces on its left end, then (i)ti dauṣṭhulyaṃ duḥsthitatā. Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I069",
+   "italic_ok": false,
+   "italic_print": "artham etad ity āha | tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l4",
+   "aksaras": 20,
+   "print_text": "artham etad ity āha | tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "basis": "Print: kim upright, italic artham ... saṃskāratvād (all of it, no upright lakṣaṇa: the e-text has Stanley's wording), upright iti. Leaf 51b line 2 ends ... avatarati | ki; line 3 left end is rubbed with an upright-looking ti at x~650 (Yamaguchi's iti). Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I070",
+   "italic_ok": false,
+   "italic_print": "artham etad ity āha | tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l4",
+   "aksaras": 20,
+   "print_text": "tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād",
+   "basis": "Same stretch as I069: 'tvād' is the end of one italic run ending in saṃskāratvād before upright iti; the e-text's upright 'lakṣaṇa' is not in the print. Lost at the rubbed left end of 51b line 3."
+  },
+  {
+   "id": "I071",
+   "italic_ok": false,
+   "italic_print": "yasmād duḥkhasatyasya sa",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l4",
+   "aksaras": 8,
+   "basis": "Print: iti upright, italic yasmād duḥkhasatyasya sa (Argon missed sa), upright dauṣṭhulyāḥ. Leaf 51b line 3: after the ti trace a rubbed patch, then preserved text from ṣṭhulyaḥ saṃskāraṃ (x~860). Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I072",
+   "italic_ok": true,
+   "italic_print": "saṃskāraduḥkhateti | saṃskāro bhāvānām utpattiḥ | sa ca sarvaviplavavastv iti",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l5",
+   "aksaras": 24,
+   "basis": "Print: dauṣṭhulyaṃ hi [Tib.107,b] upright, italic to iti, upright dauṣṭhulyam. Leaf 51b line 3 ends dauṣṭhulyaṃ hi at the margin; line 4 left end broken/rubbed, preserved from ṣṭhulyam āryāṇāṃ (x~813). Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I073",
+   "italic_ok": false,
+   "italic_print": "r yady avināśo 'nutpādaḥ syāt | vṛkṣe 'nutpanne 'gnivāyuvanāgnibhraṃśo na syād iti | taye",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l6",
+   "aksaras": 25,
+   "basis": "Print: syu upright, the final r of syur already italic, italic to taye, upright ti. Leaf 51b line 4 ends anarthās te na sy(u) at the margin; line 5 left end rubbed, preserved from saṃskāraduḥkhatayā (x~873). Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I074",
+   "italic_ok": false,
+   "italic_print": "tyasya janmotpattipratipakṣatvāt | na tu pṛthagjanair viparyāsa",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l7",
+   "aksaras": 20,
+   "print_text": "tyasya janmotpattipratipakṣatvāt | na tu pṛthagjanair viparyāsa",
+   "basis": "Print: mārgasa upright (Argon took it as italic), italic tyasya ... viparyāsa, upright vihīnāśayatvāt (n.2 Ms. ........sthānāśrayatvāt). Leaf 51b line 5 ends mārgasa; line 6 left end rubbed with traces of (sthā)nāśra, then yatvāt | sūtre. Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "I075",
+   "italic_ok": true,
+   "italic_print": "akarmaṇyatā sāsravatvād avaśyaṃ sāsravatā bījakāraṇotpannābhyupagantavyā | sā tv abī",
+   "status": "missed_lacuna",
+   "ms_place": "MAVT_e057_1_l8",
+   "aksaras": 25,
+   "basis": "Print: kiṃ kāraṇam upright, italic akarmaṇyatā ... abī, upright jāpy arhat. Leaf 51b line 6 ends kiṃ kāraṇa(m); line 7 left end rubbed, preserved from (bī)jāpy arhatsantāne. Side e057_1 (51b) has no results file, so none of its left-edge losses is reconstructed."
+  },
+  {
+   "id": "L002",
+   "italic_ok": false,
+   "italic_print": "atra kāraṇam āha | tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād iti | sabījasaṃskār",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "atra kāraṇam āha | tasya sadauṣṭhulyasaṃskāralakṣaṇatvād iti | sabījasaṃskār",
+     "reconstruction": "atra kāraṇam āha | tasya sadauṣṭhulyasaṃskāralakṣaṇatvād iti | sabījasaṃskār"
+    }
+   ],
+   "ms_reading": "leaf 52a l2 begins at the broken edge with a damaged akṣara + katvād (Yamaguchi n.3: Ms. ........ekatvād); his upright ātma is his correction of the leaf's e",
+   "print_text": "atra kāraṇam āha | tallakṣaṇasya hi sadauṣṭhulyasaṃskāratvād iti | sabījasaṃskār",
+   "basis": "Print: italic from atra to saṃskār, upright ātmakatvād. Leaf l1 ends ... duḥkhasatyam avatarati; l2 begins (e)katvād ity arthaḥ. Our span also took the upright ātma; now cut after saṃskār."
+  },
+  {
+   "id": "L004",
+   "italic_ok": false,
+   "italic_print": "yā hetuḥ | duḥkhā tadasaṃyogaviyogatṛṣṇāyā hetuḥ | aduḥkhāsukhā tadava",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "yā  hetuḥ | duḥkhā tadasaṃyogaviyogatṛṣṇāyā hetuḥ | aduḥkhāsukhā tadava",
+     "reconstruction": "yā hetuḥ | duḥkhā tadasaṃyogaviyogatṛṣṇāyā hetuḥ | aduḥkhāsukhā tadava"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print p.169: tṛṣṇā upright (Argon took it as italic), italic yā ... tadava, upright sthābhirati. Leaf l3 ends ...viyogatṛṣṇā, l4 begins sthābhirati at the broken edge. Our span matches."
+  },
+  {
+   "id": "L005",
+   "italic_ok": false,
+   "italic_print": "āpi vedanā sukhāya tṛṣṇāyā hetur bhavati | tatparīkṣayā samudayasatyam avata",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "āpi vedanā sukhāya tṛṣṇāyā hetur bhavati | tatparīkṣayā samudayasatyam avata",
+     "reconstruction": "āpi vedanā sukhatṛṣṇāyā hetur bhavati | tatparīkṣayā samudayasatyam avata"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: duḥkh upright, italic from the ā of duḥkhā to avata, upright rati (Argon had rati italic, ā upright). Leaf l4 ends ...vacanāt | duḥkh at the margin, l5 begins rati | sa hi. Our span matches."
+  },
+  {
+   "id": "L006",
+   "italic_ok": true,
+   "italic_print": "samudayasatyam ity uktā | ko duḥkhasamudayaḥ | paṭhyate tṛṣṇā paunarbha",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "samudayasatyam ity uktā | ko duḥkhasamudayaḥ | paṭhyate tṛṣṇā paunarbha",
+     "reconstruction": "samudayasatyam ity uktā | ko duḥkhasamudayaḥ | tṛṣṇā paunarbha"
+    }
+   ],
+   "ms_reading": "leaf l6 shows, after a rubbed patch at the broken edge, (ve)kā nandīrāga (Yamaguchi n.3: Ms. ......viveka)",
+   "basis": "Print: sūtre upright, italic samudayasatyam ... paunarbha, upright vikānandā rāgasahagateti. Leaf l5 ends tṛṣṇā hi sūtre; l6 has kā nandī on the leaf. Our span ate upright vikā nan; now cut after paunarbha."
+  },
+  {
+   "id": "L008",
+   "italic_ok": false,
+   "italic_print": "dabhayāpagamād duḥkhamātrasyocche",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "dabhayāpagamād duḥkhamātrasyocche",
+     "reconstruction": "dabhayāpagamād duḥkhamātrasyocche"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: ātmocche upright, one italic run dabhayāpagamād duḥkhamātrasyocche (Argon left gamād upright), then (52,b) upright dān nirodhasatyaṃ śāntatvenāva (n.4 Ms. śāntatvaṃ cāvatarati). Leaf 52a l7 ends ātmocche at the margin; 52b l1 begins at the edge with a rubbed group, then taratīti. Our span ate the upright dān nirodhasatyaṃ śānta; cut to the italic. Little room on the leaf: possibly an eye-skip ocche...ocche."
+  },
+  {
+   "id": "L009",
+   "italic_ok": false,
+   "italic_print": "vyāvadānikās tu kleśopakleśapratipakṣabhūtāḥ premamai",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "vyāvadānikās tu kleśopakleśapratipakṣabhūtāḥ  premamai",
+     "reconstruction": "vyāvadānikās tu kleśopakleśapratipakṣabhūtā aśubhāmai"
+    }
+   ],
+   "ms_reading": "leaf l2 begins at the margin with (n)yādayaḥ | teṣāṃ sāṃkleśikānāṃ (Yamaguchi n.1: Ms. ......nyādayaḥ)",
+   "basis": "Print p.169-170: [Tib.109,a] upright, italic vyāvadānikās ... premamai, upright tryādayaḥ (Argon had try italic). Leaf l1 ends kleśopakleśāḥ at the margin, l2 starts with the -yādayaḥ group. Our span matches."
+  },
+  {
+   "id": "L010",
+   "italic_ok": true,
+   "italic_print": "avatāro 'tra pratyekaṃ satye satyalakṣaṇāvabodhaḥ | tatra kāya",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "avatāro 'tra pratyekaṃ satye satyalakṣaṇāvabodhaḥ | tatra kāyasmṛtyupa",
+     "reconstruction": "avatāro 'tra pratyekaṃ satye satyalakṣaṇāvabodhaḥ | tatra kāyasmṛtyupa"
+    }
+   ],
+   "ms_reading": "leaf l2 ends 'mārgasatyam avatarati ||' (Yamaguchi prints avataratīti)",
+   "basis": "Print: avataratīti | upright, italic avatāro ... kāya, upright smṛtyupasthānabhāvanā. Leaf l2 ends avatarati || at the margin; l3 begins sthānabhāvanā right at the broken edge, so smṛtyupa (upright in the print) is lost on the leaf and stays in the span. Our span also ate the upright īti |; start now at avatāro."
+  },
+  {
+   "id": "I076",
+   "italic_ok": true,
+   "italic_print": "pasthānād etāsāṃ prajñānāṃ smṛtyupasthānam ucyate",
+   "status": "ms_text",
+   "ms_place": "MAVT_e058_1_l6",
+   "aksaras": 0,
+   "basis": "Italic confirmed (smṛtibaleno upright before). Leaf 52b l5 ends smṛtibaleno at the margin and l6 starts near the normal margin with (bhā)vanānantaraṃ: no room for the italic stretch or the heading. Yamaguchi supplied text absent from the MS line (from the Tibetan). Our e058_1.json L013 reconstructs this place but has no span in the Yamaguchi stream."
+  },
+  {
+   "id": "L014",
+   "italic_ok": false,
+   "italic_print": "rmasmṛtyupasthānabhāvanayaiva | iti veditavyam | dhātubhūmyavakāśaiḥ sāmānyalakṣaṇādyākārais tathā sāsravānāsravadhātubhūmiśaikṣāśaikṣā",
+   "decision": "recut",
+   "pieces": [
+    {
+     "replace": "rmasmṛtyupasthānabhāvanayaiva | iti veditavyam | dhātubhūmiprahāṇaiḥ sāmānyalakṣaṇā",
+     "reconstruction": "rmasmṛtyupasthānabhāvanayaiveti veditavyam | dhātubhūmiprahāṇaiḥ sāmānyalakṣaṇā"
+    }
+   ],
+   "ms_reading": "",
+   "print_text": "rmasmṛtyupasthānabhāvanayaiva | iti veditavyam | dhātubhūmyavakāśaiḥ sāmānyalakṣaṇā",
+   "basis": "Print p.170-171: dha upright, italic to ...śaikṣāśaikṣā, upright dyākārais tathā sāsravānāsrava... (the print repeats the ākārais tathā phrase; the e-text keeps one, so its upright starts at dyā). Leaf l6 ends 'pi dha, l7 begins at the edge with a stroke (rest of dyā) + kārais tathā. Our span ate the upright dyā; cut after lakṣaṇā."
+  },
+  {
+   "id": "L015",
+   "italic_ok": true,
+   "italic_print": "tpannānāṃ prabandhacchedo 'nutpannānāṃ cānutpādaḥ | pratipakṣāgamāya ceti",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "tpannānāṃ prabandhacchedo 'nutpannānāṃ cānutpādaḥ | pratipakṣāgamāya ceti pratipakṣ",
+     "reconstruction": "tpannānāṃ prabandhacchedo 'nutpannānāṃ cānutpādaḥ | pratipakṣāgamāya ceti pratipakṣ"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: 'tro upright, italic tpannānāṃ ... ceti, (54,a) upright pratipakṣāgama. Leaf 52b l7 ends 'tro; 54a l1 begins at the broken edge with the ā-stroke of (kṣ)āgama, so pratipakṣ (upright in the print) is lost on the leaf. Our span already ends there."
+  },
+  {
+   "id": "L018",
+   "italic_ok": true,
+   "italic_print": "taye bhūyobhāvatāyai asaṃpramoṣāya paripūraṇāya cchandaṃ janayati vyāyacchate vīrya",
+   "decision": "keep",
+   "pieces": [
+    {
+     "replace": "taye bhūyobhāvatāyai asaṃpramoṣāya paripūraṇāya cchandaṃ janayati vyāyacchate vīryam ārabha",
+     "reconstruction": "taye bhūyobhāvāya paripūraṇāya cchandaṃ janayati vyāyacchate vīryam ārabha"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: sthi upright, italic taye ... vīrya, upright m ārabhate. Leaf l3 ends dharmāṇāṃ sthi; l4 begins te | cittaṃ at the broken edge, so m ārabha (upright in the print) is lost on the leaf. Our span already ends there."
+  },
+  {
+   "id": "L019",
+   "italic_ok": false,
+   "italic_print": "gauravodyuktavīryasamṛddhiṃ darśayati | vyāyacchata iti kausī",
+   "decision": "extend",
+   "pieces": [
+    {
+     "replace": "gauravodyuktavīryasamṛddhiṃ darśayati | vyāyacchata iti kausīdyaprahāṇā",
+     "reconstruction": "gauravavīryabhāvanāprayogaṃ darśayati | vyāyacchata iti kausīdyaprahāṇā"
+    }
+   ],
+   "ms_reading": "",
+   "basis": "Print: sa upright, italic gaurava ... vyāyacchata iti kausī (Argon stopped at vyāyacchata), upright dyaprahāṇāya. Leaf l4 ends janayatīti sa; l5 begins ya kāyacitte at the broken edge, so dyaprahāṇā (upright in the print) is lost too. Span extended to end before ya; reconstruction completed with Yamaguchi's letters."
+  },
+  {
+   "id": "I077",
+   "italic_ok": true,
+   "italic_print": "samyakpradhānāni",
+   "status": "unclear",
+   "ms_place": "MAVT_e060_2_l7",
+   "aksaras": 0,
+   "basis": "Italic confirmed. Leaf 54a l6 ends dhārayantīti at the margin, l7 begins tatreti at the margin; only a rubbed patch (about 5 akṣaras) left of l7, maybe a marginal note. The supplement samyakpradhānāni | sthitikarmaṇyatā tatra | iti vistaraḥ is not in the line. Our e060_2.json L021 reconstructs it but has no span."
+  },
+  {
+   "id": "I078",
+   "italic_ok": false,
+   "italic_print": "sthitikarmaṇyatā tatra | iti",
+   "status": "unclear",
+   "ms_place": "MAVT_e060_2_l7",
+   "aksaras": 0,
+   "print_text": "sthitikarmaṇyatā tatra | iti",
+   "basis": "Print: the kārikā sthitikarmaṇyatā tatra and the following iti all italic, upright vistaraḥ (e-text has Stanley's karmaṇyatā sthites tatra). Not in the leaf line (see I077); rubbed patch left of l7 only. L021 covers it, unplaced."
+  },
+  {
+   "id": "I079",
+   "italic_ok": false,
+   "italic_print": "sthitikarmaṇyatā tatra | iti",
+   "status": "unclear",
+   "ms_place": "MAVT_e060_2_l7",
+   "aksaras": 0,
+   "print_text": "sthitikarmaṇyatā tatra | iti",
+   "basis": "Same stretch as I078: one italic run sthitikarmaṇyatā tatra | iti; Argon's upright s/hites t are e-text artefacts. Not in the leaf line; L021 covers it, unplaced."
+  }
+ ]
+}

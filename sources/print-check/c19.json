@@ -1,0 +1,21 @@
+{"batch": "c19", "items": [
+{"id": "P0476", "print": "paṃca", "base_words": "pañca", "verdict": "base_wrong", "note": "printed paṁca (anusvara)"},
+{"id": "P0477", "print": "tathatāviṣayam", "base_words": "tathatāviṣayaṃ", "verdict": "base_wrong", "note": "printed m, no dot above; type slightly broken"},
+{"id": "P0478", "print": "punarbhavaprabandha", "base_words": "punarbhavaprabandhaś", "verdict": "base_wrong", "note": "the ç after prabandha is thin and grey, apparently pencil-added (pencil 'ca' below); printed type ends prabandha before iti"},
+{"id": "P0479", "print": "jñeyāpranihitaṃ", "base_words": "jñeyāpraṇihitaṃ", "verdict": "base_wrong", "note": "printed without underdot (misprint in the print; jñānāpraṇihitena just before has ṇ)"},
+{"id": "P0480", "print": "kāraṇam", "base_words": "kāraṇaṃ", "verdict": "base_wrong", "note": "printed m without dot"},
+{"id": "P0481", "print": "kraṃded", "base_words": "kranded", "verdict": "base_wrong", "note": "printed kraṁded"},
+{"id": "P0482", "print": "ne", "base_words": "ne", "verdict": "base_ok", "note": "e slightly worn at line end; Argon misread"},
+{"id": "P0483", "print": "ātmagrāhapratipakṣeṇa", "base_words": "ātmagrāhapratipakṣeṇa", "verdict": "base_ok", "note": "prati- short i at line end"},
+{"id": "P0484", "print": "parivarjayaṃtīti", "base_words": "parivarjayamtīti", "verdict": "base_wrong", "note": "printed parivarjayaṁtīti"},
+{"id": "P0485", "print": "parīvarjanārthaṃ", "base_words": "parīvarjanārthaṃ", "verdict": "unclear", "note": "line-end pari-: slanted stroke above i, neither a clear macron nor the usual round i-dot (possibly damaged type or pencil); short i = parivarjana- if the stroke is not a macron"},
+{"id": "P0486", "print": "bhavati", "base_words": "bhavatī", "verdict": "base_wrong", "note": "printed bha-vati, short i"},
+{"id": "P0487", "print": "pāramitāyām", "base_words": "pāramitāyāṃ", "verdict": "base_wrong", "note": "printed m"},
+{"id": "P0488", "print": "yathāyojyamānam", "base_words": "yathāyojyamānam", "verdict": "base_ok", "note": "pencil scribble (bhā?) over yo; printed yojya"},
+{"id": "P0489", "print": "vyavasthānālambanam", "base_words": "vyavasthānālambanaṃ", "verdict": "base_wrong", "note": "printed m; pencil mark under it"},
+{"id": "P0490", "print": "ālambanānuttaryam", "base_words": "ālambanānuttaryaṃ", "verdict": "base_wrong", "note": "printed m"},
+{"id": "P0491", "print": "pratyanikavedhaḥ", "base_words": "pratyanikavedhaḥ", "verdict": "base_ok", "note": "short i with dot"},
+{"id": "P0492", "print": "praśaṭhavahanāt", "base_words": "praśathavahanāt", "verdict": "base_wrong", "note": "printed ṭh"},
+{"id": "P0493", "print": "praśaṭhasyālambanaṃ", "base_words": "praśathasyālambanaṃ", "verdict": "base_wrong", "note": "printed ṭh"},
+{"id": "P0494", "print": "praśaṭhālambanam", "base_words": "praśathālambanam", "verdict": "base_wrong", "note": "printed praça-ṭhālambanam, dot under t at line start"}
+]}

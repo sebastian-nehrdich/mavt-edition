@@ -1,0 +1,180 @@
+{
+ "batch": "c04",
+ "items": [
+  {
+   "id": "P0101",
+   "print": "a",
+   "base_words": "a",
+   "verdict": "base_ok",
+   "note": "section label '(a)' before Çūnyatālakṣaṇam; Argon dropped it"
+  },
+  {
+   "id": "P0102",
+   "print": "'artho",
+   "base_words": "'artho",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0103",
+   "print": "itīyati",
+   "base_words": "ityati",
+   "verdict": "base_wrong",
+   "note": "print itīyati"
+  },
+  {
+   "id": "P0104",
+   "print": "pradarśitām | atha",
+   "base_words": "pradarśitaṃ | atha",
+   "verdict": "base_wrong",
+   "note": "print pradarçitā- with pencil mark over final letter, likely m; ā certain"
+  },
+  {
+   "id": "P0105",
+   "print": "naitat",
+   "base_words": "naiṣaḥ",
+   "verdict": "base_wrong",
+   "note": "print italic nāitat"
+  },
+  {
+   "id": "P0106",
+   "print": "nirgraṃthavāda",
+   "base_words": "nirgranthavāda",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0107",
+   "print": "ālaṃbyate",
+   "base_words": "ālambyate",
+   "verdict": "base_wrong",
+   "note": "anusvāra printed"
+  },
+  {
+   "id": "P0108",
+   "print": "evam",
+   "base_words": "evaṃ",
+   "verdict": "base_wrong",
+   "note": "italic evam eṣā"
+  },
+  {
+   "id": "P0109",
+   "print": "Śūnyatāparyāyaḥ",
+   "base_words": "Śūnyatāparyāyaḥ",
+   "verdict": "base_ok",
+   "note": "OCRs read section label '(b)' into the word"
+  },
+  {
+   "id": "P0110",
+   "print": "nāstīty",
+   "base_words": "nāstity",
+   "verdict": "base_wrong",
+   "note": "ī printed"
+  },
+  {
+   "id": "P0111",
+   "print": "vikalpānālaṃbanatvān",
+   "base_words": "vikalpānālaṃbanatvān",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0112",
+   "print": "nirdeṣṭavyāḥ || d",
+   "base_words": "nirdeṣṭavyāḥ || d",
+   "verdict": "base_ok",
+   "note": "d is the section label '(d)'"
+  },
+  {
+   "id": "P0113",
+   "print": "pralīṇe",
+   "base_words": "pralīṇe",
+   "verdict": "base_ok",
+   "note": "italic pralīṇe"
+  },
+  {
+   "id": "P0114",
+   "print": "bākāśānām",
+   "base_words": "bākāśānām",
+   "verdict": "base_ok",
+   "note": "b from '[Tib. 45, b]'"
+  },
+  {
+   "id": "P0115",
+   "print": "svabhāvāntarapratipattim",
+   "base_words": "svabhāvāntarapratipattiṃ",
+   "verdict": "base_wrong",
+   "note": "m printed"
+  },
+  {
+   "id": "P0116",
+   "print": "veditavyā",
+   "base_words": "vedītavyā",
+   "verdict": "base_wrong",
+   "note": "printed vedi-/tavyā across pages 52-53"
+  },
+  {
+   "id": "P0117",
+   "print": "tadanyasya",
+   "base_words": "tadanyaṣya",
+   "verdict": "base_wrong",
+   "note": "s printed; a stray dot sits under the preceding a/y"
+  },
+  {
+   "id": "P0118",
+   "print": "bhoktrabhimāna",
+   "base_words": "bhoktrabhimāna",
+   "verdict": "base_ok",
+   "note": ""
+  },
+  {
+   "id": "P0119",
+   "print": "manaskriyamānāyām",
+   "base_words": "manaskriyamānāyām",
+   "verdict": "base_ok",
+   "note": "n printed (italic)"
+  },
+  {
+   "id": "P0120",
+   "print": "bhāvasvarūpatvaṃ",
+   "base_words": "bhāvastarūpatvaṃ",
+   "verdict": "base_wrong",
+   "note": "printed bhāvasva-/rūpatvaṁ"
+  },
+  {
+   "id": "P0121",
+   "print": "prabhāvayatīty",
+   "base_words": "prabhāvayatity",
+   "verdict": "base_wrong",
+   "note": "ī printed"
+  },
+  {
+   "id": "P0122",
+   "print": "nirvānadhātuḥ",
+   "base_words": "nirvānadhātuḥ",
+   "verdict": "base_ok",
+   "note": "misprint in the print (n for ṇ), kept"
+  },
+  {
+   "id": "P0123",
+   "print": "anādikālikam",
+   "base_words": "anādikālikaṃ",
+   "verdict": "base_wrong",
+   "note": "italic m printed"
+  },
+  {
+   "id": "P0124",
+   "print": "jñeyam",
+   "base_words": "jñeyaṃ",
+   "verdict": "base_wrong",
+   "note": "italic m printed"
+  },
+  {
+   "id": "P0125",
+   "print": "buddhadharmāṇām",
+   "base_words": "buddhadharmāṇāṃ",
+   "verdict": "base_wrong",
+   "note": "m printed"
+  }
+ ]
+}
