@@ -85,8 +85,8 @@ SA_T06_sthmavtyg:80	te ca saptā<rthā lakṣaṇādayaḥ |>
 SA_T06_sthmavtyg:81	<vyavasthāpyata iti prajñapyate | nirdiśyata ity arthaḥ |>
 SA_T06_sthmavtyg:82	<nanu śāstrāvabodhenai>va tac charīraṃ vijñāsyata iti nirarthakam ādau tadvyavasthāpanam |
 SA_T06_sthmavtyg:83	na nirarthakaṃ śiṣyānugrahārthatvād gatārtho hi śiṣyaḥ sukhaṃ vistaram ucyamānaṃ pratipadyate |
-SA_T06_sthmavtyg:84	dṛṣṭabhūminiḥśaṅkāśvadhā(vanavan nānyatheti)ha<navan nānyatheti | ity>
-SA_T06_sthmavtyg:85	<ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīraṃ> samāp(śāstraśarīra)samāptyarthaḥ |
+SA_T06_sthmavtyg:84	dṛṣṭabhūminiḥśaṅkāśvadhā<vanavan nānyatheti | ity>
+SA_T06_sthmavtyg:85	<ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīra>samāptyarthaḥ |
 SA_T06_sthmavtyg:86	eta iti ye lakṣaṇādaya uddiṣṭāḥ |
 SA_T06_sthmavtyg:87	sapteti saṃkhyā paryantādhigamārtham upādānam |
 SA_T06_sthmavtyg:88	arthyanta ity arthā adhigamyanta iti yāvat |
@@ -162,7 +162,7 @@ SA_T06_sthmavtyg:157	<tatreti lakṣaṇāvaraṇādisaptabhāvanirdiṣṭeṣu
 SA_T06_sthmavtyg:158	abhūtaparikalpa
 SA_T06_sthmavtyg:159	ityādi |
 SA_T06_sthmavtyg:160	yathoddeśas tathā nirdeśa iti kṛtvā lakṣaṇaṃ ca prāg uddiṣṭam atas tasyaiva śeṣebhyo nirdeśaḥ prāg ārabhyate |
-SA_T06_sthmavtyg:161	kecid vi[...]<d vipratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha>
+SA_T06_sthmavtyg:161	kecid vi<pratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha>
 SA_T06_sthmavtyg:162	<abhūta>parikalpo 'sti |
 SA_T06_sthmavtyg:163	iti |
 SA_T06_sthmavtyg:164	 svabhāvata iti vākyaśeṣaḥ |
@@ -287,11 +287,11 @@ SA_T06_sthmavtyg:282	evam abhūtaparikalpo 'pi svātmany avidyamānena grāhyagr
 SA_T06_sthmavtyg:283	na śūnyaṃ nāpi vā<śūnyam |>
 SA_T06_sthmavtyg:284	<iti kimartham ayaṃ śloka ārabdha iti |>
 SA_T06_sthmavtyg:285	<sarvaṃ saṃskṛtam asaṃskṛtaṃ ca dvayarahitatvajñā>panārthaṃ |
-SA_T06_sthmavtyg:286	evaṃ hy ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā (= °abhiprāyatā āviṣkṛtā) bhavati |
+SA_T06_sthmavtyg:286	evaṃ hy ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā bhavati |
 SA_T06_sthmavtyg:287	anyathā hi pūrvāparaviruddham etat syāt |
 SA_T06_sthmavtyg:288	kiṃ ca madhyamā prati<pat prakāśanārtham |>
 SA_T06_sthmavtyg:289	<anyathā hy ekāntena śūnyānta evāśūnyānto vā syāt> |
-SA_T06_sthmavtyg:290	apavādasamāropapratiṣedhopasaṃhārārthaṃ vāsyārambhaḥ (vā 'syārambhaḥ) |
+SA_T06_sthmavtyg:290	apavādasamāropapratiṣedhopasaṃhārārthaṃ vāsyārambhaḥ |
 SA_T06_sthmavtyg:291	hetupratyayapratibaddhātmalābhatvād abhūtaparikalpaḥ saṃskṛtaṃ |
 SA_T06_sthmavtyg:292	śūnyatā punas tannirapekṣatvād asaṃskṛtam |
 SA_T06_sthmavtyg:293	vidhīyate Prajñāpāramitā<diṣu paṭhyate |>
@@ -329,7 +329,7 @@ SA_T06_sthmavtyg:324	arthasattvātmavijñaptipratibhāsaṃ prajāyate |
 SA_T06_sthmavtyg:325	vijñānaṃ nāsti cāsyārthas tadabhāvāt tad apy asat ||
 SA_T06_sthmavtyg:326	iti |
 SA_T06_sthmavtyg:327	atha vā grāhyagrāhakara<hitābhūtaparikalpamātram evāstīty uddiṣṭe tasminn>
-SA_T06_sthmavtyg:328	<indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñā>[na jñā]yate
+SA_T06_sthmavtyg:328	<indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñā>yate
 SA_T06_sthmavtyg:329	'bhūtaparikalpapratibhāsabhedena tadvyavastheti jñāpanārtham abhūtaparikalpasya svalakṣaṇaṃ khyāpayati 
 SA_T06_sthmavtyg:330	arthasattvātmavijñaptipratibhāsam
 SA_T06_sthmavtyg:331	iti vistaraḥ |
@@ -742,7 +742,7 @@ SA_T06_sthmavtyg:739	avyākṛtadharmādhipatyāc ca niṣyandaphalavāsanām ev
 SA_T06_sthmavtyg:740	ata <ālayavijñānaṃ niravaśeṣāṇāṃ sāsravadharmāṇāṃ hetupratyayaḥ |>
 SA_T06_sthmavtyg:741	<pravṛttivijñānaṃ tu> ālayavijñānasyādhipatipratyayo na hetupratyaya iti |
 SA_T06_sthmavtyg:742	nāsti pravṛttivijñānasya pratyayatvaprasaṅgaḥ |
-SA_T06_sthmavtyg:744	 [ahetupratyayatvāt |] upabhogo vedaneti |
+SA_T06_sthmavtyg:744	 ahetupratyayatvāt | upabhogo vedaneti |
 SA_T06_sthmavtyg:745	triprakārāpy upabhujyata ity upabhogaḥ |
 SA_T06_sthmavtyg:746	anubhūyata ity arthaḥ |
 SA_T06_sthmavtyg:747	bhava<rasasārasarūpā vedanā |>
@@ -997,7 +997,7 @@ SA_T06_sthmavtyg:995	dharmāvabodhāśrayaṃ ca dharmatāvadhārāṇam ity ato
 SA_T06_sthmavtyg:996	 la<kṣaṇaṃ cātha paryāya>
 SA_T06_sthmavtyg:997	<iti vistaraḥ |>
 SA_T06_sthmavtyg:998	<tatra lakṣaṇaṃ bhāvābhāvapratiṣedhātmakaṃ sarvaśūn>
-SA_T06_sthmavtyg:999	yatāyāḥ sa[sarvaśū]nyatāprabhedavyāpakatvāt |
+SA_T06_sthmavtyg:999	yatāprabhedavyāpakatvāt |
 SA_T06_sthmavtyg:1000	nāmāntaraṃ paryāyaḥ |
 SA_T06_sthmavtyg:1001	paryāyānuguṇaṃ paryāyapravṛttinimittaṃ paryāyārthaḥ |
 SA_T06_sthmavtyg:1002	ākāśavad abhinnalakṣaṇatvān nirvikalpatve 'pi |
@@ -1168,19 +1168,19 @@ SA_T06_sthmavtyg:1167	tadvibhāvanārthaṃ saṃskṛtaśūnyatādayaḥ sarvad
 SA_T06_sthmavtyg:1168	kim arthaṃ ca pratipadyate |
 SA_T06_sthmavtyg:1169	śubhadvayasya prāptyarthaṃ |
 SA_T06_sthmavtyg:1170	yāvad buddhadharmāṇāṃ viśuddhyarthaṃ śūnyatāṃ pratipadyate śūnyatāṃ prabhāvayatīty arthaḥ |
-SA_T06_sthmavtyg:1171	mārgo nirvāṇa(ṃ ca) hi saṃskṛtam 
+SA_T06_sthmavtyg:1171	mārgo nirvāṇaṃ ca hi saṃskṛtam 
 SA_T06_sthmavtyg:1172	asaṃskṛtaṃ ca | mārgo nirvāṇañ ca | <śubhadvayaṃ saṃskṛtam asaṃskṛtaṃ ca | tayoḥ saṃbadhyate>
 SA_T06_sthmavtyg:1173	<yathākramaṃ> saṃskṛtaśūnyatā 'saṃskṛtaśūnyatā ca |
 SA_T06_sthmavtyg:1174	sadā sattvahitāya ca |
 SA_T06_sthmavtyg:1175	iti sarvākāraṃ sarvakālaṃ ca mayā sattvahitaṃ kartavyam
 SA_T06_sthmavtyg:1176	iti tacchūnyatā 'tyantaśūnyatā |
-SA_T06_sthmavtyg:1177	saṃsārātyajanārthaṃ ca sattva(rthaṃ) |
+SA_T06_sthmavtyg:1177	saṃsārātyajanārthaṃ ca sattvārthaṃ |
 SA_T06_sthmavtyg:1178	iti sattv<ārthaṃ mayā saṃsāro na parityājyaḥ | saṃsāre>
 SA_T06_sthmavtyg:1179	<hi parityakte 'labdhvā bodhisatt>vabodhiṃ śrāvakabodhau vyavatiṣṭhate | tasya śūnyatā anavarāgraśūnyatā | kimarthaṃ punas
 SA_T06_sthmavtyg:1180	tasya śūnyatā diśyate | ity ata āha | anavarāgrasya hi saṃsārasya
 SA_T06_sthmavtyg:1181	śūnyatām apaśyan khinnaḥ saṃsāra<ṃ parityajeteti |>
 SA_T06_sthmavtyg:1182	<kuśalasyākṣayāya ceti>
-SA_T06_sthmavtyg:1183	<| mayā kuśalamūlāny akṣayāṇi kartavyānīty a>(ity a)to nirupadhiśeṣe nirvāṇe 'pi
+SA_T06_sthmavtyg:1183	<| mayā kuśalamūlāny akṣayāṇi kartavyānīty a>to nirupadhiśeṣe nirvāṇe 'pi
 SA_T06_sthmavtyg:1184	nāvakiratīty etad evācaṣṭe notsṛjatīti | yady evaṃ kathaṃ tarhi
 SA_T06_sthmavtyg:1185	nirupadhiśeṣo nirvānadhātuḥ sidhyati | sāsravadharmavipākakāyābhāvāt | anāsr<avabhāvadharmakāyasya tu buddhānāṃ bhagavatāṃ nirupadhiśeṣe nirvāṇadhātāv api na vyuparamād iti> 
 SA_T06_sthmavtyg:1186	siddhāntaḥ | atas tacchūnyatā anavakāraśūnyatety ucyate |
@@ -1201,7 +1201,7 @@ SA_T06_sthmavtyg:1200	<sadā sattvahitāya ca bodhisattvaḥ prapadyata iti yojy
 SA_T06_sthmavtyg:1201	katareṣāṃ buddhadharmāṇām ity ato bravīti |
 SA_T06_sthmavtyg:1202	balavaiśāradyāveṇikādīnām iti |
 SA_T06_sthmavtyg:1203	saṃkṣepataḥ sarvabuddhadharmāṇāṃ prāptaye mayā prayatitavyam iti pratipadyate |
-SA_T06_sthmavtyg:1204	tasmāc chūnya[...]nocyate |
+SA_T06_sthmavtyg:1204	tasmād vibhāvanocyate |
 SA_T06_sthmavtyg:1205	tasya śūnyatā <sarvadharmaśūnyatocyate | ¶>
 SA_T06_sthmavtyg:1206	<kīdṛśīha vibhāvaneti | ¶>
 SA_T06_sthmavtyg:1207	<jñeye jñānasyāvyavahita>pravṛttiḥ |
@@ -1341,7 +1341,7 @@ SA_T06_sthmavtyg:1492	avidyayā hi nityā<dyākārāvṛteṣu skandheṣu tatpa
 SA_T06_sthmavtyg:1493	<dṛ>ṣṭisaṃyojanaṃ nirodhasatyaparijñāne | āvaraṇam iti vartate |
 SA_T06_sthmavtyg:1494	dṛṣṭisaṃyojanaṃ hi tisro dṛṣṭayaḥ satkāyāntagrāhamithyādṛṣṭayaḥ |
 SA_T06_sthmavtyg:1495	tatra satkāyadṛṣṭiḥ pañcasūpādānaskandheṣv ātmata ātmīyat<a veti darśanam |>
-SA_T06_sthmavtyg:1496	<antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam uccheda>[ucchedadṛ]ṣṭir nāstīti darśanam |
+SA_T06_sthmavtyg:1496	<antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam uccheda>dṛṣṭir nāstīti darśanam |
 SA_T06_sthmavtyg:1497	yena darśanena hetuṃ vā phalaṃ vā kriyāṃ vā sad vā vastv apavadate mithyā vā parikalpayati tan mithyādṛṣṭiḥ |
 SA_T06_sthmavtyg:1498	nirodhasatyaparijñānaṃ śāntādibhir ākāraiḥ |
 SA_T06_sthmavtyg:1499	kathaṃ punas tat tasyāvaraṇa<m iti |>
@@ -1569,7 +1569,7 @@ SA_T06_sthmavtyg:1721	tasyotpādanīyatvād iti |
 SA_T06_sthmavtyg:1722	śubhe sthityādyasambhavād utpattyāvaraṇam evaitad iti darśayati |
 SA_T06_sthmavtyg:1723	sthitikāraṇaṃ bodhau |
 SA_T06_sthmavtyg:1724	āśrayaparāvṛttir bodhiḥ | nirmalatathatāśrayā
-SA_T06_sthmavtyg:1725	bodhiḥ (?)rmalatathatā |
+SA_T06_sthmavtyg:1725	bodhiḥ |
 SA_T06_sthmavtyg:1726	<atra kāraṇam āha |>
 SA_T06_sthmavtyg:1727	<akopyatvād iti |>
 SA_T06_sthmavtyg:1728	<yāval lokas tāvad avasthānād akopyatvam |>
@@ -1732,7 +1732,7 @@ SA_T06_sthmavtyg:1884	evaṃ vīryacittamīmāṃsāsamādhiṣu vācyam |
 SA_T06_sthmavtyg:1885	samādher dvayahīnatā āvaraṇam <uktam |>
 SA_T06_sthmavtyg:1886	<na taj jñāyate |>
 SA_T06_sthmavtyg:1887	<ata āha |>
-SA_T06_sthmavtyg:1888	<paripūryā ca cchandavīryacittamīmāṃsānām anyatama> vaikalyādvaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād
+SA_T06_sthmavtyg:1888	<paripūryā ca cchandavīryacittamīmāṃsānām anyatama> vaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād
 SA_T06_sthmavtyg:1889	iti |
 SA_T06_sthmavtyg:1890	tatra paripūrihīnatā tāsāṃ chandavīryacittamīmāṃsānām anyatamavaikalyāt | tadādhipatyasya samādher abhāvāt |
 SA_T06_sthmavtyg:1891	bhāvanā hīyata <ity aṣṭaprahāṇasaṃskārāṇām anyatamavaikalyāt |>
@@ -1924,12 +1924,12 @@ SA_T06_sthmavtyg:2077	 prathamayā hi bhūmy<ā dharmadhātoḥ sarvatragārtha�
 SA_T06_sthmavtyg:2078	<ta>theti | sarvatra gatatvāt sarvatragaḥ |
 SA_T06_sthmavtyg:2079	dharmadhātuvinirmukto yasmād dharmo na vidyate ||
 SA_T06_sthmavtyg:2080	<iti vacanaṃ dharmadhātoḥ sarvatragajñāpakam | pratividhyatīti sākṣātkarotīty arthaḥ | tena prativedhena ā>tmaparasamatāṃ pratilabhate | yo 'haṃ sa paro yo vā paraḥ so 'ham iti paratrātmani ca śūnyatāyā abhedadarśanāt svaparātmanor abhedaṃ manyate | ata evāsyāṃ bhūmau dā<napāramitātiriktatarā bhavati |>
-SA_T06_sthmavtyg:2081	<ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena pra>tivedhaḥ pra[pra]tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |
+SA_T06_sthmavtyg:2081	<ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena pra>tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |
 SA_T06_sthmavtyg:2082	dvitīyayā'grārthaṃ dharmadhātoḥ pratividhyatīti saṃbadhyate | prakṛtiprabhāsva<radarśanāt | yenāsyaivaṃ bhavati | tasmāt tarhy asmābhiḥ samāne 'bhinirhāre sarvākārapa>riśodhanābhinirhāra eva yogaḥ karaṇīya ity āgamaṃ darśayati | sūtre hy
 SA_T06_sthmavtyg:2083	uktaṃ | yasmād ete daśakuśalāḥ karmapathāḥ prajñākāreṇa paribhāvyamānā yāva<c chrāvakayānaṃ saṃvartayanti | tata uttarataraṃ pariśodhitā yāvat pratyekabuddhayānaṃ saṃvartayanti |>
 SA_T06_sthmavtyg:2084	<t>nti | tata uttarataraṃ pariśodhitā yāvad bodhisattvabhūmipariśuddhyai 
 SA_T06_sthmavtyg:2085	pāramitāpariśuddhyai caryāvipulatvāya saṃvartante |
-SA_T06_sthmavtyg:2086	tata uttarataraṃ pariśodhitatvād yāvad daśabal[atvāya]pariśodhitatvād yāvad daśabala<tvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |>
+SA_T06_sthmavtyg:2086	tata uttarataraṃ pariśodhitatvād yāvad daśabala<tvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |>
 SA_T06_sthmavtyg:2087	<yasmād eta>d asyaivaṃ bhavati dvitīyāyāṃ bhūmau tasmāt tarhītyādi |
 SA_T06_sthmavtyg:2088	tasmād dvitīyayā'grārthaṃ pratividhyatīti vijñāyate |
 SA_T06_sthmavtyg:2089	abhi nirhāraḥ prayatnaḥ kṛtyaṃ vā |
@@ -1979,7 +1979,7 @@ SA_T06_sthmavtyg:2132	<cittaviśuddhyāśayasamatayā ca |>
 SA_T06_sthmavtyg:2133	<dṛṣṭikāṅkṣāvimati>vilekhāpanayanaviśuddhyāśayasamatayā ca |
 SA_T06_sthmavtyg:2134	mārgāmārgajñānaviśuddhyāśayasamatayā ca |
 SA_T06_sthmavtyg:2135	pratipatprahāṇajñānaviśuddhyāśayasamatayā ca |
-SA_T06_sthmavtyg:2136	sarvabodhipākṣikadha[rmottarottara...]adharm<ottarottaravibhāvanaviśu>ddhyāśayasamatayā ca |
+SA_T06_sthmavtyg:2136	sarvabodhipākṣikadharm<ottarottaravibhāvanaviśu>ddhyāśayasamatayā ca |
 SA_T06_sthmavtyg:2137	sarvasattvaparipācanaviśuddhyāśayasamatayā ca |
 SA_T06_sthmavtyg:2138	ābhiḥ samatābhiḥ sarvabuddhānāṃ saṃtānābhedaṃ pratividhyati |
 SA_T06_sthmavtyg:2139	ālayavijñānaparāvṛtti<lakṣaṇadharmakāyasyābhinnatvāt |>
@@ -2167,7 +2167,7 @@ SA_T06_sthmavtyg:2318	<svabhāvatraye tattvam iṣyata iti pṛcchābhiprāyaḥ
 SA_T06_sthmavtyg:2319	<svabhāvas trividho 'sac ca nityam>
 SA_T06_sthmavtyg:2320	<ityādi>vistaraḥ |
 SA_T06_sthmavtyg:2321	parikalpitalakṣaṇaṃ nityam asad iti |
-SA_T06_sthmavtyg:2322	yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ svapna iva pravartate | [3-4 illegible akṣaras] sa svarūpābhāvāt kalpitasvabhāvaḥ | ta
+SA_T06_sthmavtyg:2322	yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ svapna iva pravartate | sa svarūpābhāvāt kalpitasvabhāvaḥ | ta
 SA_T06_sthmavtyg:2323	<to 'sadātmakatvād bhrāntyabhāvāc ca parikalpitalakṣaṇam asattvam |>
 SA_T06_sthmavtyg:2324	<ataḥ parika>lpitasvabhāve 'sattvam eva tattvam ucyate |
 SA_T06_sthmavtyg:2325	aviparītatvād iti |
@@ -2312,7 +2312,7 @@ SA_T06_sthmavtyg:2463	<tadvilakṣaṇam iti parikalpitalakṣaṇavisadṛśam 
 SA_T06_sthmavtyg:2464	evaṃ parikalpitena nairātmyam asya darśitam bhavati |
 SA_T06_sthmavtyg:2465	svalakṣaṇanairātmyam pariniṣpannasya | yataḥ pariniṣpannaḥ svabhāvo grāhyagrāhakābhāvarūpatvān nairāt<myam atas svalakṣaṇam asya nairātmyam iti pariniṣpannasya dharmasya nairātmyasva>bhāvatāṃ darśayati |
 SA_T06_sthmavtyg:2466	kaḥ punar anayoḥ śūnyatā'nātmatayor viśeṣaḥ |
-SA_T06_sthmavtyg:2467	1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati tat tenānātmety ayam anayor viśeṣayor viśeṣa <ity eke |>
+SA_T06_sthmavtyg:2467	1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati tat tenānātmety ayam anayor viśeṣa <ity eke |>
 SA_T06_sthmavtyg:2468	<arthataḥ ko 'pi viśeṣo nāsti vyavasthānabhedena tu bhedaḥ | yasmād> yad yatra nāsti tena tasya niḥsvabhāvatām upādāya nairātmyam itarasya tu tatrāniṣpannasvabhāvatām upādāya śūnyatvam iti kecit |
 SA_T06_sthmavtyg:2469	trividhe mūlatattve samāropāpavādāntayoḥ pratipakṣeṇāgantuka<malapradarśanena ca yathākramaṃ trividhānityatā paridīpitā |>
 SA_T06_sthmavtyg:2470	<asadarthā>nityatā | utpādabhaṅgānityatā samalanirmalānityatā ca |
@@ -2366,7 +2366,7 @@ SA_T06_sthmavtyg:2517	svabhāvadvayanotpattir malaśāntidvayam matam | iti |
 SA_T06_sthmavtyg:2518	tatra svabhāvānutpattiḥ parikalpitasya |
 SA_T06_sthmavtyg:2519	tasya hi niḥsvabhāvatvād ā<tyantikānutpattir vandhyāputravat |>
 SA_T06_sthmavtyg:2520	<grāhyagrāhakayor anutpattiḥ paratantrasya |>
-SA_T06_sthmavtyg:2521	<tasyāpi grā>hyagrāha(grā)hyagrāhakarūpābhyām atyantarahitatvād dvayabhrāntyātmanā'nutpattiḥ |
+SA_T06_sthmavtyg:2521	<tasyāpi grā>hyagrāhakarūpābhyām atyantarahitatvād dvayabhrāntyātmanā'nutpattiḥ |
 SA_T06_sthmavtyg:2522	malaśāntidvayaṃ pariniṣpannaḥ |
 SA_T06_sthmavtyg:2523	caśabdaḥ samuccayārthaḥ |
 SA_T06_sthmavtyg:2524	tat punar na vijñāyata ity ata <āha |>
@@ -2377,7 +2377,7 @@ SA_T06_sthmavtyg:2528	tatrānāsraveṇa jñānenāśrayād bīja uddhṛte rāg
 SA_T06_sthmavtyg:2529	tathatāgocareṇādvaya<jñānena parikalpitamalasyānutpādātmikā śāntiḥ tathatā |>
 SA_T06_sthmavtyg:2530	<etad dhi dvayaṃ pariniṣpa>nnaḥ svabhāvaḥ |
 SA_T06_sthmavtyg:2531	eṣa trividho nirodhaḥ kalpitādau mūlatattve yathāsaṃkhyaṃ vijñeyaḥ |
-SA_T06_sthmavtyg:2532	anye tu tathatāprativedhena kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)atety ucyate |
+SA_T06_sthmavtyg:2532	anye tu tathatāprativedhena kleśaparikalpitamaladvayaśāntir iti malaśāntis tathatety ucyate |
 SA_T06_sthmavtyg:2533	<dvayanirodhaḥ prakṛtinirodhaś ceti>
 SA_T06_sthmavtyg:2534	<vacanāt |>
 SA_T06_sthmavtyg:2535	<prakṛtir iti tathatā |>
@@ -2396,7 +2396,7 @@ SA_T06_sthmavtyg:2547	parikalpito 'tyantam asann eveti tasya parijñānam eva na
 SA_T06_sthmavtyg:2548	na hy asataḥ prahāṇaṃ yujyate |
 SA_T06_sthmavtyg:2549	paratantrasya parijñāne prahāṇe ca parataṃtro hi yathā khyāti ta<thāsattvaṃ vijñeyaṃ na tu kalpitavat sarvātmanāsattvam |>
 SA_T06_sthmavtyg:2550	<karmakleśayor vastvātmatvā>t prahātavyaś ca |
-SA_T06_sthmavtyg:2551	pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)yapari<vṛttitaś ca |>
+SA_T06_sthmavtyg:2551	pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari<vṛttitaś ca |>
 SA_T06_sthmavtyg:2552	<āśrayaparivṛttir vimuktidharmakāyatvena sākṣātkartavyeti śūnyatā pa>rijñeyā |
 SA_T06_sthmavtyg:2553	nirodhaḥ sākṣātkartavyaḥ prāptisākṣātkriyayā |
 SA_T06_sthmavtyg:2554	ubhayaṃ cobhayathety anye |
@@ -2411,7 +2411,7 @@ SA_T06_sthmavtyg:2562	evam atra <mūlatattve parijñāprahāṇasākṣātkriyā
 SA_T06_sthmavtyg:2563	<na> tu tatrāntarbhāvāt |
 SA_T06_sthmavtyg:2564	atra ca satyacatuṣṭayena yaḥ saṃkleśo yataś ca tayoś ca viśuddhir yā yataś ca tat paridīpitam |
 SA_T06_sthmavtyg:2565	anukramas tv eṣāṃ yathābhisamayam iti |
-SA_T06_sthmavtyg:2566	audārika(sūkṣmatattvaṃ punar iti)sūkṣmatattvam
+SA_T06_sthmavtyg:2566	audārikasūkṣmatattvaṃ punar iti
 SA_T06_sthmavtyg:2567	audārika<sūkṣmatattvaṃ punar iti |>
 SA_T06_sthmavtyg:2568	<audārikatattvaṃ saṃvṛtisatyaṃ sūkṣmatattvaṃ paramārthasatyam |>
 SA_T06_sthmavtyg:2569	<yata ādā>v audārikeṇa sattvān paripācayati paripakvāṃs tu sūkṣmeṇa vimocayati |
@@ -2502,7 +2502,7 @@ SA_T06_sthmavtyg:2653	te ca tarkabhūmau bhāvanābhūmau ca vyavasthitatvād <d
 SA_T06_sthmavtyg:2654	<tasmāt tārkikā ity āheti |>
 SA_T06_sthmavtyg:2655	<teṣām api kecil lokaprasiddhānusāri>ṇa iti |
 SA_T06_sthmavtyg:2656	ata āha |
-SA_T06_sthmavtyg:2657	pramāṇatrayaṃ niśrityeti pramāṇatrayāvirodhena<ity arthaḥ> |
+SA_T06_sthmavtyg:2657	pramāṇatrayaṃ niśrityeti pramāṇatrayāvirodhenety arthaḥ |
 SA_T06_sthmavtyg:2658	pramāṇatrayaṃ punaḥ pratyakṣam anumānam āgamaś ca |
 SA_T06_sthmavtyg:2659	tatra pratyakṣaṃ pañcendriyajaṃ mānasañ ca su<khaduḥkhādisaṃvedanam |>
 SA_T06_sthmavtyg:2660	<trirūpāl liṅgād anumeye 'rthe jñānam anumānam |>
@@ -2890,7 +2890,7 @@ SA_T06_sthmavtyg:3042	saṃskārādīnā<ṃ jarāmaraṇaparyantānāṃ viṣa
 SA_T06_sthmavtyg:3043	<saṃskārādīnām anityānāṃ nityaḥ puruṣā>di ko hetur viṣamo visadṛśa ity arthaḥ |
 SA_T06_sthmavtyg:3044	atha vā hetuḥ svarūpavikriyā'pekṣo bījādiko 'ṅkurādīnāṃ dṛṣṭaḥ |
 SA_T06_sthmavtyg:3045	na ca nityasya svarūpavikriyāstīti
-SA_T06_sthmavtyg:3046	viṣamasyaiva hetor hetutvakalpa(nād hetusamāropaḥ)<nād hetusamāropaḥ |>
+SA_T06_sthmavtyg:3046	viṣamasyaiva hetor hetutvakalpa<nād hetusamāropaḥ |>
 SA_T06_sthmavtyg:3047	<hetvapavādo nirhetukatvakalpanād iti saṃskārādīnām ahetuko>tpādābhyupagamād avidyādīnāṃ saṃskārādihetutvam apoḍham bhavati | |
 SA_T06_sthmavtyg:3048	phalasamāropaḥ sātmakānāṃ saṃskārādīnām avidyādipratyayapravṛttikalpanād iti |
 SA_T06_sthmavtyg:3049	1° saty ātmani saṃskārādīnām avidyā<dipratyayapravṛttitvaṃ na tv asatīti saṃskārādiphaleṣv ātmasamārope phala>samāropa ity eke |
@@ -2935,7 +2935,7 @@ SA_T06_sthmavtyg:3087	tatrāniṣṭe pāratantryam iti |
 SA_T06_sthmavtyg:3088	aniṣṭā durgatayaḥ |
 SA_T06_sthmavtyg:3089	tatra gamanaṃduścaritāyattatvaṃ pārataṃtryaṃ ceti pradarśayann āha |
 SA_T06_sthmavtyg:3090	duścaritena prāṇātipātādinā kāyavāṅmanaḥkarmasaṃgṛhītena 
-SA_T06_sthmavtyg:3091	saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ pretāś tiryañcaś ca | teṣām ekāntaduḥkhatvān na kasya cit tatra gamanecchā bhavati | karmaṇ<āṃ tu balava>ttvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva ga[gantā]ro bhavanti |
+SA_T06_sthmavtyg:3091	saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ pretāś tiryañcaś ca | teṣām ekāntaduḥkhatvān na kasya cit tatra gamanecchā bhavati | karmaṇ<āṃ tu balava>ttvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva gantāro bhavanti |
 SA_T06_sthmavtyg:3092	iṣṭe pāratantryaṃ sucaritena sugatigamanād iti | iṣṭaṃ sugatigamanam |
 SA_T06_sthmavtyg:3093	sugatir devā manuṣyāś ca |
 SA_T06_sthmavtyg:3094	sucaritaṃ saprayogapṛṣṭhebhyaḥ prāṇātipātādibhyo viratiḥ | dānamānasatkārādikriyā śāstṛguruguṇānvitādiṣu | maitrī karuṇādayaś ca guṇaviśeṣāḥ |
@@ -3017,7 +3017,7 @@ SA_T06_sthmavtyg:3169	sthāne jīvitendriyasyeti |
 SA_T06_sthmavtyg:3170	jīvitendriyaṃ punaḥ pūrvakarmavāsanāviddhaṃ vipākasaṃtāne 'sati vi<cchittipratyaye pūrvapūrvakṣaṇasarūpeṣu uttarottarakṣaṇeṣu pratisaṃdhisāmarthyam |>
 SA_T06_sthmavtyg:3171	<sthāne jīvitend>riyasyādhipatyam ity atraiva 
 SA_T06_sthmavtyg:3172	kāraṇam āha | tadādhipatyenāmaraṇād iti | amaraṇaṃ pūrvakarmākṣiptanikāyasabhāgānuvṛttiḥ | saty api sattvasthitikāraṇatve nāhārādīnām indriyatvam | tatsadbhāve 'p<y āyuṣaḥ kṣaye 'vasthānāsadbhāvāt | rūpārūpyadhātvor asaty api kavaḍīkārāhāre jīvitend>riyād evāvasthānasadbhāvāt | na ca tatra sparśādīnām avasthāna ādhipatyaṃ yujyate | nirodhāsaṃjñisamāpattyavasthāyām āsaṃjñike ca sparśādyabhāve 'pi sattvānāṃ sthitisaṃbhāvād iti |
-SA_T06_sthmavtyg:3173	kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ <puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvaca>reṣv api ca deveṣu strīndriye puruṣendriye ca sati kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvā gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau <strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sa>ttve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |
+SA_T06_sthmavtyg:3173	kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ <puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvaca>reṣv api ca deveṣu strīndriye puruṣendriye ca sati kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau <strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sa>ttve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |
 SA_T06_sthmavtyg:3174	upabhoge vedanendriyāṇām ādhipatyam ity adhikṛtam | katham ity ata āha | kuśalākuśalakarmaphalopabhogād iti <vedanendriyāṇi pañca | sukhaṃ duḥkhaṃ saumanasyaṃ daurmanasyam upekṣā ca | tair hi kuśalākuśala>karmaphalam upabhujyate anubhavātmakatvāt | na nāmarūpasya tadādhipatyaṃ vedanāsaṃbhārabhāvāt | tatsambhārabhāvaś ca vedanā pradhānatvād vipākasyeti |
 SA_T06_sthmavtyg:3175	 laukikaviśuddhiḥ <prahāṇaṃ laukikakleśānām |>
 SA_T06_sthmavtyg:3176	<tatra śraddhādīnām iti |>
@@ -3382,7 +3382,7 @@ SA_T06_sthmavtyg:3534	<saṃprajanyaṃ layauddhatyasya |>
 SA_T06_sthmavtyg:3535	<cetan>ā'nabhisaṃskārasya | abhisaṃskārasyopekṣeti saṃskāropekṣātra veditavyā |
 SA_T06_sthmavtyg:3536	smṛtyādīnāṃ punar lakṣaṇavivakṣayedam āha te punaḥ smṛtyādayo veditavyā yathākramam |
 SA_T06_sthmavtyg:3537	
-SA_T06_sthmavtyg:3538	ālambane 'saṃmoṣa i i<ti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīy>āvavādavastvabhilapanam ity arthaḥ |
+SA_T06_sthmavtyg:3538	ālambane 'saṃmoṣa i<ti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīy>āvavādavastvabhilapanam ity arthaḥ |
 SA_T06_sthmavtyg:3539	saṃprajanyaṃ smṛtyasaṃpramoṣe sati layauddhatyāvabodha iti | upasthitasmṛtir hi saṃprajanyavān bhavaty
 SA_T06_sthmavtyg:3540	evety ata āha smṛtyasaṃpramoṣe satīti | anubuddhya layauddhatyaṃ śama<thavipaśyanayor yuganaddhavāhitvād aprayatnena pravarte>ta
 SA_T06_sthmavtyg:3541	ity arthaḥ |
@@ -3696,7 +3696,7 @@ SA_T06_sthmavtyg:3851	uttarottaraphalaṃ gotrāc cittotpāda ityevamādi |
 SA_T06_sthmavtyg:3852	phalāvasthā prāpte prathamaphale |
 SA_T06_sthmavtyg:3853	phalārthaṃ hi prayujyate |
 SA_T06_sthmavtyg:3854	ataḥ prayo<gānantaraṃ phalāvasthā |>
-SA_T06_sthmavtyg:3855	<sakaraṇīyāva>(sakaraṇīyāva)stheti | śaikṣas
+SA_T06_sthmavtyg:3855	<sakaraṇīyāva>stheti | śaikṣas
 SA_T06_sthmavtyg:3856	tasya phalānām aparisamāptatvāt
 SA_T06_sthmavtyg:3857	phalāntaraprāptiṃ prati karaṇīyasadbhāvāt |
 SA_T06_sthmavtyg:3858	akaraṇīyāvasthā'śaikṣasyeti |
@@ -3788,7 +3788,7 @@ SA_T06_sthmavtyg:3945	āśrayasya kleśopapattimandatām upādāya kuśalamūlas
 SA_T06_sthmavtyg:3946	idam ucyate balam |
 SA_T06_sthmavtyg:3947	ru<cir yā pūrvābhyāsāt kuśalarucir ity atīteṣu janmasu kuśaladharmābhyastā>d vartamāne janmani kuśaladharmābhiprāyo nadīsrotonyāyena sā ruciḥ |
 SA_T06_sthmavtyg:3948	vṛddhir yā pratyutpannakuśalamūladharmābhyāsād apūrvaviśiṣṭakuśaladharmotpattiḥ |
-SA_T06_sthmavtyg:3949	kuśala<mūla>pu-śalamūlapu<ṣṭir ity abhiprāyaḥ |>
+SA_T06_sthmavtyg:3949	kuśalamūlapu<ṣṭir ity abhiprāyaḥ |>
 SA_T06_sthmavtyg:3950	<ayaṃ balavṛddhiviśeṣaḥ |>
 SA_T06_sthmavtyg:3951	<balaṃ hi mandakuśalasya> vipākāpekṣyaṃ dārḍhyam |
 SA_T06_sthmavtyg:3952	vṛddhiḥ punaḥ kuśalasyottarottaraviśeṣaḥ |
@@ -3915,7 +3915,7 @@ SA_T06_sthmavtyg:4071	 āgamānusāriṇyāṃ Madhyāntavibhāgaṭīkāyām ā
 # 5. Yānānuttaryapariccheda
 SA_T06_sthmavtyg:4072	lakṣaṇāvaraṇādiṣaṭpadārthoddeśānantaraṃ yān ānuttaryam uddiṣṭam atas tannirdeśāt <paraṃ yānānuttaryanirdeśaḥ prakṛtaḥ | ata āha |> | yānānuttaryam idānīṃ vaktavyaṃ
 SA_T06_sthmavtyg:4073	tad ucyata iti | idānīm iti lakṣaṇādiṣaṭkanirdeśanānantaram ity arthaḥ | tadanantaram uddiṣṭatvād ity abhiprāyaḥ |
-SA_T06_sthmavtyg:4074	atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ <śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāra>ṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ tad ucyata iti | nāsmā[d uttaram astīty]<d uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvaka>pratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity a<ta āha>
+SA_T06_sthmavtyg:4074	atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ <śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāra>ṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ tad ucyata iti | nāsmā<d uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvaka>pratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity a<ta āha>
 SA_T06_sthmavtyg:4075	<ānuttaryaṃ prapattau hi>
 SA_T06_sthmavtyg:4076	<iti vistaraḥ | trividham ānuttaryaṃ mahāyāne iti> | kiṃ punas tan mahāyānam | etad eva tritayaṃ pratipattir ālambanaṃ samudāgamaś ca | tatra pratipatter ānuttaryaṃ daśapāramitāniṣpāda katvam | pāramitāniṣpādakatve <bodhisattvānāṃ pratipattir anuttarety ucyate | ālambanaṃ punaḥ>
 SA_T06_sthmavtyg:4077	<pā>ramitādayo dharmā dharmadhātuś ca | anena hy ālambanena bodhisattvānām aśeṣaparārthakaraṇasamarthā bhavantīty ataḥ parārthakaraṇasāmarthyahetutvam ālambanānuttaryam |
@@ -4038,7 +4038,7 @@ SA_T06_sthmavtyg:4193	<upāyakauśalyapāramitayā> mahābodhipariṇāmanād d�
 SA_T06_sthmavtyg:4194	tasya kṛtopacitānāṃ dānādīnāṃ mahābodhipariṇāmanayā<kṣayakaraṇaṃ karma |>
 SA_T06_sthmavtyg:4195	<mahābodhipariṇāmitāni> kuśalamūlāni mahābodhivad akṣayāṇi bhavantīti |
 SA_T06_sthmavtyg:4196	praṇidhānapāramitayā'nukūlopapattiparigrahāt sarvajanmasu buddhotpādārāgaṇato dānādiṣu sadā pravartate |
-SA_T06_sthmavtyg:4197	praṇidhānam anekavidhaṃ prārthanātmakatvā(t)t <| atra tu kuśalānukūlopapattiprārthanaṃ praṇidhāna>m abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |
+SA_T06_sthmavtyg:4197	praṇidhānam anekavidhaṃ prārthanātmakatvāt <| atra tu kuśalānukūlopapattiprārthanaṃ praṇidhāna>m abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |
 SA_T06_sthmavtyg:4198	balapāramitayā pratisaṃkhyānabhāvanābalābhyān niyataṃ dānādiṣu pravartate |
 SA_T06_sthmavtyg:4199	vipakṣānabhibhavād i<ti pratisaṃkhyānaṃ prajñā | bhāvanā tu kuśaladharmābhyāsaḥ | taddvayaṃ> vipakṣeṇānabhibhūtaṃ balapāramitety ucyate |
 SA_T06_sthmavtyg:4200	tasyāḥ kṣaṇanaiyamyena dānādiṣu pravṛttiḥ karma niyataśabdasya satataparyāyatvāt |
@@ -4154,7 +4154,7 @@ SA_T06_sthmavtyg:4310	samādhyālambanād akāmakasyālambanāntare manovijñān
 SA_T06_sthmavtyg:4311	tadālambanāntarasaṃcārād bahirdhāvikṣepa ity eke |
 SA_T06_sthmavtyg:4312	samāhitasya samādhyālambanaṃ hitvā mano<vijñānasya viṣayāntarasaṃcāro bahirdhāvikṣepa> ity apare |
 SA_T06_sthmavtyg:4313	samādher āsvādanā layauddhatyaṃ cādhyātmavikṣepa iti 
-SA_T06_sthmavtyg:4314	yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati kliṣṭasamādhipratyupasthānāt<pasthānāt |>
+SA_T06_sthmavtyg:4314	yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati kliṣṭasamādhipratyu<pasthānāt |>
 SA_T06_sthmavtyg:4315	<layauddhatyābhyām api śamathavipaśyanāsa>mavāhinaḥ samādher vikṣepo bhavati |
 SA_T06_sthmavtyg:4316	samādhimalatvāc cāsvādanālayauddhatyānām āsvādanādayo 'dhyātmavikṣepa ity ucyante |
 SA_T06_sthmavtyg:4317	saṃbhāvanābhisandhir nimittavikṣepaḥ | dhyāyy ayaṃ mahātmety evaṃ saṃbhāvanātmanīty anena nimittena samādhau prayuktasyāśayavilayatvāl labdhād alabdhād vā kuśalapakṣād vikṣepo nimittavikṣepa ity ucyate | atraiva kāraṇam āha tan nimittaṃ kṛtvā prayogād iti |
@@ -4295,7 +4295,7 @@ SA_T06_sthmavtyg:4452	paramārthe svalakṣaṇe |
 SA_T06_sthmavtyg:4453	ayam aviparyāsaḥ |
 SA_T06_sthmavtyg:4454	paramārthasya svalakṣaṇasyānabhilāpyatvān na saṃvṛtteḥ |
 SA_T06_sthmavtyg:4455	kiṃ kāraṇam |
-SA_T06_sthmavtyg:4456	saṃvṛttyā yato nedaṃ nāmamātram iti gṛ gṛ<hyate |>
+SA_T06_sthmavtyg:4456	saṃvṛttyā yato nedaṃ nāmamātram iti gṛ<hyate |>
 SA_T06_sthmavtyg:4457	<abhilāpadvāreṇa dharmasvabhāve saṃkalpapravṛtteḥ> |
 SA_T06_sthmavtyg:4458	ayam api saṃvṛttyaiva na paramārthato nāmamātram iti vikalpanāt |
 SA_T06_sthmavtyg:4459	anena cāviparyāsena bodhisattvaḥ saṃvṛttiparamārthakuśalo bhavati |
@@ -4428,7 +4428,7 @@ SA_T06_sthmavtyg:4585	tadbhāvo 'vikalpanatā | evam avikalpanatā dvābhyāṃ 
 SA_T06_sthmavtyg:4586	tad anena jñeyajñānavyavasthānaṃ yathākramaṃ vedi<tavyam | yad uta> tribhiḥ svabhāvair avikalpanatayā ceti |
 SA_T06_sthmavtyg:4587	tatra tribhiḥ svabhāvair jñeyavyavasthānaṃ grāhyatvāt | avikalpanatayā 
 SA_T06_sthmavtyg:4588	jñānavyavasthānaṃ grāhakatvāt |
-SA_T06_sthmavtyg:4589	codyaparihārata upayuktebhyaḥ śiṣṭāni va[jrapadāni] |
+SA_T06_sthmavtyg:4589	codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni |
 SA_T06_sthmavtyg:4590	<jrapadāni | atra kiṃcid vajrapadaṃ codya>sya parihāra eva |
 SA_T06_sthmavtyg:4591	tad yathā māyopamatā |
 SA_T06_sthmavtyg:4592	ākāśopamatā |
@@ -4709,7 +4709,7 @@ SA_T06_sthmavtyg:4869	bālā hi parikalpitarūpān rūpādīn vastutaḥ kalpayi
 SA_T06_sthmavtyg:4870	tataś ca duḥkhabhīrutayā tebhyo <rūpādibhyas tannimittebhyaś ca> bhayāt trasantīti |
 SA_T06_sthmavtyg:4871	etasya vikalpadvayāntasya parivarjanārthaṃ citrakaradṛṣṭāntaḥ |
 SA_T06_sthmavtyg:4872	tad yathā Kāśyapa citrakaraḥ svayam eva bhīṣaṇaṃ yakṣarūpaṃ kṛtvā tasmād eva bhītas trasto 'dhomukho nipatya saṃmohaṃ nigaccheta |
-SA_T06_sthmavtyg:4873	evam eva Kāśyapa sarvabālapṛthagjanāḥ <svayaṃkṛtai rūpaśabdagandharasasparśais te>bhyaḥ saṃsāre bhrām[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti |
+SA_T06_sthmavtyg:4873	evam eva Kāśyapa sarvabālapṛthagjanāḥ <svayaṃkṛtai rūpaśabdagandharasasparśais te>bhyaḥ saṃsāre bhrāmyante na ca tān dharmān yathābhūtaṃ prajānantīti |
 SA_T06_sthmavtyg:4874	yathā ca citrakaraḥ svayaṃkṛte bhīṣaṇake yakṣarūpe mithyāvikalpena bhūtayakṣabhāvam adhyāropya tasmād bhītaḥ saṃmoham āpadyate |
 SA_T06_sthmavtyg:4875	evaṃ sarva eva bālā mithyāvikalpaprasṛtāḥ svayaṃ kṛtair iti svayaṃ vikalpitaiḥ saṃsāre bhrāmyante kṣaṇāvasthā nikāyasabhāgānavasthitatvāt |
 SA_T06_sthmavtyg:4876	pūrvako dṛṣṭāntaḥ śrāvakān adhikṛtyāyan tu bodhisattvān iti śrāvako hi śūnyatāyāṃ akṛtaparicayatvāc chūnyatāyās trasyati |

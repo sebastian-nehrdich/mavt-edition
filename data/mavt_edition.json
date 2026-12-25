@@ -589,15 +589,15 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:84",
-  "text": "⟦dṛṣṭabhūminiḥśaṅkāśvadhā(vanavan nānyatheti)⟧[^43]ha⟨navan nānyatheti | ity⟩",
-  "plain": "dṛṣṭabhūminiḥśaṅkāśvadhā(vanavan nānyatheti)hanavan nānyatheti | ity",
+  "text": "⟦dṛṣṭabhūminiḥśaṅkāśvadhā⟧[^43]⟨vanavan nānyatheti | ity⟩",
+  "plain": "dṛṣṭabhūminiḥśaṅkāśvadhāvanavan nānyatheti | ity",
   "ms": true,
   "yamaguchi": "dṛṣṭā bhūmiḥ niḥśaṃkam aśvavāhanam iva nānyatheti |"
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:85",
-  "text": "⟨ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīraṃ⟩[^44] samāp⟦(śāstraśarīra)samāptyarthaḥ |⟧",
-  "plain": "ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīraṃ samāp(śāstraśarīra)samāptyarthaḥ |",
+  "text": "⟨ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīra⟩[^44]⟦samāptyarthaḥ |⟧",
+  "plain": "ete saptārthā asmiñ chāstra upadiśyanta itīti śāstraśarīrasamāptyarthaḥ |",
   "ms": true,
   "yamaguchi": "ete saptārthā asmiñ śāstra uddiṣṭā iti śāstraśarīraṃ samāptam ity arthaḥ |"
  },
@@ -1128,8 +1128,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:161",
-  "text": "⟦kecid vi[...]⟧[^67]⟨d vipratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha⟩",
-  "plain": "kecid vi[...]d vipratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha",
+  "text": "⟦kecid vi⟧[^67]⟨pratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha⟩",
+  "plain": "kecid vipratipannā manyante sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha",
   "ms": true,
   "yamaguchi": "ke cid virundhanti sarvadharmāḥ sarvathā niḥsvabhāvāḥ śaśaviṣāṇavad ity ataḥ sarvāpavādapratiṣedhārtham āha"
  },
@@ -2003,8 +2003,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:286",
-  "text": "⦃evaṃ hy⦄[^104] ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti ⟦prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā (= °abhiprāyatā āviṣkṛtā) bhavati⟧[^105] |",
-  "plain": "evaṃ hy ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā (= °abhiprāyatā āviṣkṛtā) bhavati |",
+  "text": "⦃evaṃ hy⦄[^104] ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti ⟦prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā bhavati⟧[^105] |",
+  "plain": "evaṃ hy ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā bhavati |",
   "ms": true,
   "yamaguchi": "evaṃ ca hy ekāntapratikṣepeṇa sarvam idaṃ na śūnyaṃ nāśūnyam iti Prajñāpāramitāpāṭhābhiprāyatā niṣkṛtā bhavati |"
  },
@@ -2031,8 +2031,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:290",
-  "text": "apavādasamāropapratiṣedhopasaṃhārārthaṃ ⟦vāsyārambhaḥ (vā 'syārambhaḥ)⟧[^110] |",
-  "plain": "apavādasamāropapratiṣedhopasaṃhārārthaṃ vāsyārambhaḥ (vā 'syārambhaḥ) |",
+  "text": "apavādasamāropapratiṣedhopasaṃhārārthaṃ ⟦vāsyārambhaḥ⟧[^110] |",
+  "plain": "apavādasamāropapratiṣedhopasaṃhārārthaṃ vāsyārambhaḥ |",
   "ms": true,
   "yamaguchi": "apavādasamāropapratiṣedhopasaṃhārārthaṃ vāsyārambhaḥ |"
  },
@@ -2297,8 +2297,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:328",
-  "text": "⟨indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñā⟩[^123]⟦[na jñā]yate⟧",
-  "plain": "indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñā[na jñā]yate",
+  "text": "⟨indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñā⟩[^123]⟦yate⟧",
+  "plain": "indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñāyate",
   "ms": true,
   "yamaguchi": "tasyām abhūtaparikalpamātratāyām indriyaviṣayavijñānaṃ yathā vyavasthitaṃ na jñāyata iti |"
  },
@@ -5188,8 +5188,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:744",
-  "text": " [ahetupratyayatvāt |] upabhogo vedaneti |",
-  "plain": " [ahetupratyayatvāt |] upabhogo vedaneti |",
+  "text": " ahetupratyayatvāt | upabhogo vedaneti |",
+  "plain": " ahetupratyayatvāt | upabhogo vedaneti |",
   "ms": true,
   "yamaguchi": " [ahetupratyayatvāt |] upabhogo vedaneti |"
  },
@@ -6973,8 +6973,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:999",
-  "text": "[^319]yatāyāḥ sa⟦[sarvaśū]nyatāprabhedavyāpakatvāt⟧[^320] |",
-  "plain": "yatāyāḥ sa[sarvaśū]nyatāprabhedavyāpakatvāt |",
+  "text": "[^319]⟦yatāprabhedavyāpakatvāt⟧[^320] |",
+  "plain": "yatāprabhedavyāpakatvāt |",
   "ms": true,
   "yamaguchi": "sarvatra śūnyatāprabhedavyāpakatvāt |"
  },
@@ -8170,8 +8170,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1171",
-  "text": "⟦mārgo nirvāṇa(ṃ ca)⟧[^379] hi saṃskṛtam ",
-  "plain": "mārgo nirvāṇa(ṃ ca) hi saṃskṛtam ",
+  "text": "⟦mārgo nirvāṇaṃ ca⟧[^379] hi saṃskṛtam ",
+  "plain": "mārgo nirvāṇaṃ ca hi saṃskṛtam ",
   "ms": true,
   "yamaguchi": "śubhadvayaṃ hi saṃskṛtam "
  },
@@ -8212,8 +8212,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1177",
-  "text": "⟦saṃsārātyajanārthaṃ ca sattva(rthaṃ)⟧[^382] |",
-  "plain": "saṃsārātyajanārthaṃ ca sattva(rthaṃ) |",
+  "text": "⟦saṃsārātyajanārthaṃ ca sattvārthaṃ⟧[^382] |",
+  "plain": "saṃsārātyajanārthaṃ ca sattvārthaṃ |",
   "ms": true,
   "yamaguchi": "saṃsārātyajanārthañ ca |"
  },
@@ -8254,8 +8254,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1183",
-  "text": "⟨| mayā kuśalamūlāny akṣayāṇi kartavyānīty a⟩[^385]⟦(ity a)to nirupadhiśeṣe nirvāṇe 'pi⟧",
-  "plain": "| mayā kuśalamūlāny akṣayāṇi kartavyānīty a(ity a)to nirupadhiśeṣe nirvāṇe 'pi",
+  "text": "⟨| mayā kuśalamūlāny akṣayāṇi kartavyānīty a⟩[^385]⟦to nirupadhiśeṣe nirvāṇe 'pi⟧",
+  "plain": "| mayā kuśalamūlāny akṣayāṇi kartavyānīty ato nirupadhiśeṣe nirvāṇe 'pi",
   "ms": true,
   "yamaguchi": "iti mayā kuśalamūlā na kṣīyante nirupadhiśeṣe nirvāṇe 'pīti |"
  },
@@ -8401,8 +8401,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1204",
-  "text": "⟦tasmāc chūnya[...]⟧[^391]nocyate |",
-  "plain": "tasmāc chūnya[...]nocyate |",
+  "text": "tasmād vibhāva[^391]nocyate |",
+  "plain": "tasmād vibhāvanocyate |",
   "ms": true,
   "yamaguchi": "tasmād vibhāvanocyate |"
  },
@@ -9367,8 +9367,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1496",
-  "text": "⟨antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam uccheda⟩[^430]⟦[ucchedadṛ]ṣṭir nāstīti darśanam |⟧",
-  "plain": "antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam uccheda[ucchedadṛ]ṣṭir nāstīti darśanam |",
+  "text": "⟨antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam uccheda⟩[^430]⟦dṛṣṭir nāstīti darśanam |⟧",
+  "plain": "antagrāhadṛṣṭis tasminn evātmābhikalpite vastuni śāśvatadṛṣṭir astīti darśanam ucchedadṛṣṭir nāstīti darśanam |",
   "ms": true,
   "yamaguchi": "antagrāhadṛṣṭir hi tasminn evātmābhikalpitabhāve śāśvatadarśanam ucchedadarśanaṃ vā |"
  },
@@ -10963,8 +10963,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1725",
-  "text": "⟦bodhiḥ (?)⟧[^542]rmalatathatā |",
-  "plain": "bodhiḥ (?)rmalatathatā |",
+  "text": "⟦bodhiḥ⟧[^542] |",
+  "plain": "bodhiḥ |",
   "ms": true,
   "yamaguchi": "āśrayo nirmalatathatā |"
  },
@@ -12104,8 +12104,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:1888",
-  "text": "⟨paripūryā ca cchandavīryacittamīmāṃsānām anyatama⟩[^601] vaikalyād⟦vaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād⟧",
-  "plain": "paripūryā ca cchandavīryacittamīmāṃsānām anyatama vaikalyādvaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād",
+  "text": "⟨paripūryā ca cchandavīryacittamīmāṃsānām anyatama⟩[^601] ⟦vaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād⟧",
+  "plain": "paripūryā ca cchandavīryacittamīmāṃsānām anyatama vaikalyād bhāvanayā ca prahāṇasaṃskāravaikalyād",
   "ms": true,
   "yamaguchi": "aparipūrṇena cchandavīryacittamīmāṃsānām anyatama vaikalyādvikalabhāvanayā ca prahāṇasaṃskāravaikalyād "
  },
@@ -13448,8 +13448,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2081",
-  "text": "⟨ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena pra⟩[^665]tivedhaḥ pra⟦[pra]tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam⟧[^666] | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |",
-  "plain": "ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena prativedhaḥ pra[pra]tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |",
+  "text": "⟨ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena pra⟩[^665]⟦tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam⟧[^666] | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |",
+  "plain": "ato 'tra bodhisattvaḥ svārtha iva parārthe pravartate | anena prativedhaḥ pratipakṣaḥ phalaṃ codbhāvitam | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |",
   "ms": true,
   "yamaguchi": "tato 'tra bodhisattvo yathā svārthe parārthe pravartate | etad dhi prativedhaḥ pratipakṣaḥ pratipakṣaphalaṃ codbhāvitam | etac ca tritayam itarāsv api bhūmiṣu vijñeyam |"
  },
@@ -13483,8 +13483,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2086",
-  "text": "⟦tata uttarataraṃ pariśodhitatvād yāvad daśabal[atvāya]⟧[^672]pariśodhitatvād yāvad daśabala⟨tvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |⟩",
-  "plain": "tata uttarataraṃ pariśodhitatvād yāvad daśabal[atvāya]pariśodhitatvād yāvad daśabalatvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |",
+  "text": "⟦tata uttarataraṃ pariśodhitatvād yāvad daśabala⟧[^672]⟨tvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |⟩",
+  "plain": "tata uttarataraṃ pariśodhitatvād yāvad daśabalatvāya saṃvartante | tasmāt tarhy asmābhiḥ samāne 'bhinirhāra iti vistaraḥ |",
   "ms": true,
   "yamaguchi": "tata uttarataraṃ pariśodhitāḥ sarvākārapariśodhitatvād yāvad daśabalabalatvāya saṃvartante tasmāt tarhy asmābhiḥ samābhinirhāra iti vistaraḥ |"
  },
@@ -13833,8 +13833,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2136",
-  "text": "⟦sarvabodhipākṣikadha[rmottarottara...]⟧[^696]adharm⟨ottarottaravibhāvanaviśu⟩[^697]ddhyāśayasamatayā ca |",
-  "plain": "sarvabodhipākṣikadha[rmottarottara...]adharmottarottaravibhāvanaviśuddhyāśayasamatayā ca |",
+  "text": "⟦sarvabodhipākṣikadharm⟧[^696]⟨ottarottaravibhāvanaviśu⟩[^697]ddhyāśayasamatayā ca |",
+  "plain": "sarvabodhipākṣikadharmottarottaravibhāvanaviśuddhyāśayasamatayā ca |",
   "ms": true,
   "yamaguchi": "sarvabodhipakṣyadharmottarottaravibhāvanaviśuddhyāśayasamatayā ca |"
  },
@@ -15135,8 +15135,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2322",
-  "text": "yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ ⟦svapna iva pravartate | [3-4 illegible akṣaras] sa svarūpābhāvāt⟧[^738] ⟦kalpitasvabhāvaḥ | ta⟧",
-  "plain": "yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ svapna iva pravartate | [3-4 illegible akṣaras] sa svarūpābhāvāt kalpitasvabhāvaḥ | ta",
+  "text": "yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ ⟦svapna iva pravartate | sa svarūpābhāvāt⟧[^738] ⟦kalpitasvabhāvaḥ | ta⟧",
+  "plain": "yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ svapna iva pravartate | sa svarūpābhāvāt kalpitasvabhāvaḥ | ta",
   "ms": true,
   "yamaguchi": "yatra hi bālānāṃ grāhyagrāhakavācyavācakābhiniveśaḥ svapna iva pravartate sa svarūpābhāvāt kalpitasvabhāvaḥ |"
  },
@@ -16150,8 +16150,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2467",
-  "text": "1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati ⟦tat tenānātmety ayam anayor viśeṣa⟧[^786]yor viśeṣa ⟨ity eke |⟩",
-  "plain": "1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati tat tenānātmety ayam anayor viśeṣayor viśeṣa ity eke |",
+  "text": "1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati ⟦tat tenānātmety ayam anayor viśeṣa⟧[^786] ⟨ity eke |⟩",
+  "plain": "1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati tat tenānātmety ayam anayor viśeṣa ity eke |",
   "ms": true,
   "yamaguchi": "1° yad yatra nāsti tat tena śūnyam | yat tu yasyātmā svabhāvo na bhavati tat tenānātmety ayam anayor viśeṣa ity eke |"
  },
@@ -16528,8 +16528,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2521",
-  "text": "⟨tasyāpi grā⟩[^800]hyagrāha⟦(grā)hyagrāhakarūpābhyām atyantarahitatvād⟧[^801] dvayabhrāntyātmanā'nutpattiḥ |",
-  "plain": "tasyāpi grāhyagrāha(grā)hyagrāhakarūpābhyām atyantarahitatvād dvayabhrāntyātmanā'nutpattiḥ |",
+  "text": "⟨tasyāpi grā⟩[^800]⟦hyagrāhakarūpābhyām atyantarahitatvād⟧[^801] dvayabhrāntyātmanā'nutpattiḥ |",
+  "plain": "tasyāpi grāhyagrāhakarūpābhyām atyantarahitatvād dvayabhrāntyātmanā'nutpattiḥ |",
   "ms": true,
   "yamaguchi": "tasyāpi grāhyagrāhakasvarūpābhyām atyantarahitatvād dvayabhrāntyātmanā'nutpattiḥ |"
  },
@@ -16605,8 +16605,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2532",
-  "text": "anye tu tathatāprativedhena ⟦kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)⟧[^804]atety ucyate |",
-  "plain": "anye tu tathatāprativedhena kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)atety ucyate |",
+  "text": "anye tu tathatāprativedhena ⟦kleśaparikalpitamaladvayaśāntir iti malaśāntis tath⟧[^804]atety ucyate |",
+  "plain": "anye tu tathatāprativedhena kleśaparikalpitamaladvayaśāntir iti malaśāntis tathatety ucyate |",
   "ms": true,
   "yamaguchi": "anye tu tathatāprativedhena kleśaparikalpitamaladvayaśāntis tathatety ucyate |"
  },
@@ -16738,8 +16738,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2551",
-  "text": "pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi ⟦bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)⟧[^810]yapari⟨vṛttitaś ca |⟩",
-  "plain": "pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)yaparivṛttitaś ca |",
+  "text": "pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi ⟦bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari⟧[^810]⟨vṛttitaś ca |⟩",
+  "plain": "pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca |",
   "ms": true,
   "yamaguchi": "pariniṣpannasya parijñāne prāptisākṣātkaraṇe ceti pariniṣpanno hi bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayaparāvṛttitāyāś ca |"
  },
@@ -16843,8 +16843,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2566",
-  "text": "⟦audārika(sūkṣmatattvaṃ punar iti)⟧[^814]sūkṣmatattvam",
-  "plain": "audārika(sūkṣmatattvaṃ punar iti)sūkṣmatattvam",
+  "text": "⟦audārikasūkṣmatattvaṃ punar iti⟧[^814]",
+  "plain": "audārikasūkṣmatattvaṃ punar iti",
   "ms": true,
   "yamaguchi": "5) Audārikasūkṣmatattvam"
  },
@@ -17480,8 +17480,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:2657",
-  "text": "pramāṇatrayaṃ niśrityeti ⟦pramāṇatrayāvirodhena<ity arthaḥ> |⟧",
-  "plain": "pramāṇatrayaṃ niśrityeti pramāṇatrayāvirodhena<ity arthaḥ> |",
+  "text": "pramāṇatrayaṃ niśrityeti ⟦pramāṇatrayāvirodhenety arthaḥ |⟧",
+  "plain": "pramāṇatrayaṃ niśrityeti pramāṇatrayāvirodhenety arthaḥ |",
   "ms": true,
   "yamaguchi": "pramāṇatrayaṃ niśrityeti pramāṇatrayāvirodhenety arthaḥ |"
  },
@@ -20196,8 +20196,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3046",
-  "text": "⟦viṣamasyaiva hetor hetutvakalpa(nād hetusamāropaḥ)⟧[^998]⟨nād hetusamāropaḥ |⟩",
-  "plain": "viṣamasyaiva hetor hetutvakalpa(nād hetusamāropaḥ)nād hetusamāropaḥ |",
+  "text": "⟦viṣamasyaiva hetor hetutvakalpa⟧[^998]⟨nād hetusamāropaḥ |⟩",
+  "plain": "viṣamasyaiva hetor hetutvakalpanād hetusamāropaḥ |",
   "ms": true,
   "yamaguchi": "viṣamahetau hetutvakalpanād hetusamāropaḥ |"
  },
@@ -20511,8 +20511,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3091",
-  "text": "saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ ⦃pretāś⦄[^1012] tiryañcaś ca | teṣām ⦃ekāntaduḥkhatvān⦄[^1013] na kasya cit tatra gamanecchā bhavati | karmaṇ⟨āṃ tu balava⟩[^1014]ttvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva ga⟦[gantā]ro bhavanti |⟧",
-  "plain": "saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ pretāś tiryañcaś ca | teṣām ekāntaduḥkhatvān na kasya cit tatra gamanecchā bhavati | karmaṇāṃ tu balavattvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva ga[gantā]ro bhavanti |",
+  "text": "saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ ⦃pretāś⦄[^1012] tiryañcaś ca | teṣām ⦃ekāntaduḥkhatvān⦄[^1013] na kasya cit tatra gamanecchā bhavati | karmaṇ⟨āṃ tu balava⟩[^1014]ttvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva ⟦gantāro bhavanti |⟧",
+  "plain": "saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ pretāś tiryañcaś ca | teṣām ekāntaduḥkhatvān na kasya cit tatra gamanecchā bhavati | karmaṇāṃ tu balavattvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva gantāro bhavanti |",
   "ms": true,
   "yamaguchi": "saprayogapṛṣṭhenānicchato 'pi durgatigamād iti | durgatayo narakāḥ pretās tiryañcaś ca | teṣām ekāntena duḥkhatvān na kasya cit tatra gamanecchā bhavati | karmaṇāṃ balavattvād durgatihetutvāc ca duścaritasyānicchato 'pi tatra karmavaśād eva gamanam bhavati |"
  },
@@ -21085,8 +21085,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3173",
-  "text": "kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ ⟨puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvaca⟩[^1046]reṣv api ca deveṣu strīndriye puruṣendriye ca sati ⟦kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvā⟧[^1047] gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau ⟨strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sa⟩[^1048]ttve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |",
-  "plain": "kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvacareṣv api ca deveṣu strīndriye puruṣendriye ca sati kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvā gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sattve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |",
+  "text": "kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ ⟨puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvaca⟩[^1046]reṣv api ca deveṣu strīndriye puruṣendriye ca sati ⟦kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvā⟧[^1047]dau ⟨strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sa⟩[^1048]ttve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |",
+  "plain": "kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ puruṣendriyaṃ ca tatra kulavyavasthānam | tadvaśena kulasyānupacchedaḥ | kāmāvacareṣv api ca deveṣu strīndriye puruṣendriye ca sati kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau strīpuruṣendriyarahiteṣu paṇḍakādiṣu putraprasavasāmarthyābhāvāt | āhārādīnāṃ punaḥ sattve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |",
   "ms": true,
   "yamaguchi": "kulasaṃdhāne strīpuruṣendriyayor ādhipatyam iti | putrotpattau kulāvyuparatatā vartata iti putrotpattiḥ kulasaṃdhānam | etad eva darśayann āha | prasavādhipatyād iti | kāyendriyapradeśa eva kaś cid ādhipatyaviśeṣāt strīpuruṣendriyākhyāṃ pratilabhate | yatra strīndriyaṃ puruṣendriyaṃ ca stas tatra kulavyavasthānam asti | tadvaśena kulo na vyuparamate | kāmāvacareṣv api ca deveṣu strīndriye puruṣendriye ca sati kulavyavasthānaṃ nāsatīti | na hi gandharvādīnāṃ tatrādhipatyam | saty api gandharvādau paṇḍakādiṣu strīpuṣendriyāsatsu putraprasavasamarthābhāvāt | āhārādīnāṃ punaḥ sattve 'saṃkhyātatvāt saty apy ādhipatye nendriyatvam |"
  },
@@ -23626,8 +23626,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3538",
-  "text": "⟦ālambane 'saṃmoṣa i⟧[^1192] i⟨ti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīy⟩[^1193]āvavādavastvabhilapanam ity arthaḥ |",
-  "plain": "ālambane 'saṃmoṣa i iti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīyāvavādavastvabhilapanam ity arthaḥ |",
+  "text": "⟦ālambane 'saṃmoṣa i⟧[^1192]⟨ti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīy⟩[^1193]āvavādavastvabhilapanam ity arthaḥ |",
+  "plain": "ālambane 'saṃmoṣa iti vistaraḥ | smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīyāvavādavastvabhilapanam ity arthaḥ |",
   "ms": true,
   "yamaguchi": "smṛtir ālambane 'saṃpramoṣa iti vistaraḥ / smṛtir ālambane 'saṃpramoṣa iti cittasthāpanīyāvavādavastvabhilapanam ity arthaḥ |"
  },
@@ -25824,8 +25824,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3855",
-  "text": "⟨sakaraṇīyāva⟩[^1304]⟦(sakaraṇīyāva)stheti | śaikṣas⟧",
-  "plain": "sakaraṇīyāva(sakaraṇīyāva)stheti | śaikṣas",
+  "text": "⟨sakaraṇīyāva⟩[^1304]⟦stheti | śaikṣas⟧",
+  "plain": "sakaraṇīyāvastheti | śaikṣas",
   "ms": true,
   "yamaguchi": "sakaraṇīyāvasthā hi śaikṣasya |"
  },
@@ -26468,8 +26468,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:3949",
-  "text": "⟦kuśala<mūla>pu-⟧[^1342]śalamūlapu⟨ṣṭir ity abhiprāyaḥ |⟩",
-  "plain": "kuśala<mūla>pu-śalamūlapuṣṭir ity abhiprāyaḥ |",
+  "text": "⟦kuśalamūlapu⟧[^1342]⟨ṣṭir ity abhiprāyaḥ |⟩",
+  "plain": "kuśalamūlapuṣṭir ity abhiprāyaḥ |",
   "ms": true,
   "yamaguchi": "kuśalamūlapuṣṭir ity abhiprāyaḥ |"
  },
@@ -27343,8 +27343,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4074",
-  "text": "atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ ⟨śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāra⟩[^1385]ṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ ⟦tad ucyata iti | nāsmā[d uttaram astīty]⟧[^1386]⟨d uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvaka⟩[^1387]pratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity a⟨ta āha⟩",
-  "plain": "atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāraṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ tad ucyata iti | nāsmā[d uttaram astīty]d uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvakapratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity ata āha",
+  "text": "atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ ⟨śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāra⟩[^1385]ṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ ⟦tad ucyata iti | nāsmā⟧[^1386]⟨d uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvaka⟩[^1387]pratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity a⟨ta āha⟩",
+  "plain": "atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ śrāvakādīnāṃ bodhisattvānāṃ ca sādhāraṇā nirdiṣṭāḥ | asādhāraṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ tad ucyata iti | nāsmād uttaram astīty anuttaraśabdo viśiṣṭaparyāyaḥ | kiṃ punas tat | mahāyānam | yathā śrāvakapratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity ata āha",
   "ms": true,
   "yamaguchi": "atha vā pratipakṣabhāvanāvasthāphalaprāptayaḥ śrāvakādīnāṃ bodhisattvaiḥ sādhāraṇaṃ nirdiṣṭāḥ | asādhāraṇaprasaṅgena yānānuttaryan tu bodhisattvānāṃ śrāvakādibhir asādhāraṇam iha ca prādhānyenocyata iti pradarśayann āha | yānānuttaryam idānīṃ vaktavyaṃ tad ucyata iti | nīsmād uttaram astity ānuttaryaśabdo viśiṣṭatvaparyāyaḥ | kiṃ punar etat | mahāyānam | tathā hi śrāvakapratyekabuddhayānābhyāṃ mahāyānaṃ viśiṣṭaṃ naiva mahāyānād anyad viśiṣṭataram asti | tatra hetuphalayos taratamabhedāt | anuttarasya bhāva ānuttaryaṃ kiṃ punas tad ity ata āha"
  },
@@ -28204,8 +28204,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4197",
-  "text": "⟦praṇidhānam anekavidhaṃ prārthanātmakatvā(t)⟧[^1444]t ⟨| atra tu kuśalānukūlopapattiprārthanaṃ praṇidhāna⟩[^1445]m abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |",
-  "plain": "praṇidhānam anekavidhaṃ prārthanātmakatvā(t)t | atra tu kuśalānukūlopapattiprārthanaṃ praṇidhānam abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |",
+  "text": "⟦praṇidhānam anekavidhaṃ prārthanātmakatvā⟧[^1444]t ⟨| atra tu kuśalānukūlopapattiprārthanaṃ praṇidhāna⟩[^1445]m abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |",
+  "plain": "praṇidhānam anekavidhaṃ prārthanātmakatvāt | atra tu kuśalānukūlopapattiprārthanaṃ praṇidhānam abhipretaṃ tasya janmani janmani buddhotpādāragaṇato dānādiṣu sadā pravartanaṃ karma |",
   "ms": true,
   "yamaguchi": "praṇidhānam anekavidhaṃ prārthanātmakatvāt kuśalānukūlopapattiprārthanam atra praṇidhānam abhipretaṃ tasya janmani janmanibuddhotpādāragaṇatoo dānādiṣu sadā pravartanaṃ karma |"
  },
@@ -29016,8 +29016,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4314",
-  "text": "yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati ⟦kliṣṭasamādhipratyupasthānāt⟧[^1486]⟨pasthānāt |⟩",
-  "plain": "yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati kliṣṭasamādhipratyupasthānātpasthānāt |",
+  "text": "yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati ⟦kliṣṭasamādhipratyu⟧[^1486]⟨pasthānāt |⟩",
+  "plain": "yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati kliṣṭasamādhipratyupasthānāt |",
   "ms": true,
   "yamaguchi": "yadi samāhitas tam eva samādhiṃ tṛṣṇādinā kleśenāsvādayati tataḥ śuddhakāt samādher vikṣepo bhavati kliṣṭasamādhipratyupasthānāt |"
  },
@@ -30003,8 +30003,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4456",
-  "text": "⟦saṃvṛttyā yato nedaṃ nāmamātram iti gṛ⟧[^1538] gṛ⟨hyate |⟩",
-  "plain": "saṃvṛttyā yato nedaṃ nāmamātram iti gṛ gṛhyate |",
+  "text": "⟦saṃvṛttyā yato nedaṃ nāmamātram iti gṛ⟧[^1538]⟨hyate |⟩",
+  "plain": "saṃvṛttyā yato nedaṃ nāmamātram iti gṛhyate |",
   "ms": true,
   "yamaguchi": "saṃvṛttyā yato nedaṃ nāmamātram iti gṛhṇāti |"
  },
@@ -30934,8 +30934,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4589",
-  "text": "⟦codyaparihārata upayuktebhyaḥ śiṣṭāni va[jrapadāni]⟧[^1594] |",
-  "plain": "codyaparihārata upayuktebhyaḥ śiṣṭāni va[jrapadāni] |",
+  "text": "⟦codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni⟧[^1594] |",
+  "plain": "codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni |",
   "ms": true,
   "yamaguchi": "codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni |"
  },
@@ -32901,8 +32901,8 @@
  },
  {
   "segmentnr": "SA_T06_sthmavtyg:4873",
-  "text": "evam eva Kāśyapa sarvabālapṛthagjanāḥ ⟨svayaṃkṛtai rūpaśabdagandharasasparśais te⟩[^1727]bhyaḥ saṃsāre bhrām⟦[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti⟧[^1728] |",
-  "plain": "evam eva Kāśyapa sarvabālapṛthagjanāḥ svayaṃkṛtai rūpaśabdagandharasasparśais tebhyaḥ saṃsāre bhrām[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti |",
+  "text": "evam eva Kāśyapa sarvabālapṛthagjanāḥ ⟨svayaṃkṛtai rūpaśabdagandharasasparśais te⟩[^1727]bhyaḥ saṃsāre ⟦bhrāmyante na ca tān dharmān yathābhūtaṃ prajānantīti⟧[^1728] |",
+  "plain": "evam eva Kāśyapa sarvabālapṛthagjanāḥ svayaṃkṛtai rūpaśabdagandharasasparśais tebhyaḥ saṃsāre bhrāmyante na ca tān dharmān yathābhūtaṃ prajānantīti |",
   "ms": true,
   "yamaguchi": "evam eva Kāśyapa sarvabālapṛthagjanāḥ svayam eva rūpaśabdagandharasasparśān kṛtvā tebhyaḥ saṃsāre bhrāmyanti na ca tān dharmān yathābhūtaṃ prajānantīti |"
  },

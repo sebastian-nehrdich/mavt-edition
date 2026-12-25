@@ -1872,7 +1872,7 @@
   "seg": "SA_T06_sthmavtyg:84",
   "src": "f_e005_1.json",
   "yamaguchi_text": "dṛṣṭā bhūmiḥ niḥśaṃkam aśvavā",
-  "note": "dṛṣṭabhūminiḥśaṅkāśvadhā(vanavan nānyatheti)] manuscript (misreading, probable); Yamaguchi: dṛṣṭā bhūmiḥ niḥśaṃkam aśvavā (MS e006_1_l6). MS: Looked at the image: 'dṛṣṭabhūminiḥśaṅkāśvadhā' at the broken end (r14 OCR 'dṛṣṭabhūminiḥsaṅkāścadhā', ft '…niḥsaṅkāścadh').. Tib. dkyus kyis bstan pa'i rta thags thogs med par rgyug pa bzhin te / gzhan du ma yin no (192a-3..4). Note: It is one compound, 'like the fearless running of horses that have seen the course', as in Kamalaśīla's 'saṃdiṣṭadhāvanabhūmyaśvadhāvanavat' (SA_T04_bsa047:1844). Yamaguchi's 'dṛṣṭā bhūmiḥ niḥśaṃkam aśvavāhanam iva' misreads the leaf. Stanley 1988 n. 35 proposes dṛṣṭabhūminiḥśaṅkāśvavāhanam iva for Yamaguchi's dṛṣṭā bhūmiḥ niḥśaṃkam aśvavāhanam iva (Ms.; not in the text: Stanley marks it as tentative). Stanley's note: Read: dṛṣṭabhūminiḥśaṅkāśvavāhanam iva in place of dṛṣṭā bhūmiḥ niḥśaṅkam aśvavāhanam iva; Tib. dkyu sa kyis bstan pa'i rta thags thogs med par rgyug pa bźin te (D192a.1) - dkyu sa kyis is problematical and should possibly read; dkyus kyis sa; cf. St's fn.85 p.29. Ms.(2b.6): dṛṣṭabhūminiḥśaṅkāśvavāha- ; disregard Y's fn.1 p.6.",
+  "note": "dṛṣṭabhūminiḥśaṅkāśvadhāvanavan nānyatheti] manuscript (misreading, probable); Yamaguchi: dṛṣṭā bhūmiḥ niḥśaṃkam aśvavā (MS e006_1_l6). MS: Looked at the image: 'dṛṣṭabhūminiḥśaṅkāśvadhā' at the broken end (r14 OCR 'dṛṣṭabhūminiḥsaṅkāścadhā', ft '…niḥsaṅkāścadh').. Tib. dkyus kyis bstan pa'i rta thags thogs med par rgyug pa bzhin te / gzhan du ma yin no (192a-3..4). Note: It is one compound, 'like the fearless running of horses that have seen the course', as in Kamalaśīla's 'saṃdiṣṭadhāvanabhūmyaśvadhāvanavat' (SA_T04_bsa047:1844). Yamaguchi's 'dṛṣṭā bhūmiḥ niḥśaṃkam aśvavāhanam iva' misreads the leaf. Stanley 1988 n. 35 proposes dṛṣṭabhūminiḥśaṅkāśvavāhanam iva for Yamaguchi's dṛṣṭā bhūmiḥ niḥśaṃkam aśvavāhanam iva (Ms.; not in the text: Stanley marks it as tentative). Stanley's note: Read: dṛṣṭabhūminiḥśaṅkāśvavāhanam iva in place of dṛṣṭā bhūmiḥ niḥśaṅkam aśvavāhanam iva; Tib. dkyu sa kyis bstan pa'i rta thags thogs med par rgyug pa bźin te (D192a.1) - dkyu sa kyis is problematical and should possibly read; dkyus kyis sa; cf. St's fn.85 p.29. Ms.(2b.6): dṛṣṭabhūminiḥśaṅkāśvavāha- ; disregard Y's fn.1 p.6.",
   "k": [
    5144,
    5170
@@ -1893,7 +1893,7 @@
      "why": "Stanley marks it as tentative"
     }
    ],
-   "lem": "dṛṣṭabhūminiḥśaṅkāśvadhā(vanavan nānyatheti)",
+   "lem": "dṛṣṭabhūminiḥśaṅkāśvadhāvanavan nānyatheti",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -1982,7 +1982,7 @@
   "seg": "SA_T06_sthmavtyg:85",
   "src": "f_e005_1.json",
   "yamaguchi_text": "tam ity arthaḥ | eta iti",
-  "note": "(śāstraśarīra)samāptyarthaḥ | eta iti] manuscript (misreading, probable); Yamaguchi: tam ity arthaḥ | eta iti (MS e006_1_l7). MS: Looked at the image: the line begins 'samāptyarthaḥ | eta iti | ye lakṣaṇādaya uddiṣṭāḥ' (both OCRs 'samāptyarthaḥ').. Tib. bstan bcos kyi lus rdzogs so zhes bya ba ni tha tshig go (192a-5). Note: 'samāptyarthaḥ' is on the leaf, and Yamaguchi's 'samāp|tam ity arthaḥ' does not match it. With the lacuna (F0014) the text reads '...upadiśyanta itīti śāstraśarīrasamāptyarthaḥ'.",
+  "note": "śāstraśarīrasamāptyarthaḥ | eta iti] manuscript (misreading, probable); Yamaguchi: tam ity arthaḥ | eta iti (MS e006_1_l7). MS: Looked at the image: the line begins 'samāptyarthaḥ | eta iti | ye lakṣaṇādaya uddiṣṭāḥ' (both OCRs 'samāptyarthaḥ').. Tib. bstan bcos kyi lus rdzogs so zhes bya ba ni tha tshig go (192a-5). Note: 'samāptyarthaḥ' is on the leaf, and Yamaguchi's 'samāp|tam ity arthaḥ' does not match it. With the lacuna (F0014) the text reads '...upadiśyanta itīti śāstraśarīrasamāptyarthaḥ'.",
   "k": [
    5239,
    5257
@@ -1991,7 +1991,7 @@
    "kind": "reading",
    "id": "f_e005_1#R8",
    "yg": "tam ity arthaḥ | eta iti",
-   "lem": "(śāstraśarīra)samāptyarthaḥ | eta iti",
+   "lem": "śāstraśarīrasamāptyarthaḥ | eta iti",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -2901,7 +2901,7 @@
   "seg": "SA_T06_sthmavtyg:160",
   "src": "f_e006_2.json",
   "yamaguchi_text": "nirdeśaḥ prāg ārabhyate | keci",
-  "note": "nirdeśaḥ prāg ārabhyate | kecid vi[...]] manuscript (misreading, probable); Yamaguchi: nirdeśaḥ prāg ārabhyate | keci (MS e007_1_l5). MS: looked at the image: the line ends '…prāg ārabhyate | kecid vi-' (or dvi), then a broken edge; both OCR read 'kecidvi-'. Tib. la la dag (BO_T06_D4032:193b-27). Note: The leaf has an akṣara 'dvi' after 'keci', so Yamaguchi's 'kecin manyante' cannot stand; see F0029. kecin manyante] Stanley 1988 n. 53 (Tib.), in the text; Yamaguchi prints ke cid virundhanti. Stanley's note: Read: kecin manyante in place of ke cid virundhanti; Tib. la la dag... sñam du sems pa (D193b.6).",
+  "note": "nirdeśaḥ prāg ārabhyate | kecid vi] manuscript (misreading, probable); Yamaguchi: nirdeśaḥ prāg ārabhyate | keci (MS e007_1_l5). MS: looked at the image: the line ends '…prāg ārabhyate | kecid vi-' (or dvi), then a broken edge; both OCR read 'kecidvi-'. Tib. la la dag (BO_T06_D4032:193b-27). Note: The leaf has an akṣara 'dvi' after 'keci', so Yamaguchi's 'kecin manyante' cannot stand; see F0029. kecin manyante] Stanley 1988 n. 53 (Tib.), in the text; Yamaguchi prints ke cid virundhanti. Stanley's note: Read: kecin manyante in place of ke cid virundhanti; Tib. la la dag... sñam du sems pa (D193b.6).",
   "k": [
    8955,
    8980
@@ -2921,7 +2921,7 @@
      "spage": 50
     }
    ],
-   "lem": "nirdeśaḥ prāg ārabhyate | kecid vi[...]",
+   "lem": "nirdeśaḥ prāg ārabhyate | kecid vi",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -4425,7 +4425,7 @@
   "seg": "SA_T06_sthmavtyg:286",
   "src": "f_e008_2.json",
   "yamaguchi_text": "Prajñāpāramitāpāṭhābhiprāyatā niṣkṛtā bhavati",
-  "note": "prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā (= °abhiprāyatā āviṣkṛtā) bhavati] manuscript (misreading, probable); Yamaguchi: Prajñāpāramitāpāṭhābhiprāyatā niṣkṛtā bhavati (MS e008_2_l4). MS: image (window x1700): '...pāṭhābhiprāyatāviṣkṛtā bhavati', the letter is va, not na (both OCR 'viṣkṛtā'). Tib. BO_T06_D4032:196a-19 shes rab kyi pha rol tu phyin pa'i nang nas bshad pa'i dgongs pa bstan pa yin no. Note: Tibetan bstan pa means 'made manifest' = āviṣkṛtā. 'niṣkṛtā' ('paid off, removed') makes no sense here. Stanley 1988 n. 79 proposes abhiprāyatāviṣkṛtā for Yamaguchi's abhiprāyatā niṣkṛtā (Ms.; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Read: abhiprayatāviṣkṛtā as per Ms.(5a.4) in place of abhiprayatā niṣkṛtā.",
+  "note": "prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā bhavati] manuscript (misreading, probable); Yamaguchi: Prajñāpāramitāpāṭhābhiprāyatā niṣkṛtā bhavati (MS e008_2_l4). MS: image (window x1700): '...pāṭhābhiprāyatāviṣkṛtā bhavati', the letter is va, not na (both OCR 'viṣkṛtā'). Tib. BO_T06_D4032:196a-19 shes rab kyi pha rol tu phyin pa'i nang nas bshad pa'i dgongs pa bstan pa yin no. Note: Tibetan bstan pa means 'made manifest' = āviṣkṛtā. 'niṣkṛtā' ('paid off, removed') makes no sense here. Stanley 1988 n. 79 proposes abhiprāyatāviṣkṛtā for Yamaguchi's abhiprāyatā niṣkṛtā (Ms.; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Read: abhiprayatāviṣkṛtā as per Ms.(5a.4) in place of abhiprayatā niṣkṛtā.",
   "k": [
    14188,
    14231
@@ -4446,7 +4446,7 @@
      "why": "Yamaguchi's wording as quoted was not found in the e-text"
     }
    ],
-   "lem": "prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā (= °abhiprāyatā āviṣkṛtā) bhavati",
+   "lem": "prajñāpāramitāpāṭhābhiprāyatāviṣkṛtā bhavati",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -4629,7 +4629,7 @@
   "seg": "SA_T06_sthmavtyg:290",
   "src": "f_e008_2.json",
   "yamaguchi_text": "vāsyārambhaḥ",
-  "note": "vāsyārambhaḥ (vā 'syārambhaḥ)] manuscript (misreading, certain); Yamaguchi: vasyārambhaḥ (MS e008_2_l5). MS: both OCR 'vā'syārambhaḥ'; image shows vā. Tib. BO_T06_D4032:196a-24 yang na ... de brtsams so. Note: Tibetan yang na = vā, de brtsams = asyārambhaḥ, so the text is 'or [the verse] was composed ...', not 'vasyārambhaḥ'.",
+  "note": "vāsyārambhaḥ] manuscript (misreading, certain); Yamaguchi: vasyārambhaḥ (MS e008_2_l5). MS: both OCR 'vā'syārambhaḥ'; image shows vā. Tib. BO_T06_D4032:196a-24 yang na ... de brtsams so. Note: Tibetan yang na = vā, de brtsams = asyārambhaḥ, so the text is 'or [the verse] was composed ...', not 'vasyārambhaḥ'.",
   "k": [
    14378,
    14390
@@ -4638,7 +4638,7 @@
    "kind": "reading",
    "id": "f_e008_2#R3",
    "yg": "vāsyārambhaḥ",
-   "lem": "vāsyārambhaḥ (vā 'syārambhaḥ)",
+   "lem": "vāsyārambhaḥ",
    "conf": "certain",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -5237,7 +5237,7 @@
   "seg": "SA_T06_sthmavtyg:328",
   "src": "f_e008_2.json",
   "yamaguchi_text": "yata iti | abhūtaparikalpapratibhāsabhedena",
-  "note": "[na jñā]yate 'bhūtaparikalpapratibhāsabhedena] manuscript (addition, possible); Yamaguchi: yata iti | abhūtaparikalpapratibhāsabhedena (MS e009_1_l3). MS: image (start of l3): three akṣaras before 'bhūta': ya, te (or to), avagraha; no room for 'iti'. Tib. BO_T06_D4032:197a-14 ... mi shes pas yang dag pa ma yin pa kun rtog pa'i snang ba tha dad pa. Note: Yamaguchi brackets [iti], and the leaf has no room for it. The image is too faint to decide between yate and yato.",
+  "note": "na jñāyate 'bhūtaparikalpapratibhāsabhedena] manuscript (addition, possible); Yamaguchi: yata iti | abhūtaparikalpapratibhāsabhedena (MS e009_1_l3). MS: image (start of l3): three akṣaras before 'bhūta': ya, te (or to), avagraha; no room for 'iti'. Tib. BO_T06_D4032:197a-14 ... mi shes pas yang dag pa ma yin pa kun rtog pa'i snang ba tha dad pa. Note: Yamaguchi brackets [iti], and the leaf has no room for it. The image is too faint to decide between yate and yato.",
   "k": [
    16012,
    16051
@@ -5246,7 +5246,7 @@
    "kind": "reading",
    "id": "f_e008_2#R8",
    "yg": "yata iti | abhūtaparikalpapratibhāsabhedena",
-   "lem": "[na jñā]yate 'bhūtaparikalpapratibhāsabhedena",
+   "lem": "na jñāyate 'bhūtaparikalpapratibhāsabhedena",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "addition",
@@ -13955,7 +13955,7 @@
   "seg": "SA_T06_sthmavtyg:999",
   "src": "f_e017_2.json",
   "yamaguchi_text": "rvaprabhedavyāpakatvāt",
-  "note": "[sarvaśū]nyatāprabhedavyāpakatvāt] manuscript (misreading, possible); Yamaguchi: rvaprabhedavyāpakatvāt (MS e017_2_l3). MS: image: '…nyatāprabhedavyāpakatvāt' (first akṣara damaged but a ligature with ya; then tā; both OCR 'tyatāprabheda'). Tib. stong pa nyid kyis rab tu dbye ba thams cad la khyab pa'i phyir ro (211b-30). Note: The leaf has 'tā' before 'prabheda', which does not fit Yamaguchi's 'sa]rvaprabheda'. The compound with śūnyatā- covers both the Tibetan stong pa nyid and thams cad.",
+  "note": "sarvaśūnyatāprabhedavyāpakatvāt] manuscript (misreading, possible); Yamaguchi: rvaprabhedavyāpakatvāt (MS e017_2_l3). MS: image: '…nyatāprabhedavyāpakatvāt' (first akṣara damaged but a ligature with ya; then tā; both OCR 'tyatāprabheda'). Tib. stong pa nyid kyis rab tu dbye ba thams cad la khyab pa'i phyir ro (211b-30). Note: The leaf has 'tā' before 'prabheda', which does not fit Yamaguchi's 'sa]rvaprabheda'. The compound with śūnyatā- covers both the Tibetan stong pa nyid and thams cad.",
   "k": [
    48181,
    48203
@@ -13964,7 +13964,7 @@
    "kind": "reading",
    "id": "f_e017_2#R1",
    "yg": "rvaprabhedavyāpakatvāt",
-   "lem": "[sarvaśū]nyatāprabhedavyāpakatvāt",
+   "lem": "sarvaśūnyatāprabhedavyāpakatvāt",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -16591,7 +16591,7 @@
   "seg": "SA_T06_sthmavtyg:1170",
   "src": "f_e019_2.json",
   "yamaguchi_text": "prabhāvayatīty arthaḥ | śubhadvayaṃ",
-  "note": "prabhāvayatīty arthaḥ | mārgo nirvāṇa(ṃ ca)] manuscript (misreading, probable); Yamaguchi: prabhāvayatity arthaḥ | śubhadvayaṃ (MS e020_1_l4). MS: image: prabhāvayatīty arthaḥ | mārgo nirvāṇa (then a dark patch); both OCR agree. Tib. dge ba ni 'dus byas dang 'dus ma byas te lam dang mya ngan las 'das pa'o (216a-7). Note: The leaf has mārgo nirvāṇa where Yamaguchi prints śubhadvayaṃ. He also misprints prabhāvayatity for -tīty. See F0229 for the continuation. Stanley 1988 n. 389 proposes kuśalasya saṃskṛtasyāsaṃskṛtasya ca for Yamaguchi's śubhadvayaṃ hi saṃskṛtam [55]\n1172 | asaṃskṛtaṃ ca (Bhāṣya; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Read: kuśalasya saṃskṛtasyāsaṃskṛtasya ca in place of śubhadvayaṃ hi saṃskṛtam asaṃskṛtaṃ ca; cf. Bhāṣya N25.12.",
+  "note": "prabhāvayatīty arthaḥ | mārgo nirvāṇaṃ ca] manuscript (misreading, probable); Yamaguchi: prabhāvayatity arthaḥ | śubhadvayaṃ (MS e020_1_l4). MS: image: prabhāvayatīty arthaḥ | mārgo nirvāṇa (then a dark patch); both OCR agree. Tib. dge ba ni 'dus byas dang 'dus ma byas te lam dang mya ngan las 'das pa'o (216a-7). Note: The leaf has mārgo nirvāṇa where Yamaguchi prints śubhadvayaṃ. He also misprints prabhāvayatity for -tīty. See F0229 for the continuation. Stanley 1988 n. 389 proposes kuśalasya saṃskṛtasyāsaṃskṛtasya ca for Yamaguchi's śubhadvayaṃ hi saṃskṛtam [55]\n1172 | asaṃskṛtaṃ ca (Bhāṣya; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Read: kuśalasya saṃskṛtasyāsaṃskṛtasya ca in place of śubhadvayaṃ hi saṃskṛtam asaṃskṛtaṃ ca; cf. Bhāṣya N25.12.",
   "k": [
    57659,
    57690
@@ -16612,7 +16612,7 @@
      "why": "Yamaguchi's wording as quoted was not found in the e-text"
     }
    ],
-   "lem": "prabhāvayatīty arthaḥ | mārgo nirvāṇa(ṃ ca)",
+   "lem": "prabhāvayatīty arthaḥ | mārgo nirvāṇaṃ ca",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -16715,7 +16715,7 @@
   "seg": "SA_T06_sthmavtyg:1177",
   "src": "f_e019_2.json",
   "yamaguchi_text": "saṃsārātyajanārthañ ca",
-  "note": "saṃsārātyajanārthaṃ ca sattva(rthaṃ)] manuscript (addition, possible); Yamaguchi: saṃsārātyajanārthañ ca (MS e020_1_l5). MS: image: saṃsārātyajanārthaṃ ca sattva- before the dark patch, no iti; both OCR agree. Tib. 'khor ba mi gtang bya ba'i phyir/ zhes bya ba ni sems can gyi don du (216a-13, 216a-14). Note: sattva- is preserved at the end of line 5, and Yamaguchi's iti (in his supplement) is not on the leaf. See F0230.",
+  "note": "saṃsārātyajanārthaṃ ca sattvārthaṃ] manuscript (addition, possible); Yamaguchi: saṃsārātyajanārthañ ca (MS e020_1_l5). MS: image: saṃsārātyajanārthaṃ ca sattva- before the dark patch, no iti; both OCR agree. Tib. 'khor ba mi gtang bya ba'i phyir/ zhes bya ba ni sems can gyi don du (216a-13, 216a-14). Note: sattva- is preserved at the end of line 5, and Yamaguchi's iti (in his supplement) is not on the leaf. See F0230.",
   "k": [
    57881,
    57902
@@ -16724,7 +16724,7 @@
    "kind": "reading",
    "id": "f_e019_2#R2",
    "yg": "saṃsārātyajanārthañ ca",
-   "lem": "saṃsārātyajanārthaṃ ca sattva(rthaṃ)",
+   "lem": "saṃsārātyajanārthaṃ ca sattvārthaṃ",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "addition",
@@ -16898,7 +16898,7 @@
   "seg": "SA_T06_sthmavtyg:1183",
   "src": "f_e019_2.json",
   "yamaguchi_text": "te nirupadhiśeṣe nirvāṇe 'pīti | nāvakiratīty",
-  "note": "(ity a)to nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty] manuscript (misreading, probable); Yamaguchi: te nirupadhiśeṣe nirvāṇe 'pīti | nāvakiratīty (MS e020_1_l7). MS: image: to nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty (o sign on the first akṣara; no iti after 'pi); both OCR agree. Tib. mi gtong zhes bya ba ni de mi 'dor bar bshad pa'o (216a-24). Note: The leaf reads -to, not -te, and has no iti | after 'pi. So nirupadhiśeṣe nirvāṇe 'pi nāvakirati is the bhāṣya's phrase (vmvkbh_u:234) taken up by etad evācaṣṭe notsṛjatīti, and is not the end of the gloss. See F0231.",
+  "note": "ity ato nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty] manuscript (misreading, probable); Yamaguchi: te nirupadhiśeṣe nirvāṇe 'pīti | nāvakiratīty (MS e020_1_l7). MS: image: to nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty (o sign on the first akṣara; no iti after 'pi); both OCR agree. Tib. mi gtong zhes bya ba ni de mi 'dor bar bshad pa'o (216a-24). Note: The leaf reads -to, not -te, and has no iti | after 'pi. So nirupadhiśeṣe nirvāṇe 'pi nāvakirati is the bhāṣya's phrase (vmvkbh_u:234) taken up by etad evācaṣṭe notsṛjatīti, and is not the end of the gloss. See F0231.",
   "k": [
    58191,
    58229
@@ -16907,7 +16907,7 @@
    "kind": "reading",
    "id": "f_e019_2#R3",
    "yg": "te nirupadhiśeṣe nirvāṇe 'pīti | nāvakiratīty",
-   "lem": "(ity a)to nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty",
+   "lem": "ity ato nirupadhiśeṣe nirvāṇe 'pi nāvakiratīty",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -17160,7 +17160,7 @@
   "seg": "SA_T06_sthmavtyg:1203",
   "src": "f_e020_2.json",
   "yamaguchi_text": "pratipadyate | tasmād vibhāva",
-  "note": "pratipadyate | tasmāc chūnya[...]] manuscript (misreading, possible); Yamaguchi: pratipadyate | tasmād vibhāva (MS e020_2_l4). MS: looked at the image (x 2400-2850): 'pratipadyate tasmāt śūnya' at the right end of the line, then the leaf ends; both OCRs read 'tasmātsūny'. Tib. de'i phyir rnam par bsgom pa zhes bya ste/ de'i stong pa nyid ni chos thams cad stong pa nyid ces bya'o (D4032:216b-25..26). Note: The leaf has śū- after tasmāt, not vi-, so the wording of the lost continuation at the start of line 5 (which has no lacuna id in the dossier) differs from Yamaguchi's 'tasmād vibhāvanocyate | tasya śūnyatā'. Possibly 'tasmāc chūnyatāvibhāvanocyate' or similar. The Tibetan does not decide it. Stanley 1988 n. 401 proposes tasmāc chūnyatāṃ prabhāvayatīty ucyate for Yamaguchi's tasmād vibhāvanocyate (conjecture; not in the text: Stanley marks it as tentative). Stanley's note: Read perhaps: tasmāc cchūnyatāṃ prabhāvayatīty ucyate in place of tasmād vibhāvanocyate. Although the Tib.: de'i phyir rnam par bsgom pa źes bya ste (D216b.5) does not substantiate cchūnyatāṃ prabhāvayatīty, the insertion of sūnyaṃ is suggested by the Ms.(16a.4): tasmāt śūnya- (not sūnyatā- as per Y). This statement seems to refers back to the words: śūnyatāṃ prabhāvayatīty arthaḥ (Y54.24).",
+  "note": "pratipadyate | tasmād vibhāva] Yamaguchi, kept. Not in the text: the leaf reads 'tasmāc chūnya-' before it breaks off, and the lost continuation is not known, so Yamaguchi's wording is kept. Agents' reading of the leaf: pratipadyate | tasmāc chūnya[...]. manuscript (misreading, possible); Yamaguchi: pratipadyate | tasmād vibhāva (MS e020_2_l4). MS: looked at the image (x 2400-2850): 'pratipadyate tasmāt śūnya' at the right end of the line, then the leaf ends; both OCRs read 'tasmātsūny'. Tib. de'i phyir rnam par bsgom pa zhes bya ste/ de'i stong pa nyid ni chos thams cad stong pa nyid ces bya'o (D4032:216b-25..26). Note: The leaf has śū- after tasmāt, not vi-, so the wording of the lost continuation at the start of line 5 (which has no lacuna id in the dossier) differs from Yamaguchi's 'tasmād vibhāvanocyate | tasya śūnyatā'. Possibly 'tasmāc chūnyatāvibhāvanocyate' or similar. The Tibetan does not decide it. Stanley 1988 n. 401 proposes tasmāc chūnyatāṃ prabhāvayatīty ucyate for Yamaguchi's tasmād vibhāvanocyate (conjecture; not in the text: Stanley marks it as tentative). Stanley's note: Read perhaps: tasmāc cchūnyatāṃ prabhāvayatīty ucyate in place of tasmād vibhāvanocyate. Although the Tib.: de'i phyir rnam par bsgom pa źes bya ste (D216b.5) does not substantiate cchūnyatāṃ prabhāvayatīty, the insertion of sūnyaṃ is suggested by the Ms.(16a.4): tasmāt śūnya- (not sūnyatā- as per Y). This statement seems to refers back to the words: śūnyatāṃ prabhāvayatīty arthaḥ (Y54.24).",
   "k": [
    59270,
    59295
@@ -17181,7 +17181,7 @@
      "why": "Stanley marks it as tentative"
     }
    ],
-   "lem": "pratipadyate | tasmāc chūnya[...]",
+   "lem": "pratipadyate | tasmād vibhāva",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -17194,7 +17194,8 @@
     "ref": "D4032:216b-25..26"
    },
    "par": [],
-   "arg": "The leaf has śū- after tasmāt, not vi-, so the wording of the lost continuation at the start of line 5 (which has no lacuna id in the dossier) differs from Yamaguchi's 'tasmād vibhāvanocyate | tasya śūnyatā'. Possibly 'tasmāc chūnyatāvibhāvanocyate' or similar. The Tibetan does not decide it."
+   "arg": "Not in the text: the leaf reads 'tasmāc chūnya-' before it breaks off, and the lost continuation is not known, so Yamaguchi's wording is kept. The leaf has śū- after tasmāt, not vi-, so the wording of the lost continuation at the start of line 5 (which has no lacuna id in the dossier) differs from Yamaguchi's 'tasmād vibhāvanocyate | tasya śūnyatā'. Possibly 'tasmāc chūnyatāvibhāvanocyate' or similar. The Tibetan does not decide it.",
+   "kept_yamaguchi": "Not in the text: the leaf reads 'tasmāc chūnya-' before it breaks off, and the lost continuation is not known, so Yamaguchi's wording is kept."
   }
  },
  {
@@ -19007,7 +19008,7 @@
   "seg": "SA_T06_sthmavtyg:1496",
   "src": "f_e023_2.json",
   "yamaguchi_text": "darśanam ucchedadarśanaṃ vā | yena darśanena",
-  "note": "[ucchedadṛ]ṣṭir nāstīti darśanam | yena darśanena] manuscript (misreading, probable); Yamaguchi: darśanam ucchedadarśanaṃ vā | yena darśanena (MS e023_2_l7). MS: image: dṛṣṭir nāstīti darśanaṃ | yena darśanena (both OCRs agree). Tib. BO_T06_D4032:223a-34..223b-0 rtag par lta ba'am chad par lta ba'o. Note: The leaf does not read Yamaguchi's 'ucchedadarśanaṃ vā'. It defines the uccheda view as the view 'it is not' (nāstīti). See lacuna F0265 for the matching first half.",
+  "note": "ucchedadṛṣṭir nāstīti darśanam | yena darśanena] manuscript (misreading, probable); Yamaguchi: darśanam ucchedadarśanaṃ vā | yena darśanena (MS e023_2_l7). MS: image: dṛṣṭir nāstīti darśanaṃ | yena darśanena (both OCRs agree). Tib. BO_T06_D4032:223a-34..223b-0 rtag par lta ba'am chad par lta ba'o. Note: The leaf does not read Yamaguchi's 'ucchedadarśanaṃ vā'. It defines the uccheda view as the view 'it is not' (nāstīti). See lacuna F0265 for the matching first half.",
   "k": [
    66566,
    66604
@@ -19016,7 +19017,7 @@
    "kind": "reading",
    "id": "f_e023_2#R1",
    "yg": "darśanam ucchedadarśanaṃ vā | yena darśanena",
-   "lem": "[ucchedadṛ]ṣṭir nāstīti darśanam | yena darśanena",
+   "lem": "ucchedadṛṣṭir nāstīti darśanam | yena darśanena",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -24088,7 +24089,7 @@
   "seg": "SA_T06_sthmavtyg:1724",
   "src": "f_e028_2.json",
   "yamaguchi_text": "āśrayaparāvṛttir bodhiḥ | āśrayo ni",
-  "note": "āśrayaparāvṛttir bodhiḥ | nirmalatathatāśrayā bodhiḥ (?)] manuscript (misreading, possible); Yamaguchi: āśrayaparāvṛttir bodhiḥ | āśrayo ni (MS e029_1_l2). MS: image (zoomed end of line): '…ā śra ya pa rā vṛ(tti) … ni rma la ta tha tā (ḥ) śra yā | bo dhi…'. Both OCRs agree: '…āśrayaparā…nirmalatathatāśrayā bodhi'. There is no separate 'āśrayo' before nirmala.. Tib. byang chub ni gnas gyur pa'o / de bzhin nyid dri ma med pa ni gnas pa'o (BO_T06_D4032:229b-27, 229b-28/230a-0). Note: The leaf seems to read 'nirmalatathatāśrayā bodhi-' (bodhi based on stainless suchness) where Yamaguchi has 'āśrayo nirmalatathatā'. The Tibetan's 'the basis is stainless suchness' could render the same compound. The letters are blurred, so this needs checking. It moves the start of lacuna F0329 (see there). Stanley 1988 n. 127 proposes āśrayaparāvṛttir nirmalatathatāśrayā bodhiḥ | for Yamaguchi's āśrayaparāvṛttir bodhiḥ | (Ms.; not in the text: Stanley marks it as tentative). Stanley's note: Read perhaps: āśrayaparāvṛttir nirmalatathatāśrayā bodhiḥ as per Ms.(24b.2), contrary to Y's fn.4 p.84, in place of āśrayaparāvṛttir bodhiḥ / āśrayo nirmalatathatā",
+  "note": "āśrayaparāvṛttir bodhiḥ | nirmalatathatāśrayā bodhiḥ] manuscript (misreading, possible); Yamaguchi: āśrayaparāvṛttir bodhiḥ | āśrayo ni (MS e029_1_l2). MS: image (zoomed end of line): '…ā śra ya pa rā vṛ(tti) … ni rma la ta tha tā (ḥ) śra yā | bo dhi…'. Both OCRs agree: '…āśrayaparā…nirmalatathatāśrayā bodhi'. There is no separate 'āśrayo' before nirmala.. Tib. byang chub ni gnas gyur pa'o / de bzhin nyid dri ma med pa ni gnas pa'o (BO_T06_D4032:229b-27, 229b-28/230a-0). Note: The leaf seems to read 'nirmalatathatāśrayā bodhi-' (bodhi based on stainless suchness) where Yamaguchi has 'āśrayo nirmalatathatā'. The Tibetan's 'the basis is stainless suchness' could render the same compound. The letters are blurred, so this needs checking. It moves the start of lacuna F0329 (see there). Stanley 1988 n. 127 proposes āśrayaparāvṛttir nirmalatathatāśrayā bodhiḥ | for Yamaguchi's āśrayaparāvṛttir bodhiḥ | (Ms.; not in the text: Stanley marks it as tentative). Stanley's note: Read perhaps: āśrayaparāvṛttir nirmalatathatāśrayā bodhiḥ as per Ms.(24b.2), contrary to Y's fn.4 p.84, in place of āśrayaparāvṛttir bodhiḥ / āśrayo nirmalatathatā",
   "k": [
    79842,
    79872
@@ -24109,7 +24110,7 @@
      "why": "Stanley marks it as tentative"
     }
    ],
-   "lem": "āśrayaparāvṛttir bodhiḥ | nirmalatathatāśrayā bodhiḥ (?)",
+   "lem": "āśrayaparāvṛttir bodhiḥ | nirmalatathatāśrayā bodhiḥ",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -29633,7 +29634,7 @@
   "seg": "SA_T06_sthmavtyg:2081",
   "src": "f_e034_2.json",
   "yamaguchi_text": "tipakṣaḥ pratipakṣaphalaṃ codbhāvitam",
-  "note": "[pra]tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam] manuscript (misreading, probable); Yamaguchi: tipakṣaḥ pratipakṣaphalaṃ codbhāvitam (MS e034_2_l3). MS: tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam (looked at the image: ti-ve-dhaḥ pra-ti-pa-kṣaḥ pha-laṃ). Tib. 'di ni rtogs pa dang gnyen po dang gnyen po'i 'bras bu bstan pa yin te (BO_T06_D4032:238a-18). Note: The line begins with the end of prativedhaḥ, so the three items (prativedha, pratipakṣa, phala = 'etac ca tritayam') stand on the leaf. Yamaguchi's 'prativedhaḥ' in the lacuna is then a doublet (see F0408). Tibetan 'gnyen po'i 'bras bu' is an interpretive rendering of phalam.",
+  "note": "prativedhaḥ pratipakṣaḥ phalaṃ codbhāvitam] manuscript (misreading, probable); Yamaguchi: tipakṣaḥ pratipakṣaphalaṃ codbhāvitam (MS e034_2_l3). MS: tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam (looked at the image: ti-ve-dhaḥ pra-ti-pa-kṣaḥ pha-laṃ). Tib. 'di ni rtogs pa dang gnyen po dang gnyen po'i 'bras bu bstan pa yin te (BO_T06_D4032:238a-18). Note: The line begins with the end of prativedhaḥ, so the three items (prativedha, pratipakṣa, phala = 'etac ca tritayam') stand on the leaf. Yamaguchi's 'prativedhaḥ' in the lacuna is then a doublet (see F0408). Tibetan 'gnyen po'i 'bras bu' is an interpretive rendering of phalam.",
   "k": [
    97242,
    97277
@@ -29642,7 +29643,7 @@
    "kind": "reading",
    "id": "f_e034_2#R1",
    "yg": "tipakṣaḥ pratipakṣaphalaṃ codbhāvitam",
-   "lem": "[pra]tivedhaḥ pratipakṣaḥ phalaṃ codbhāvitam",
+   "lem": "prativedhaḥ pratipakṣaḥ phalaṃ codbhāvitam",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -29856,7 +29857,7 @@
   "seg": "SA_T06_sthmavtyg:2086",
   "src": "f_e034_2.json",
   "yamaguchi_text": "tata uttarataraṃ pariśodhitāḥ sarvākāra",
-  "note": "tata uttarataraṃ pariśodhitatvād yāvad daśabal[atvāya]] manuscript (misreading, probable); Yamaguchi: tata uttarataraṃ pariśodhītāḥ sarvākāra (MS e034_2_l5). MS: tata uttarataraṃ pariśodhita(ta)tvād yāvad daśabal… (both OCRs 'pariśodhitaratvādyāvaddaśabal'; image confirms 'yāvad daśabal' before the stain on the right edge). Tib. de bas gong du yongs su dag pas stobs bcu'i bar du 'gyur ro (BO_T06_D4032:238b-3). Note: Yamaguchi filled the line end from the sūtra (SA_K09_bsu014_u:591 'pariśodhitāḥ sarvākārapariśodhitatvād'). The leaf and the Tibetan ('yongs su dag pas', no rnam pa thams cad) have only pariśodhitatvāt. The akṣara read as 'ra' by OCR may be a further 'ta' (pariśodhitataratvāt?), so this is not certain. 'pariśodhītāḥ sarvākāra' should be deleted.",
+  "note": "tata uttarataraṃ pariśodhitatvād yāvad daśabalatvāya] manuscript (misreading, probable); Yamaguchi: tata uttarataraṃ pariśodhītāḥ sarvākāra (MS e034_2_l5). MS: tata uttarataraṃ pariśodhita(ta)tvād yāvad daśabal… (both OCRs 'pariśodhitaratvādyāvaddaśabal'; image confirms 'yāvad daśabal' before the stain on the right edge). Tib. de bas gong du yongs su dag pas stobs bcu'i bar du 'gyur ro (BO_T06_D4032:238b-3). Note: Yamaguchi filled the line end from the sūtra (SA_K09_bsu014_u:591 'pariśodhitāḥ sarvākārapariśodhitatvād'). The leaf and the Tibetan ('yongs su dag pas', no rnam pa thams cad) have only pariśodhitatvāt. The akṣara read as 'ra' by OCR may be a further 'ta' (pariśodhitataratvāt?), so this is not certain. 'pariśodhītāḥ sarvākāra' should be deleted.",
   "k": [
    97787,
    97823
@@ -29865,7 +29866,7 @@
    "kind": "reading",
    "id": "f_e034_2#R4",
    "yg": "tata uttarataraṃ pariśodhitāḥ sarvākāra",
-   "lem": "tata uttarataraṃ pariśodhitatvād yāvad daśabal[atvāya]",
+   "lem": "tata uttarataraṃ pariśodhitatvād yāvad daśabalatvāya",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -30877,7 +30878,7 @@
   "seg": "SA_T06_sthmavtyg:2136",
   "src": "f_e035_2.json",
   "yamaguchi_text": "sarvabodhipakṣy",
-  "note": "sarvabodhipākṣikadha[rmottarottara...]] manuscript (misreading, probable); Yamaguchi: sarvabodhipakṣy (MS e035_2_l3). MS: image: 'sarvabodhipākṣikadha' (pā uncertain), then the dark zone (looked at x 2500-3150, contrast-enhanced). Both OCRs: 'sarvabodhipakṣikadha'. Tib. byang chub kyi phyogs kyi chos thams cad (239b-15). Note: The leaf has the -ika form (bodhipākṣika, a normal variant of bodhipakṣya). Yamaguchi printed the Daśabhūmika's 'bodhipakṣya-'. Follow the leaf. Stanley 1988 n. 284 proposes sarvabodhipākṣikadharma for Yamaguchi's sarvabodhipakṣyadharma (Ms.; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Ms.(31a.3): bodhipākṣika in place of DS: bodhipakṣya.",
+  "note": "sarvabodhipākṣikadharmottarottara] manuscript (misreading, probable); Yamaguchi: sarvabodhipakṣy (MS e035_2_l3). MS: image: 'sarvabodhipākṣikadha' (pā uncertain), then the dark zone (looked at x 2500-3150, contrast-enhanced). Both OCRs: 'sarvabodhipakṣikadha'. Tib. byang chub kyi phyogs kyi chos thams cad (239b-15). Note: The leaf has the -ika form (bodhipākṣika, a normal variant of bodhipakṣya). Yamaguchi printed the Daśabhūmika's 'bodhipakṣya-'. Follow the leaf. Stanley 1988 n. 284 proposes sarvabodhipākṣikadharma for Yamaguchi's sarvabodhipakṣyadharma (Ms.; not in the text: Yamaguchi's wording as quoted was not found in the e-text). Stanley's note: Ms.(31a.3): bodhipākṣika in place of DS: bodhipakṣya.",
   "k": [
    100585,
    100600
@@ -30898,7 +30899,7 @@
      "why": "Yamaguchi's wording as quoted was not found in the e-text"
     }
    ],
-   "lem": "sarvabodhipākṣikadha[rmottarottara...]",
+   "lem": "sarvabodhipākṣikadharmottarottara",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -32745,7 +32746,7 @@
   "seg": "SA_T06_sthmavtyg:2322",
   "src": "f_e037_2.json",
   "yamaguchi_text": "svapna iva pravartate sa svarūpābhāvāt",
-  "note": "svapna iva pravartate | [3-4 illegible akṣaras] sa svarūpābhāvāt] manuscript (omission, possible); Yamaguchi: svapna iva pravartate sa svarūpābhāvāt (MS e037_2_l2). MS: image: after 'pravartate' a daṇḍa and 3-4 akṣaras before 'sa svarūpābhāvāt' (OCR 'asandha'); not legible to me. Tib. rmi lam ltar rab tu 'byung ba de ni rang gi ngo bor med pa'i phyir (D4032:244a-5): nothing between. Note: The leaf has letters that Yamaguchi does not print. They may be a deleted dittography, since the Tibetan has nothing for them. They need checking on a better image.",
+  "note": "svapna iva pravartate | sa svarūpābhāvāt] manuscript (omission, possible); Yamaguchi: svapna iva pravartate sa svarūpābhāvāt (MS e037_2_l2). MS: image: after 'pravartate' a daṇḍa and 3-4 akṣaras before 'sa svarūpābhāvāt' (OCR 'asandha'); not legible to me. Tib. rmi lam ltar rab tu 'byung ba de ni rang gi ngo bor med pa'i phyir (D4032:244a-5): nothing between. Note: The leaf has letters that Yamaguchi does not print. They may be a deleted dittography, since the Tibetan has nothing for them. They need checking on a better image.",
   "k": [
    109897,
    109931
@@ -32754,7 +32755,7 @@
    "kind": "reading",
    "id": "f_e037_2#R2",
    "yg": "svapna iva pravartate sa svarūpābhāvāt",
-   "lem": "svapna iva pravartate | [3-4 illegible akṣaras] sa svarūpābhāvāt",
+   "lem": "svapna iva pravartate | sa svarūpābhāvāt",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "omission",
@@ -35711,7 +35712,7 @@
   "seg": "SA_T06_sthmavtyg:2521",
   "src": "f_e040_2.json",
   "yamaguchi_text": "kasvarūpābhyām atyantarahitatvād",
-  "note": "(grā)hyagrāhakarūpābhyām atyantarahitatvād] manuscript (addition, probable); Yamaguchi: kasvarūpābhyām atyantarahitatvād (MS e040_2_l4). MS: looked at the image: the line opens 'hyagrāhakarūpābhyām atyantarahitatvād' (first glyph hya, then grā ha ka, one akṣara rū, then pā bhyā); both OCRs read '-grāhakarūpābhyām'. Tib. gzung ba dang 'dzin pa gnyis kyi rang bzhin dang gtan bral ba'i phyir (BO_T06_D4032:248a-24). Note: The leaf has no 'sva': Yamaguchi adds it and puts 'grāhyagrāha' wholly into the lacuna, whereas 'hyagrāhaka' is on the leaf. rūpa for 'rang bzhin' as in the preserved 'vasturūpatvāt' (Tib dngos po'i rang bzhin).",
+  "note": "grāhyagrāhakarūpābhyām atyantarahitatvād] manuscript (addition, probable); Yamaguchi: kasvarūpābhyām atyantarahitatvād (MS e040_2_l4). MS: looked at the image: the line opens 'hyagrāhakarūpābhyām atyantarahitatvād' (first glyph hya, then grā ha ka, one akṣara rū, then pā bhyā); both OCRs read '-grāhakarūpābhyām'. Tib. gzung ba dang 'dzin pa gnyis kyi rang bzhin dang gtan bral ba'i phyir (BO_T06_D4032:248a-24). Note: The leaf has no 'sva': Yamaguchi adds it and puts 'grāhyagrāha' wholly into the lacuna, whereas 'hyagrāhaka' is on the leaf. rūpa for 'rang bzhin' as in the preserved 'vasturūpatvāt' (Tib dngos po'i rang bzhin).",
   "k": [
    119039,
    119070
@@ -35720,7 +35721,7 @@
    "kind": "reading",
    "id": "f_e040_2#R0",
    "yg": "kasvarūpābhyām atyantarahitatvād",
-   "lem": "(grā)hyagrāhakarūpābhyām atyantarahitatvād",
+   "lem": "grāhyagrāhakarūpābhyām atyantarahitatvād",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "addition",
@@ -35831,7 +35832,7 @@
   "seg": "SA_T06_sthmavtyg:2532",
   "src": "f_e040_2.json",
   "yamaguchi_text": "kleśaparikalpitamaladvayaśāntis tath",
-  "note": "kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)] manuscript (omission, probable); Yamaguchi: kleśaparikalpitamaladvayaśāntis tath (MS e040_2_l6). MS: looked at the image: the line ends '...kleśaparikalpitamaladvayaśāntir iti malaśānti' (both OCRs agree). Tib. gzhan dag na re de bzhin nyid rab tu rtogs pas nyon mongs pa dang kun brtags pa'i dri ma gnyis zhi ba ni de bzhin nyid ces brjod do (BO_T06_D4032:248b-8). Note: Yamaguchi omits 'iti malaśānti', which is on the leaf: the others gloss the bhāṣya's word malaśānti as 'the pacification of the two impurities, kleśa and parikalpita' and call it tathatā. The Tibetan compresses the gloss; the lacuna F0496 then begins after 'malaśānti'.",
+  "note": "kleśaparikalpitamaladvayaśāntir iti malaśāntis tathatety ucyate] manuscript (omission, probable); Yamaguchi: kleśaparikalpitamaladvayaśāntis tath (MS e040_2_l6). MS: looked at the image: the line ends '...kleśaparikalpitamaladvayaśāntir iti malaśānti' (both OCRs agree). Tib. gzhan dag na re de bzhin nyid rab tu rtogs pas nyon mongs pa dang kun brtags pa'i dri ma gnyis zhi ba ni de bzhin nyid ces brjod do (BO_T06_D4032:248b-8). Note: Yamaguchi omits 'iti malaśānti', which is on the leaf: the others gloss the bhāṣya's word malaśānti as 'the pacification of the two impurities, kleśa and parikalpita' and call it tathatā. The Tibetan compresses the gloss; the lacuna F0496 then begins after 'malaśānti'.",
   "k": [
    119539,
    119574
@@ -35840,7 +35841,7 @@
    "kind": "reading",
    "id": "f_e040_2#R1",
    "yg": "kleśaparikalpitamaladvayaśāntis tath",
-   "lem": "kleśaparikalpitamaladvayaśāntir iti malaśāntis tath(atety ucyate)",
+   "lem": "kleśaparikalpitamaladvayaśāntir iti malaśāntis tathatety ucyate",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "omission",
@@ -36102,7 +36103,7 @@
   "seg": "SA_T06_sthmavtyg:2551",
   "src": "f_e040_2.json",
   "yamaguchi_text": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśra",
-  "note": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)] manuscript+emendation (misreading, probable); Yamaguchi: bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśra (MS e041_1_l3). MS: looked at the image: '...vinirmuktalakṣaṇam ataḥ parijñeyaḥ | āśrayapari' at the line end (both OCRs agree). Tib. dngos po dang dngos po med pa las rnam par grol ba'i mtshan nyid dang gnas gyur pa nyid du yongs su shes par bya zhing (BO_T06_D4032:249a-3). Note: Yamaguchi silently emends the leaf's 'lakṣaṇam ataḥ' to 'lakṣaṇataḥ', which Tib (mtshan nyid dang gnas gyur pa nyid du, two coordinated -taḥ) supports; the apparatus should record the MS reading. He also prints only 'āśra' where the leaf has 'āśrayapari'. lakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca] Stanley 1988 n. 83 (Ms.), in the text; Yamaguchi prints lakṣaṇataḥ parijñeya āśrayaparāvṛttitāyāś ca. Stanley's note: Read: -lakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca in place of -lakṣaṇataḥ parijñeya āśrayaparāvṛttitāyāś ca; Ms.(37b.3): -lakṣaṇamataḥ parijñeyaḥ / āśrayapari-. Tib. (D209a.2): mtshan ñid daṅ gnas gyur pa ñid du yoṅs su śes par bya.",
+  "note": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca] manuscript+emendation (misreading, probable); Yamaguchi: bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśra (MS e041_1_l3). MS: looked at the image: '...vinirmuktalakṣaṇam ataḥ parijñeyaḥ | āśrayapari' at the line end (both OCRs agree). Tib. dngos po dang dngos po med pa las rnam par grol ba'i mtshan nyid dang gnas gyur pa nyid du yongs su shes par bya zhing (BO_T06_D4032:249a-3). Note: Yamaguchi silently emends the leaf's 'lakṣaṇam ataḥ' to 'lakṣaṇataḥ', which Tib (mtshan nyid dang gnas gyur pa nyid du, two coordinated -taḥ) supports; the apparatus should record the MS reading. He also prints only 'āśra' where the leaf has 'āśrayapari'. lakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca] Stanley 1988 n. 83 (Ms.), in the text; Yamaguchi prints lakṣaṇataḥ parijñeya āśrayaparāvṛttitāyāś ca. Stanley's note: Read: -lakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca in place of -lakṣaṇataḥ parijñeya āśrayaparāvṛttitāyāś ca; Ms.(37b.3): -lakṣaṇamataḥ parijñeyaḥ / āśrayapari-. Tib. (D209a.2): mtshan ñid daṅ gnas gyur pa ñid du yoṅs su śes par bya.",
   "k": [
    120394,
    120437
@@ -36122,7 +36123,7 @@
      "spage": 201
     }
    ],
-   "lem": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayapari(vṛttitaś ca)",
+   "lem": "bhāvābhāvavinirmuktalakṣaṇataḥ parijñeya āśrayaparivṛttitaś ca",
    "conf": "probable",
    "basis": "manuscript+emendation",
    "rtype": "misreading",
@@ -36281,7 +36282,7 @@
   "seg": "SA_T06_sthmavtyg:2565",
   "src": "f_e040_2.json",
   "yamaguchi_text": "anukramas tv eṣāṃ yathābhisamayam iti || 5) Audārika",
-  "note": "anukramas tv eṣāṃ yathābhisamayam iti | audārika(sūkṣmatattvaṃ punar iti)] manuscript (addition, probable); Yamaguchi: anukramas tv eṣāṃ yathābhisamayam iti || 5) Audārika (MS e041_1_l6). MS: OCR (both): 'anukramastveṣāṃyathābhisamayamiti | audārik(a)'; no heading on the leaf. Tib. rags pa dang phra ba'i de kho na ni zhes bya ba la (BO_T06_D4032:249a-23). Note: The leaf's 'audārika' begins the pratīka of the bhāṣya, not a heading; Yamaguchi's '5) Audārika...' heading plus the repeated pratīka in his supplement doubles the compound (see F0503).",
+  "note": "anukramas tv eṣāṃ yathābhisamayam iti | audārikasūkṣmatattvaṃ punar iti] manuscript (addition, probable); Yamaguchi: anukramas tv eṣāṃ yathābhisamayam iti || 5) Audārika (MS e041_1_l6). MS: OCR (both): 'anukramastveṣāṃyathābhisamayamiti | audārik(a)'; no heading on the leaf. Tib. rags pa dang phra ba'i de kho na ni zhes bya ba la (BO_T06_D4032:249a-23). Note: The leaf's 'audārika' begins the pratīka of the bhāṣya, not a heading; Yamaguchi's '5) Audārika...' heading plus the repeated pratīka in his supplement doubles the compound (see F0503).",
   "k": [
    121021,
    121062
@@ -36290,7 +36291,7 @@
    "kind": "reading",
    "id": "f_e040_2#R3",
    "yg": "anukramas tv eṣāṃ yathābhisamayam iti || 5) Audārika",
-   "lem": "anukramas tv eṣāṃ yathābhisamayam iti | audārika(sūkṣmatattvaṃ punar iti)",
+   "lem": "anukramas tv eṣāṃ yathābhisamayam iti | audārikasūkṣmatattvaṃ punar iti",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "addition",
@@ -37959,7 +37960,7 @@
   "seg": "SA_T06_sthmavtyg:2657",
   "src": "f_e042_2.json",
   "yamaguchi_text": "pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ",
-  "note": "pramāṇatrayāvirodhena<ity arthaḥ> | pramāṇatrayaṃ punaḥ] emendation (omission, possible); Yamaguchi: pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ (MS e043_1_l4). MS: image: 'pramāṇatrayāvirodhena | pramā' then a space, then 'ṇatrayaṃ punaḥ': no 'ity arthaḥ' (both OCR agree). Tib. tshad ma gsum dang mi 'gal bar zhes bya ba'i tha tshig go (BO_T06_D4032:251b-29). Note: 'ity arthaḥ' is not on the leaf. Yamaguchi bracketed it himself (segment 2657). The Tibetan 'zhes bya ba'i tha tshig go' supports it. If it is kept, it must be marked as an addition. The leaf's text without it is also acceptable.",
+  "note": "pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ] emendation (omission, possible); Yamaguchi: pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ (MS e043_1_l4). MS: image: 'pramāṇatrayāvirodhena | pramā' then a space, then 'ṇatrayaṃ punaḥ': no 'ity arthaḥ' (both OCR agree). Tib. tshad ma gsum dang mi 'gal bar zhes bya ba'i tha tshig go (BO_T06_D4032:251b-29). Note: 'ity arthaḥ' is not on the leaf. Yamaguchi bracketed it himself (segment 2657). The Tibetan 'zhes bya ba'i tha tshig go' supports it. If it is kept, it must be marked as an addition. The leaf's text without it is also acceptable.",
   "k": [
    126519,
    126566
@@ -37968,7 +37969,7 @@
    "kind": "reading",
    "id": "f_e042_2#R2",
    "yg": "pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ",
-   "lem": "pramāṇatrayāvirodhena<ity arthaḥ> | pramāṇatrayaṃ punaḥ",
+   "lem": "pramāṇatrayāvirodhenety arthaḥ | pramāṇatrayaṃ punaḥ",
    "conf": "possible",
    "basis": "emendation",
    "rtype": "omission",
@@ -44503,7 +44504,7 @@
   "seg": "SA_T06_sthmavtyg:3045",
   "src": "f_e051_2.json",
   "yamaguchi_text": "na ca nityasya svarūpavikriyāsti | viṣamahetau hetutvakalpa",
-  "note": "na ca nityasya svarūpavikriyāstīti viṣamasyaiva hetor hetutvakalpa(nād hetusamāropaḥ)] manuscript (misreading, possible); Yamaguchi: na ca nityasya svarūpavikriyāsti | viṣamahetau hetutvakalpa (MS e052_1_l1). MS: image (low resolution): '…svarūpavikriyā'stīti viṣama-sy-eva-hetor hetutvakalpa', i.e. after 'stīti' I read 'viṣamasyaiva hetor hetu-'; both OCR models have 'stīti viṣamaḥ | evam āhato hetu-', which is the same letters misdivided. Tib. rang bzhin rtag pa la ni 'gyur ba med do/ / mi mthun pa'i rgyu nyid la rgyur rtog pa'i phyir rgyu la sgro 'dogs pa'o (BO_T06_D4032:261b-3, 261b-4). Note: The leaf has 'iti' after 'asti' and a genitive construction, not Yamaguchi's locative 'viṣamahetau'. 'viṣamasyaiva hetor hetutvakalpanāt' renders the Tibetan 'mi mthun pa'i rgyu nyid la rgyur rtog pa' (nyid = eva) exactly. Another possible reading of the same letters is 'viṣama evam ahetor hetutva-'; the image does not let me rule it out.",
+  "note": "na ca nityasya svarūpavikriyāstīti viṣamasyaiva hetor hetutvakalpanād hetusamāropaḥ] manuscript (misreading, possible); Yamaguchi: na ca nityasya svarūpavikriyāsti | viṣamahetau hetutvakalpa (MS e052_1_l1). MS: image (low resolution): '…svarūpavikriyā'stīti viṣama-sy-eva-hetor hetutvakalpa', i.e. after 'stīti' I read 'viṣamasyaiva hetor hetu-'; both OCR models have 'stīti viṣamaḥ | evam āhato hetu-', which is the same letters misdivided. Tib. rang bzhin rtag pa la ni 'gyur ba med do/ / mi mthun pa'i rgyu nyid la rgyur rtog pa'i phyir rgyu la sgro 'dogs pa'o (BO_T06_D4032:261b-3, 261b-4). Note: The leaf has 'iti' after 'asti' and a genitive construction, not Yamaguchi's locative 'viṣamahetau'. 'viṣamasyaiva hetor hetutvakalpanāt' renders the Tibetan 'mi mthun pa'i rgyu nyid la rgyur rtog pa' (nyid = eva) exactly. Another possible reading of the same letters is 'viṣama evam ahetor hetutva-'; the image does not let me rule it out.",
   "k": [
    147600,
    147652
@@ -44512,7 +44513,7 @@
    "kind": "reading",
    "id": "f_e051_2#R4",
    "yg": "na ca nityasya svarūpavikriyāsti | viṣamahetau hetutvakalpa",
-   "lem": "na ca nityasya svarūpavikriyāstīti viṣamasyaiva hetor hetutvakalpa(nād hetusamāropaḥ)",
+   "lem": "na ca nityasya svarūpavikriyāstīti viṣamasyaiva hetor hetutvakalpanād hetusamāropaḥ",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -45205,7 +45206,7 @@
   "seg": "SA_T06_sthmavtyg:3091",
   "src": "f_e022_2.json",
   "yamaguchi_text": "manam bhavati | iṣṭe pāratantryaṃ",
-  "note": "[gantā]ro bhavanti | iṣṭe pāratantryaṃ] manuscript (misreading, possible); Yamaguchi: manam bhavati | iṣṭe pāratantryaṃ (MS e022_2_l4). MS: image, start of line 4 (x≈200-330): '-ro bhavanti | iṣṭe'; both OCRs 'rabhavanti'/'rambhavanti'. Tib. las kyi dbang gis der 'gro bar 'gyur ro (262b-6). Note: The leaf has a plural verb; Yamaguchi's 'gamanam bhavati' is his supplement running into a misread preserved word. See F0645.",
+  "note": "gantāro bhavanti | iṣṭe pāratantryaṃ] manuscript (misreading, possible); Yamaguchi: manam bhavati | iṣṭe pāratantryaṃ (MS e022_2_l4). MS: image, start of line 4 (x≈200-330): '-ro bhavanti | iṣṭe'; both OCRs 'rabhavanti'/'rambhavanti'. Tib. las kyi dbang gis der 'gro bar 'gyur ro (262b-6). Note: The leaf has a plural verb; Yamaguchi's 'gamanam bhavati' is his supplement running into a misread preserved word. See F0645.",
   "k": [
    149816,
    149844
@@ -45214,7 +45215,7 @@
    "kind": "reading",
    "id": "f_e022_2#R1",
    "yg": "manam bhavati | iṣṭe pāratantryaṃ",
-   "lem": "[gantā]ro bhavanti | iṣṭe pāratantryaṃ",
+   "lem": "gantāro bhavanti | iṣṭe pāratantryaṃ",
    "conf": "possible",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -57630,7 +57631,7 @@
   "seg": "SA_T06_sthmavtyg:3855",
   "src": "t_e065_1.json",
   "yamaguchi_text": "sthā hi śaikṣasya | tasya phalānām",
-  "note": "(sakaraṇīyāva)stheti | śaikṣas tasya phalānām] manuscript (misreading, probable); Yamaguchi: sthā hi śaikṣasya | tasya phalānām (MS e065_1_l3). MS: stheti śaikṣas tasya phalānām (image, upscaled: the first akṣara has the pṛṣṭhamātrā e, followed by ti; no syllable ya after śaikṣa). Tib. the Tibetan omits the sakaraṇīya passage (BO_T06_D4032:281b-15/16). Note: The leaf gives the pratīka sakaraṇīyāvastheti followed by its gloss śaikṣaḥ, with the reason tasya phalānām aparisamāptatvāt. This is the same pattern as the next pratīka, akaraṇīyāvasthā 'śaikṣasyeti | aśaikṣo hi. Yamaguchi's hi and śaikṣasya are not on the leaf.",
+  "note": "sakaraṇīyāvastheti | śaikṣas tasya phalānām] manuscript (misreading, probable); Yamaguchi: sthā hi śaikṣasya | tasya phalānām (MS e065_1_l3). MS: stheti śaikṣas tasya phalānām (image, upscaled: the first akṣara has the pṛṣṭhamātrā e, followed by ti; no syllable ya after śaikṣa). Tib. the Tibetan omits the sakaraṇīya passage (BO_T06_D4032:281b-15/16). Note: The leaf gives the pratīka sakaraṇīyāvastheti followed by its gloss śaikṣaḥ, with the reason tasya phalānām aparisamāptatvāt. This is the same pattern as the next pratīka, akaraṇīyāvasthā 'śaikṣasyeti | aśaikṣo hi. Yamaguchi's hi and śaikṣasya are not on the leaf.",
   "k": [
    189964,
    189992
@@ -57639,7 +57640,7 @@
    "kind": "reading",
    "id": "t_e065_1#R0",
    "yg": "sthā hi śaikṣasya | tasya phalānām",
-   "lem": "(sakaraṇīyāva)stheti | śaikṣas tasya phalānām",
+   "lem": "sakaraṇīyāvastheti | śaikṣas tasya phalānām",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -59182,7 +59183,7 @@
   "seg": "SA_T06_sthmavtyg:3948",
   "src": "f_e066_2.json",
   "yamaguchi_text": "apūrvaviśiṣṭakuśaladharmotpattiḥ | ku",
-  "note": "apūrvaviśiṣṭakuśaladharmotpattiḥ | kuśala<mūla>pu-] emendation (omission, probable); Yamaguchi: apūrvaviśiṣṭakuśaladharmotpattiḥ | ku (MS e066_2_l3). MS: image (right end of line 3): '…dharmotpattiḥ kuśalapu' (both OCRs read 'kuśalap'); i.e. the MS has kuśalapu[ṣṭir], without mūla. Tib. dge ba'i rtsa ba rgyas pa'o zhes bya bar dgongs pa'o (283b-37). Note: The leaf preserves more than Yamaguchi shows ('kuśalapu' at the line end), but it omits 'mūla', which the Tibetan (rtsa ba), the bhāṣya (kuśalamūlaparipuṣṭiḥ) and the next sentence on the leaf ('anye punaḥ kuśalamūlapuṣṭir') require.",
+  "note": "apūrvaviśiṣṭakuśaladharmotpattiḥ | kuśalamūlapu] emendation (omission, probable); Yamaguchi: apūrvaviśiṣṭakuśaladharmotpattiḥ | ku (MS e066_2_l3). MS: image (right end of line 3): '…dharmotpattiḥ kuśalapu' (both OCRs read 'kuśalap'); i.e. the MS has kuśalapu[ṣṭir], without mūla. Tib. dge ba'i rtsa ba rgyas pa'o zhes bya bar dgongs pa'o (283b-37). Note: The leaf preserves more than Yamaguchi shows ('kuśalapu' at the line end), but it omits 'mūla', which the Tibetan (rtsa ba), the bhāṣya (kuśalamūlaparipuṣṭiḥ) and the next sentence on the leaf ('anye punaḥ kuśalamūlapuṣṭir') require.",
   "k": [
    194569,
    194603
@@ -59191,7 +59192,7 @@
    "kind": "reading",
    "id": "f_e066_2#R0",
    "yg": "apūrvaviśiṣṭakuśaladharmotpattiḥ | ku",
-   "lem": "apūrvaviśiṣṭakuśaladharmotpattiḥ | kuśala<mūla>pu-",
+   "lem": "apūrvaviśiṣṭakuśaladharmotpattiḥ | kuśalamūlapu",
    "conf": "probable",
    "basis": "emendation",
    "rtype": "omission",
@@ -61154,7 +61155,7 @@
   "seg": "SA_T06_sthmavtyg:4074",
   "src": "f_e068_2.json",
   "yamaguchi_text": "tad ucyata iti | nīsmā",
-  "note": "tad ucyata iti | nāsmā[d uttaram astīty]] manuscript+emendation (misreading, probable); Yamaguchi: tad ucyata iti | nīsmā (MS e068_2_l3). MS: image (right end of l3): 'tad ucyata iti | n[ā/o]smā'. Both OCRs read 'no'smā'. There is no ī-mātrā. Tib. 'di las gong na med pas na (287b-7). Note: 'nīsmād' is no word. The standard etymology is 'nāsmād uttaram astīty anuttaram' (SA_K12_Āgama_Mahāmāyātantra_Damron_2014:1083), and the Tibetan 'med' gives the negation nā.",
+  "note": "tad ucyata iti | nāsmād uttaram astīty] manuscript+emendation (misreading, probable); Yamaguchi: tad ucyata iti | nīsmā (MS e068_2_l3). MS: image (right end of l3): 'tad ucyata iti | n[ā/o]smā'. Both OCRs read 'no'smā'. There is no ī-mātrā. Tib. 'di las gong na med pas na (287b-7). Note: 'nīsmād' is no word. The standard etymology is 'nāsmād uttaram astīty anuttaram' (SA_K12_Āgama_Mahāmāyātantra_Damron_2014:1083), and the Tibetan 'med' gives the negation nā.",
   "k": [
    200435,
    200452
@@ -61163,7 +61164,7 @@
    "kind": "reading",
    "id": "f_e068_2#R2",
    "yg": "tad ucyata iti | nīsmā",
-   "lem": "tad ucyata iti | nāsmā[d uttaram astīty]",
+   "lem": "tad ucyata iti | nāsmād uttaram astīty",
    "conf": "probable",
    "basis": "manuscript+emendation",
    "rtype": "misreading",
@@ -63820,7 +63821,7 @@
   "seg": "SA_T06_sthmavtyg:4197",
   "src": "f_e071_2.json",
   "yamaguchi_text": "praṇidhānam anekavidhapraṇidhānātmakatvā",
-  "note": "praṇidhānam anekavidhaṃ prārthanātmakatvā(t)] manuscript (misreading, probable); Yamaguchi: praṇidhānam anekavidhapraṇidhānātmakatvā (MS e072_1_l2). MS: image (line end, x~3200-3600): 'praṇidhānam anekavidhaṃ prārthanātmakatvā', with anusvāra and 'prārthanā'; both OCRs agree. Tib. smon lam ni rnam pa du mar smon pa'i bdag nyid yin mod kyi (BO_T06_D4032:292b-2). Note: Yamaguchi's 'praṇidhānātmakatvāt' defines praṇidhāna by itself. The leaf has 'prārthanātmaka', and the Tibetan smon pa (prārthanā) confirms it: 'praṇidhāna is manifold, since it consists in wishing'. anekavidhapraṇidhānātmakatvāt] Stanley 1988 n. 59 (Tib.), in the text; Yamaguchi prints anekavidhaṃ prārthanātmakatvāt. Stanley's note: Read: anekavidhapraṇidhānātmakatvāt in place of anekavidhaṃ prārthanātmakatvāt; Tib. rnam pa du mar smon pa'i bdag ñid yin mod kyi (D292b.1-2).",
+  "note": "praṇidhānam anekavidhaṃ prārthanātmakatvāt] manuscript (misreading, probable); Yamaguchi: praṇidhānam anekavidhapraṇidhānātmakatvā (MS e072_1_l2). MS: image (line end, x~3200-3600): 'praṇidhānam anekavidhaṃ prārthanātmakatvā', with anusvāra and 'prārthanā'; both OCRs agree. Tib. smon lam ni rnam pa du mar smon pa'i bdag nyid yin mod kyi (BO_T06_D4032:292b-2). Note: Yamaguchi's 'praṇidhānātmakatvāt' defines praṇidhāna by itself. The leaf has 'prārthanātmaka', and the Tibetan smon pa (prārthanā) confirms it: 'praṇidhāna is manifold, since it consists in wishing'. anekavidhapraṇidhānātmakatvāt] Stanley 1988 n. 59 (Tib.), in the text; Yamaguchi prints anekavidhaṃ prārthanātmakatvāt. Stanley's note: Read: anekavidhapraṇidhānātmakatvāt in place of anekavidhaṃ prārthanātmakatvāt; Tib. rnam pa du mar smon pa'i bdag ñid yin mod kyi (D292b.1-2).",
   "k": [
    210788,
    210827
@@ -63840,7 +63841,7 @@
      "spage": 321
     }
    ],
-   "lem": "praṇidhānam anekavidhaṃ prārthanātmakatvā(t)",
+   "lem": "praṇidhānam anekavidhaṃ prārthanātmakatvāt",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -70711,7 +70712,7 @@
   "seg": "SA_T06_sthmavtyg:4589",
   "src": "f_e081_2.json",
   "yamaguchi_text": "codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni",
-  "note": "codyaparihārata upayuktebhyaḥ śiṣṭāni va[jrapadāni]] manuscript (misreading, certain); Yamaguchi: codyaparihārāta upayuktebhyaḥ śiṣṭāni va- (MS e081_2_l3). MS: image: '…codyaparihārataḥ upayuktebhyaḥ śiṣṭāni va' at the right end of l3, then the break. Tib. brgal ba dang lan ni rdo rje'i tshig bshad zin pa'i lhag ma rnams so (302b-31). Note: Yamaguchi's 'hārāta' is a misprint. The leaf has the ablative of the bhāṣya's 'codyaparihārataḥ'. These words are on the leaf, not in a lacuna. śiṣṭāni va-] Stanley 1988 n. 210 (Ms.), in the text; Yamaguchi prints śiṣṭāni vajrapadāni. Stanley's note: Ms.(75a.3): śiṣṭāni va-; disregard Y's fn.2 p.230.",
+  "note": "codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni] manuscript (misreading, certain); Yamaguchi: codyaparihārāta upayuktebhyaḥ śiṣṭāni va- (MS e081_2_l3). MS: image: '…codyaparihārataḥ upayuktebhyaḥ śiṣṭāni va' at the right end of l3, then the break. Tib. brgal ba dang lan ni rdo rje'i tshig bshad zin pa'i lhag ma rnams so (302b-31). Note: Yamaguchi's 'hārāta' is a misprint. The leaf has the ablative of the bhāṣya's 'codyaparihārataḥ'. These words are on the leaf, not in a lacuna. śiṣṭāni va-] Stanley 1988 n. 210 (Ms.), in the text; Yamaguchi prints śiṣṭāni vajrapadāni. Stanley's note: Ms.(75a.3): śiṣṭāni va-; disregard Y's fn.2 p.230.",
   "k": [
    233417,
    233454
@@ -70731,7 +70732,7 @@
      "spage": 352
     }
    ],
-   "lem": "codyaparihārata upayuktebhyaḥ śiṣṭāni va[jrapadāni]",
+   "lem": "codyaparihārata upayuktebhyaḥ śiṣṭāni vajrapadāni",
    "conf": "certain",
    "basis": "manuscript",
    "rtype": "misreading",
@@ -75955,7 +75956,7 @@
   "seg": "SA_T06_sthmavtyg:4873",
   "src": "f_e086_2.json",
   "yamaguchi_text": "yanti na ca tān dharmān yathābhūtaṃ prajānantīti",
-  "note": "[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti] manuscript (misreading, probable); Yamaguchi: yanti na ca tān dharmān yathābhūtaṃ prajānantīti (MS e087_1_l1). MS: image: [bh]rāmyante na ca tān dharmān yathābhū(taṃ) prajānantīti, with the first letter (bh) lost at the break. Both OCRs read '…mānte'/'…māntena', and the same three-akṣara group as in l2's preserved '[bh]rāmyante'. Tib. de dag gis 'khor ba na 'khor yang / chos de dag yang dag pa nyid ji lta ba bzhin du rab tu mi shes so (311b-10/15). Note: The leaf has an ātmanepada ending '-nte', and the ṭīkā's own gloss uses the same verb, 'saṃsāre bhrāmyante' (l2, preserved). Yamaguchi's 'bhrām-yanti' is a misreading of the line start.",
+  "note": "bhrāmyante na ca tān dharmān yathābhūtaṃ prajānantīti] manuscript (misreading, probable); Yamaguchi: yanti na ca tān dharmān yathābhūtaṃ prajānantīti (MS e087_1_l1). MS: image: [bh]rāmyante na ca tān dharmān yathābhū(taṃ) prajānantīti, with the first letter (bh) lost at the break. Both OCRs read '…mānte'/'…māntena', and the same three-akṣara group as in l2's preserved '[bh]rāmyante'. Tib. de dag gis 'khor ba na 'khor yang / chos de dag yang dag pa nyid ji lta ba bzhin du rab tu mi shes so (311b-10/15). Note: The leaf has an ātmanepada ending '-nte', and the ṭīkā's own gloss uses the same verb, 'saṃsāre bhrāmyante' (l2, preserved). Yamaguchi's 'bhrām-yanti' is a misreading of the line start.",
   "k": [
    252966,
    253008
@@ -75964,7 +75965,7 @@
    "kind": "reading",
    "id": "f_e086_2#R7",
    "yg": "yanti na ca tān dharmān yathābhūtaṃ prajānantīti",
-   "lem": "[bh]rāmyante na ca tān dharmān yathābhūtaṃ prajānantīti",
+   "lem": "bhrāmyante na ca tān dharmān yathābhūtaṃ prajānantīti",
    "conf": "probable",
    "basis": "manuscript",
    "rtype": "misreading",

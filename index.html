@@ -248,7 +248,7 @@ function show(n){const a=D.notes[n];if(!a)return;
  ${sec('Extent of the lacuna',bd)}${sec('Other exposure of the leaf',alts)}${(a.stanley||[]).length?sec('Stanley 1988',a.stanley.map(stn).join('')):''}`;
  $('panel').classList.add('open');$('panel').scrollTop=0;history.replaceState(null,'',`#n${n}`);}
 async function load(ch,then){CUR=ch;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ch==ch));
- D=await (await fetch(`data/ch${ch}.json?v=202612242116`)).json();render();if(then)then();else history.replaceState(null,'','#ch'+ch);}
+ D=await (await fetch(`data/ch${ch}.json?v=202612251138`)).json();render();if(then)then();else history.replaceState(null,'','#ch'+ch);}
 document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b)load(b.dataset.ch)};
 $('tbo').onchange=render;$('tyg').onchange=render;
 document.addEventListener('click',e=>{const c=e.target.closest('.close');if(c){$('panel').classList.remove('open');return}

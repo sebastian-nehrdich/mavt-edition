@@ -215,6 +215,7 @@ for c0, c1, _, e in kept:
     if e["type"] == "lacuna":
         for c in range(c0, max(c0 + 1, c1)): cov[seg_of[min(c, len(seg_of) - 1)]] = 1
 segs = T.split("\n"); assert len(segs) == len(YG), (len(segs), len(YG))
+exec(open(f"{H}/scripts/joinfix.py").read()); JF_TOUCHED, JF_KEEP = jf_apply(segs, YG); rep["junction repairs (joinfix.py)"] = len(JOINFIX)
 ed = [{"segmentnr": s["segmentnr"], "text": t, "plain": re.sub(r"\[\^\d+\]|[⟨⟩⟦⟧⦃⦄]", "", t), "ms": bool(cov[i]), "yamaguchi": yprint(off[i], off[i] + len(s["clean"]))} for i, (s, t) in enumerate(zip(YG, segs))]
 WHY = {"old x0": "Yamaguchi's wording as quoted was not found in the e-text", "change not in note": "the change could not be matched word for word to the note",
        "tentative (perhaps)": "Stanley marks it as tentative", "low confidence": "the note is ambiguous", "Tib. observation only": "a remark on the Tibetan, no Sanskrit change stated",
@@ -259,6 +260,16 @@ def appnote_lac(e):
 exec(open(f"{H}/scripts/struct_note.py").read())
 app = [{"n": e["n"], "type": e["type"], "id": e["id"], "seg": e["seg"], "src": e["src"], "yamaguchi_text": e["yamaguchi_text"], "note": appnote(e),
         "k": [bisect.bisect_left(LC, e["span"][0]), bisect.bisect_left(LC, e["span"][1])], "d": struct(e)} for e in notes]
+KEEPN = {n: JF_KEEP_YG[k] for n, k in JF_KEEP}
+for a in app:
+    if a["type"] != "reading" or not (a["n"] in JF_TOUCHED or re.search(r"[\[\]()<>]|\.\.\.", a["d"].get("lem") or "")): continue
+    d = a["d"]; lem0 = d.get("lem", "")
+    if a["n"] in KEEPN:
+        d["lem"] = a["yamaguchi_text"].strip(); d["kept_yamaguchi"] = KEEPN[a["n"]]; d["arg"] = KEEPN[a["n"]] + " " + (d.get("arg") or "")
+        a["note"] = f"{d['lem']}] Yamaguchi, kept. {KEEPN[a['n']]} Agents' reading of the leaf: {lem0}. " + a["note"].split("] ", 1)[-1]
+    else:
+        d["lem"] = jf_clean_lem(lem0)
+        if a["note"].startswith(lem0 + "]"): a["note"] = d["lem"] + a["note"][len(lem0):]
 json.dump(ed, open(f"{OUT}/mavt_edition.json.tmp", "w"), ensure_ascii=False, indent=1); os.replace(f"{OUT}/mavt_edition.json.tmp", f"{OUT}/mavt_edition.json")
 json.dump(app, open(f"{OUT}/apparatus.json.tmp", "w"), ensure_ascii=False, indent=1); os.replace(f"{OUT}/apparatus.json.tmp", f"{OUT}/apparatus.json")
 with open(f"{OUT}/mavt_edition.txt.tmp", "w") as fo:
